@@ -282,8 +282,14 @@
   "addendum_provision_id": "admrul:(경북지방우정청)국내특급우편물의취급지역,취급우체국,취급시간에대한고시#ADDENDUM",
   "amendment_provision_id": "admrul:(경북지방우정청)국내특급우편물의취급지역,취급우체국,취급시간에대한고시#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270104"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20270104",
+    "revision_type": "폐지제정"
+  },
+  "version_count": 2,
   "git_path": "(경북지방우정청) 국내특급우편물의 취급지역, 취급우체국, 취급시간에 대한 고시/(경북지방우정청) 국내특급우편물의 취급지역, 취급우체국, 취급시간에 대한 고시.json"
 }
