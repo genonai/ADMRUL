@@ -771,6 +771,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20251214"
+    },
+    {
+      "promulgation_date": "20261218",
+      "promulgation_no": "2026-158",
+      "content": "부칙 <제2026-158호, 2026. 12. 18.>제1조(시행일) 이 고시는 고시한 날부터 6개월이 경과한 날부터 시행한다.",
+      "provision_id": "admrul:개별안전기준이있는공급자적합성확인대상어린이제품#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000289986",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270619",
+      "enforcement_date": "20270619"
     }
   ],
   "appendices": [
@@ -1286,8 +1298,10 @@
   "addendum_provision_id": "admrul:개별안전기준이있는공급자적합성확인대상어린이제품#ADDENDUM",
   "amendment_provision_id": "admrul:개별안전기준이있는공급자적합성확인대상어린이제품#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270619"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "개별안전기준이 있는 공급자적합성확인대상 어린이제품/개별안전기준이 있는 공급자적합성확인대상 어린이제품.json"
 }
