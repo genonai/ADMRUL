@@ -14,7 +14,7 @@
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
-    "현행여부": "Y",
+    "현행여부": "N",
     "담당부서기관명": "공소청(정책기획과)",
     "담당자명": "정민우",
     "행정규칙종류코드": "B0002",
@@ -27,7 +27,7 @@
     "전화번호": "02-3480-2438",
     "제개정구분명": "일부개정",
     "소관부처코드": "1282000",
-    "생성일자": "20261001",
+    "생성일자": "20270101",
     "행정규칙ID": "27823",
     "시행일자": "20150227",
     "담당부서기관코드": "1281276",
@@ -261,20 +261,7 @@
       }
     ]
   },
-  "addenda": [
-    {
-      "promulgation_date": "20261002",
-      "promulgation_no": "1564",
-      "content": "부칙 <제1564호, 2026. 10. 2.>이 예규는 2027. 1. 1. 시행한다.",
-      "provision_id": "admrul:범죄통계개선#ADDENDUM",
-      "is_future": true,
-      "source_mst": "2100000286470",
-      "source_version_uid": "",
-      "source_revision_type": "폐지",
-      "version_enforcement_date": "20270101",
-      "enforcement_date": "20270101"
-    }
-  ],
+  "addenda": [],
   "appendices": [],
   "attachments": [
     {
@@ -315,14 +302,8 @@
   "addendum_provision_id": "admrul:범죄통계개선#ADDENDUM",
   "amendment_provision_id": "admrul:범죄통계개선#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [
-    "20270101"
-  ],
-  "has_future": true,
-  "repeal_scheduled": {
-    "enforcement_date": "20270101",
-    "revision_type": "폐지"
-  },
-  "version_count": 2,
+  "future_enforcement_dates": [],
+  "has_future": false,
+  "version_count": 1,
   "git_path": "범죄통계 개선/범죄통계 개선.json"
 }
