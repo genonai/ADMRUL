@@ -104,6 +104,13 @@
   "addendum_provision_id": "admrul:통계작성의변경승인(협의)고시(상장기업의부가가치분석)#ADDENDUM",
   "amendment_provision_id": "admrul:통계작성의변경승인(협의)고시(상장기업의부가가치분석)#AMENDMENT",
   "is_future": false,
+  "skipped_versions": [
+    {
+      "mst": "2100000290440",
+      "enforcement_date": "20271130",
+      "error": "행정규칙 링크 조회 실패 seq=2100000290440: 404 Client Error: Not Found for url: https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000290440"
+    }
+  ],
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
