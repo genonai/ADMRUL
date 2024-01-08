@@ -14,7 +14,7 @@
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
-    "현행여부": "Y",
+    "현행여부": "N",
     "담당부서기관명": "행정안전부(예방안전제도과)",
     "담당자명": "",
     "행정규칙종류코드": "B0008",
@@ -27,7 +27,7 @@
     "전화번호": "053-630-2482",
     "제개정구분명": "일부개정",
     "소관부처코드": "1741000",
-    "생성일자": "20240108",
+    "생성일자": "20270101",
     "행정규칙ID": "9012355",
     "시행일자": "20240108",
     "담당부서기관코드": "",
@@ -157,32 +157,7 @@
         "chapter_path": "",
         "content": "제11조(재검토기한) 행정안전부장관은 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 이 훈령에 대하여 2017년 7월 1일을 기준으로 매 3년이 되는 시점(매 3년째의 6월 30일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 하여야 한다. <개정 2017.10.25>[전문개정 2017.6.30]",
         "enforcement_date": "",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "행정규칙",
-            "source_article_no": "제11조",
-            "source_clause": "제11조",
-            "link_text": "「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」",
-            "line_text": "",
-            "target_law_name": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "",
-            "source_admrul_seq": "9012355",
-            "target_url": "https://www.law.go.kr/행정규칙/훈령ㆍ예규 등의 발령 및 관리에 관한 규정",
-            "resolve_method": "html",
-            "source_provision_id": "admrul:긴급신고공동관리센터운영및관리에관한규정#JO0011",
-            "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
-            "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
-          }
-        ],
+        "relations": [],
         "images": [],
         "provision_id": "admrul:긴급신고공동관리센터운영및관리에관한규정#JO0011"
       }
@@ -232,33 +207,17 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20240108"
-    },
-    {
-      "promulgation_date": "20261222",
-      "promulgation_no": "00962",
-      "content": "부칙(실효성이 없는 국무총리훈령의 정비를 위한 6개 국무총리훈령 폐지령) <제962호, 2026. 12. 22.>이 훈령은 2027년 1월 1일부터 시행한다.",
-      "provision_id": "admrul:긴급신고공동관리센터운영및관리에관한규정#ADDENDUM",
-      "is_future": true,
-      "source_mst": "2200000109531",
-      "source_version_uid": "",
-      "source_revision_type": "타법폐지",
-      "version_enforcement_date": "20270101",
-      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
   "attachments": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 1,
-    "by_category": {
-      "행정규칙": 1
-    },
-    "by_relation_type": {
-      "citation": 1
-    },
+    "relations_total": 0,
+    "by_category": {},
+    "by_relation_type": {},
     "articles_total": 11,
-    "articles_with_relations": 1,
+    "articles_with_relations": 0,
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
@@ -273,14 +232,8 @@
   "addendum_provision_id": "admrul:긴급신고공동관리센터운영및관리에관한규정#ADDENDUM",
   "amendment_provision_id": "admrul:긴급신고공동관리센터운영및관리에관한규정#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [
-    "20270101"
-  ],
-  "has_future": true,
-  "repeal_scheduled": {
-    "enforcement_date": "20270101",
-    "revision_type": "타법폐지"
-  },
-  "version_count": 2,
+  "future_enforcement_dates": [],
+  "has_future": false,
+  "version_count": 1,
   "git_path": "긴급신고 공동관리센터 운영 및 관리에 관한 규정/긴급신고 공동관리센터 운영 및 관리에 관한 규정.json"
 }
