@@ -26,14 +26,14 @@
     "소관부처명": "국가데이터처",
     "전화번호": "042-481-6962",
     "제개정구분명": "일부개정",
-    "소관부처코드": "1240000",
-    "생성일자": "20260107",
+    "소관부처코드": "1241000",
+    "생성일자": "20260907",
     "행정규칙ID": "88295",
     "시행일자": "20251205",
     "담당부서기관코드": "1241038",
     "발령번호": "1",
     "행정규칙일련번호": "2100000272008",
-    "상위부처명": "통계청"
+    "상위부처명": "국가데이터처"
   },
   "amendment_text": "",
   "revision_reason": "◇ 개정이유\n「정부조직법」(’25.10.1.) 개정 및 「국가데이처와 그 소속기관의 직제」(’25.10.1.) 제정에 따른 조직 및 직제 변경사항을 반영하여 소관 예규를 일괄로 정비하고자 함.\n◇ 주요내용\n가. ‘통계청’을 ‘국가데이터처’로 변경\n나. 조직 및 부서 명칭 등 변경\n다. 조문 형식 정비",
@@ -67,9 +67,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0001",
             "reference_id": "law:국가공간정보기본법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -89,9 +87,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0001",
             "reference_id": "law:국가공간정보기본법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
-            "target_git_path": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -111,9 +107,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0001",
             "reference_id": "law:국가공간정보기본법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
-            "target_git_path": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json"
           }
         ],
         "images": [],
@@ -170,7 +164,33 @@
         "chapter_path": "제3장 공간정보 분류기준 및 관리절차",
         "content": "제6조(공간정보 분류) ① 공간정보는 다음 각 호의 기본 분류기준에 따라 구분해 관리해야 한다.1. 비공개 공간정보가. 공개될 경우 국가안보에 유해한 결과를 가져올 우려가 있어 비밀로 분류한 공간정보나. 법령 또는 법령에 의한 명령에 따라 비공개 사항으로 규정한 공간정보2. 공개제한 공간정보가. 공개될 경우 공공의 안전과 이익을 해칠 우려가 있는 공간정보나. 공개될 경우 개인정보를 침해할 우려가 있는 공간정보다. 그 밖에 공개될 경우 관리기관의 업무수행에 지장을 초래한다고 인정되는 공간정보3. 제1호 내지 제2호 이외의 공간정보② 국가데이터처장 및 소속기관의 장은 별지 제1호서식과 같이 비공개 및 공개가 제한되는 공간정보에 대한 세부 분류기준을 마련하여 보안관리규정에 반영되도록 하여야 한다. <개정 2025. 12. 5.>",
         "enforcement_date": "",
-        "relations": [],
+        "relations": [
+          {
+            "relation_type": "appendix_ref",
+            "delegation_type": null,
+            "target_category": "행정규칙",
+            "source_article_no": "제6조",
+            "source_clause": "제6조제2항",
+            "link_text": "별지 제1호서식",
+            "line_text": "",
+            "target_law_name": "국가데이터처 공간정보 보안관리 규정",
+            "target_article_no": "별지1",
+            "target_article_title": "국가공간정보 세부 분류기준",
+            "appendix_no": "1",
+            "appendix_branch": "",
+            "appendix_kind": "별지",
+            "appendix_found": true,
+            "target_mst": "",
+            "source_admrul_seq": "88295",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160677163",
+            "resolve_method": "html",
+            "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0006",
+            "target_unit": "BJ0001",
+            "reference_id": "admrul:국가데이터처공간정보보안관리규정#BJ0001",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "국가데이터처 공간정보 보안관리 규정/국가데이터처 공간정보 보안관리 규정.json"
+          }
+        ],
         "images": [],
         "provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0006"
       },
@@ -192,7 +212,33 @@
         "chapter_path": "제3장 공간정보 분류기준 및 관리절차",
         "content": "제8조(공간정보 데이터베이스의 관리) ① 공간정보 데이터베이스에 대하여 훼손ㆍ파괴ㆍ유출 등을 방지하기 위한 보호대책을 마련하여야 한다.② 제1항의 보호대책에 포함되어야 할 사항은 다음과 같다.1. 보안관리 책임자 지정 : 업무담당과장2. 데이터베이스 보관 시설에 대한 출입통제 등 외부로부터의 위해 방지3. 데이터베이스 복제본은 분리보관, 별지 제2호서식의 관리대장 비치4. 공간정보자료(원시자료 및 원시자료를 이용하여 생산한 성과물 포함)에 대한 접근권한 구분가. 부서 및 사용자별 IDㆍ비밀번호 부여, 자료유형(레이어)별 접근권한 제한나. 작업범위는 소관업무에 따라 열람ㆍ출력ㆍ갱신 등으로 제한다. 열람은 필요내용에 따라 기본항목ㆍ전 항목 등으로 구분라. 공간정보 취급자 이외에 업무상 필요에 따라 \"비공개\" 또는 \"공개 제한\" 공간정보 데이터베이스를 이용하고자 하는 자는 제2항제1호에 따른 보안관리 책임자의 사전허가 후 이용5. 비공개 또는 공개가 제한되는 공간정보 자료목록 관리대장 작성ㆍ관리 및 무단 열람과 복제 여부6. 해킹 등 불법 접근 및 컴퓨터 바이러스 예방대책 마련③ 전자매체에 수록된 공간정보 자료는 열람ㆍ전송ㆍ출력 등 사용내역을 확인할 수 있도록 검색시스템을 구축ㆍ관리하여야 한다.",
         "enforcement_date": "",
-        "relations": [],
+        "relations": [
+          {
+            "relation_type": "appendix_ref",
+            "delegation_type": null,
+            "target_category": "행정규칙",
+            "source_article_no": "제8조",
+            "source_clause": "제8조제2항",
+            "link_text": "별지 제2호서식",
+            "line_text": "",
+            "target_law_name": "국가데이터처 공간정보 보안관리 규정",
+            "target_article_no": "별지2",
+            "target_article_title": "데이터베이스 복제본 관리대장",
+            "appendix_no": "2",
+            "appendix_branch": "",
+            "appendix_kind": "별지",
+            "appendix_found": true,
+            "target_mst": "",
+            "source_admrul_seq": "88295",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160677169",
+            "resolve_method": "html",
+            "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0008",
+            "target_unit": "BJ0002",
+            "reference_id": "admrul:국가데이터처공간정보보안관리규정#BJ0002",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "국가데이터처 공간정보 보안관리 규정/국가데이터처 공간정보 보안관리 규정.json"
+          }
+        ],
         "images": [],
         "provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0008"
       },
@@ -233,9 +279,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0010",
             "reference_id": "law:국가공간정보기본법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
-            "target_git_path": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -255,9 +299,32 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0010",
             "reference_id": "law:국가공간정보기본법시행령#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
-            "target_git_path": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json"
+          },
+          {
+            "relation_type": "appendix_ref",
+            "delegation_type": null,
+            "target_category": "행정규칙",
+            "source_article_no": "제10조",
+            "source_clause": "제10조제3항",
+            "link_text": "별지 제3호서식",
+            "line_text": "",
+            "target_law_name": "국가데이터처 공간정보 보안관리 규정",
+            "target_article_no": "별지3",
+            "target_article_title": "공간정보자료 복제·출력대장",
+            "appendix_no": "3",
+            "appendix_branch": "",
+            "appendix_kind": "별지",
+            "appendix_found": true,
+            "target_mst": "",
+            "source_admrul_seq": "88295",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160677175",
+            "resolve_method": "html",
+            "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0010",
+            "target_unit": "BJ0003",
+            "reference_id": "admrul:국가데이터처공간정보보안관리규정#BJ0003",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "국가데이터처 공간정보 보안관리 규정/국가데이터처 공간정보 보안관리 규정.json"
           }
         ],
         "images": [
@@ -299,9 +366,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0011",
             "reference_id": "law:국가공간정보기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -321,9 +386,27 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0011",
             "reference_id": "law:국가공간정보기본법#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
+          },
+          {
+            "relation_type": "internal_ref",
+            "delegation_type": null,
+            "target_category": "행정규칙",
+            "source_article_no": "제11조",
+            "source_clause": "제11조제2항",
+            "link_text": "제13조",
+            "line_text": "",
+            "target_law_name": "국가데이터처 공간정보 보안관리 규정",
+            "target_article_no": "제13조",
+            "target_article_title": "",
+            "target_mst": "",
+            "source_admrul_seq": "88295",
+            "target_url": "https://www.law.go.kr/행정규칙/국가데이터처 공간정보 보안관리 규정/제13조",
+            "resolve_method": "html",
+            "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0011",
+            "reference_id": "admrul:국가데이터처공간정보보안관리규정#JO0013",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "국가데이터처 공간정보 보안관리 규정/국가데이터처 공간정보 보안관리 규정.json"
           }
         ],
         "images": [],
@@ -402,7 +485,28 @@
         "chapter_path": "제5장 공간정보 공개 요건 및 절차",
         "content": "제18조(비공개 또는 공개제한 공간정보의 재분류) ① 국가데이터처장은 비공개 또는 공개가 제한되는 공간정보가 기간의 경과 등으로 인하여 비공개 또는 공개제한의 필요성이 없어진 경우에는 해당 공간정보를 공개 대상으로 재분류할 수 있다. <개정 2025. 12. 5.>② 비밀로 분류된 공간정보는 보안업무규정 제15조에 따라 재분류한다.",
         "enforcement_date": "",
-        "relations": [],
+        "relations": [
+          {
+            "relation_type": "internal_ref",
+            "delegation_type": null,
+            "target_category": "행정규칙",
+            "source_article_no": "제18조",
+            "source_clause": "제18조제2항",
+            "link_text": "제15조",
+            "line_text": "",
+            "target_law_name": "국가데이터처 공간정보 보안관리 규정",
+            "target_article_no": "제15조",
+            "target_article_title": "",
+            "target_mst": "",
+            "source_admrul_seq": "88295",
+            "target_url": "https://www.law.go.kr/행정규칙/국가데이터처 공간정보 보안관리 규정/제15조",
+            "resolve_method": "html",
+            "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0018",
+            "reference_id": "admrul:국가데이터처공간정보보안관리규정#JO0015",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "국가데이터처 공간정보 보안관리 규정/국가데이터처 공간정보 보안관리 규정.json"
+          }
+        ],
         "images": [],
         "provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0018"
       },
@@ -432,9 +536,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0019",
             "reference_id": "law:국가공간정보기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -454,9 +556,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0019",
             "reference_id": "law:국가공간정보기본법#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           }
         ],
         "images": [],
@@ -510,9 +610,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0022",
             "reference_id": "law:국가공간정보기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -532,9 +630,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0022",
             "reference_id": "law:국가공간정보기본법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -554,9 +650,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0022",
             "reference_id": "law:국가공간정보기본법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -576,9 +670,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0022",
             "reference_id": "law:국가공간정보기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -598,9 +690,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0022",
             "reference_id": "law:국가공간정보기본법#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -620,9 +710,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0022",
             "reference_id": "law:국가공간정보기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -642,9 +730,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0022",
             "reference_id": "law:국가공간정보기본법#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
           }
         ],
         "images": [],
@@ -657,7 +743,28 @@
         "chapter_path": "제6장 보안지도 및 보안사고 조사",
         "content": "제23조(보안사고에 대한 조치) 국가데이터처장은 제22조에 따른 보안사고 조사결과를 통보받은 경우 보안사고 관련자에 대하여 관련법에 따른 조치 및 사고재발 방지를 위한 대책을 마련하고 그 결과를 국가정보원장에게 통보하여야 한다. <개정 2025. 12. 5.>",
         "enforcement_date": "",
-        "relations": [],
+        "relations": [
+          {
+            "relation_type": "internal_ref",
+            "delegation_type": null,
+            "target_category": "행정규칙",
+            "source_article_no": "제23조",
+            "source_clause": "제23조",
+            "link_text": "제22조",
+            "line_text": "",
+            "target_law_name": "국가데이터처 공간정보 보안관리 규정",
+            "target_article_no": "제22조",
+            "target_article_title": "",
+            "target_mst": "",
+            "source_admrul_seq": "88295",
+            "target_url": "https://www.law.go.kr/행정규칙/국가데이터처 공간정보 보안관리 규정/제22조",
+            "resolve_method": "html",
+            "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0023",
+            "reference_id": "admrul:국가데이터처공간정보보안관리규정#JO0022",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "국가데이터처 공간정보 보안관리 규정/국가데이터처 공간정보 보안관리 규정.json"
+          }
+        ],
         "images": [],
         "provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0023"
       },
@@ -709,11 +816,7 @@
             "source_provision_id": "admrul:국가데이터처공간정보보안관리규정#JO0026",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
           }
         ],
         "images": [],
@@ -899,16 +1002,18 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 17,
+    "relations_total": 23,
     "by_category": {
       "법령": 16,
-      "행정규칙": 1
+      "행정규칙": 7
     },
     "by_relation_type": {
-      "citation": 17
+      "citation": 17,
+      "appendix_ref": 3,
+      "internal_ref": 3
     },
     "articles_total": 26,
-    "articles_with_relations": 6,
+    "articles_with_relations": 10,
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
