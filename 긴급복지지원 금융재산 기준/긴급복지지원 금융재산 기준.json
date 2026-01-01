@@ -14,7 +14,7 @@
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
-    "현행여부": "Y",
+    "현행여부": "N",
     "담당부서기관명": "보건복지부(기초생활보장과)",
     "담당자명": "최수연",
     "행정규칙종류코드": "B0003",
@@ -27,7 +27,7 @@
     "전화번호": "044-202-3064",
     "제개정구분명": "일부개정",
     "소관부처코드": "1352000",
-    "생성일자": "20261223",
+    "생성일자": "20270101",
     "행정규칙ID": "34013",
     "시행일자": "20260101",
     "담당부서기관코드": "1352579",
@@ -47,76 +47,7 @@
         "chapter": "",
         "content": "1. 금융재산 기준가구원 수별 일상생활 유지를 위해 필요한 금액(생활준비금)에 600만 원을 합산한 금액 이하단, 주거지원은 가구원 수별 금융재산 금액에 200만 원을 추가한 금액 이하※ 생활준비금은 「국민기초생활 보장법」 제2조 제11호에 따라 고시되는 기준 중위소득에서 백 원 단위 이하를 절사한 금액을 해당연도에 적용- 2026년 가구원 수별 금융재산 금액[그림] 2. 규제의 재검토보건복지부장관은 이 고시에 대하여 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 2026년 1월 1일을 기준으로 매 3년이 되는 시점(매 3년째의 12월 31일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 하여야 한다.",
         "enforcement_date": "",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "전문",
-            "source_clause": "전문",
-            "link_text": "「국민기초생활 보장법」",
-            "line_text": "",
-            "target_law_name": "국민기초생활 보장법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "",
-            "source_admrul_seq": "34013",
-            "target_url": "https://www.law.go.kr/법령/국민기초생활 보장법",
-            "resolve_method": "html",
-            "source_provision_id": "admrul:긴급복지지원금융재산기준#DOC",
-            "reference_id": "law:국민기초생활보장법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국민기초생활 보장법/법률/국민기초생활 보장법.json",
-            "target_git_path": "국민기초생활 보장법/법률/국민기초생활 보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "전문",
-            "source_clause": "전문",
-            "link_text": "제2조",
-            "line_text": "",
-            "target_law_name": "국민기초생활 보장법",
-            "target_article_no": "제2조",
-            "target_article_title": "",
-            "target_mst": "",
-            "source_admrul_seq": "34013",
-            "target_url": "https://www.law.go.kr/법령/국민기초생활 보장법/제2조",
-            "resolve_method": "html",
-            "source_provision_id": "admrul:긴급복지지원금융재산기준#DOC",
-            "reference_id": "law:국민기초생활보장법#JO0002",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국민기초생활 보장법/법률/국민기초생활 보장법.json",
-            "target_git_path": "국민기초생활 보장법/법률/국민기초생활 보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "행정규칙",
-            "source_article_no": "전문",
-            "source_clause": "전문",
-            "link_text": "「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」",
-            "line_text": "",
-            "target_law_name": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "",
-            "source_admrul_seq": "34013",
-            "target_url": "https://www.law.go.kr/행정규칙/훈령ㆍ예규 등의 발령 및 관리에 관한 규정",
-            "resolve_method": "html",
-            "source_provision_id": "admrul:긴급복지지원금융재산기준#DOC",
-            "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
-            "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
-          }
-        ],
+        "relations": [],
         "images": [
           {
             "type": "image",
@@ -128,14 +59,7 @@
             "file_store_url": ""
           }
         ],
-        "provision_id": "admrul:긴급복지지원금융재산기준#DOC",
-        "scheduled": [
-          {
-            "enforcement_date": "20270101",
-            "change": "개정",
-            "content": "1. 금융재산 기준- 가구원 수별 일상생활 유지를 위해 필요한 금액(생활준비금)에 600만 원을 합산한 금액 이하, 단, 주거지원은 가구원 수별 금융재산 금액에 200만 원을 추가한 금액 이하※ 생활준비금은 「국민기초생활 보장법」 제2조제11호에 따라 고시되는 기준 중위소득에서 백 원 단위 이하를 절사한 금액을 해당연도에 적용[그림] 2. 규제의 재검토보건복지부장관은 이 고시에 대하여 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 2027년 1월 1일을 기준으로 매 3년이 되는 시점(매 3년째의 12월 31일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 하여야 한다."
-          }
-        ]
+        "provision_id": "admrul:긴급복지지원금융재산기준#DOC"
       }
     ]
   },
@@ -260,18 +184,6 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260101"
-    },
-    {
-      "promulgation_date": "20261222",
-      "promulgation_no": "2026-266",
-      "content": "부칙 <제2026-266호, 2026. 12. 22.>이 고시는 2027년 1월 1일부터 시행한다.",
-      "provision_id": "admrul:긴급복지지원금융재산기준#ADDENDUM",
-      "is_future": true,
-      "source_mst": "2100000290214",
-      "source_version_uid": "",
-      "source_revision_type": "일부개정",
-      "version_enforcement_date": "20270101",
-      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -295,16 +207,11 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 3,
-    "by_category": {
-      "법령": 2,
-      "행정규칙": 1
-    },
-    "by_relation_type": {
-      "citation": 3
-    },
+    "relations_total": 0,
+    "by_category": {},
+    "by_relation_type": {},
     "articles_total": 1,
-    "articles_with_relations": 1,
+    "articles_with_relations": 0,
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
@@ -319,10 +226,8 @@
   "addendum_provision_id": "admrul:긴급복지지원금융재산기준#ADDENDUM",
   "amendment_provision_id": "admrul:긴급복지지원금융재산기준#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [
-    "20270101"
-  ],
-  "has_future": true,
-  "version_count": 2,
+  "future_enforcement_dates": [],
+  "has_future": false,
+  "version_count": 1,
   "git_path": "긴급복지지원 금융재산 기준/긴급복지지원 금융재산 기준.json"
 }
