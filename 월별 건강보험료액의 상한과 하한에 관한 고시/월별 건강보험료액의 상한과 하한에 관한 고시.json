@@ -14,7 +14,7 @@
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
-    "현행여부": "Y",
+    "현행여부": "N",
     "담당부서기관명": "보건복지부(보험정책과)",
     "담당자명": "문현진",
     "행정규칙종류코드": "B0003",
@@ -27,7 +27,7 @@
     "전화번호": "044-202-2706, 2718",
     "제개정구분명": "일부개정",
     "소관부처코드": "1352000",
-    "생성일자": "20260101",
+    "생성일자": "20270101",
     "행정규칙ID": "62355",
     "시행일자": "20260101",
     "담당부서기관코드": "1352551",
@@ -48,74 +48,7 @@
         "chapter_path": "",
         "content": "제1조(목적) 이 규정은 「국민건강보험법」 제69조제6항 및 「국민건강보험법 시행령」 제32조에 따른 월별 보험료액의 상한과 하한에 관한 필요한 사항을 정함을 목적으로 한다.",
         "enforcement_date": "",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제1조",
-            "source_clause": "제1조",
-            "link_text": "제69조제6항",
-            "line_text": "",
-            "target_law_name": "국민건강보험법",
-            "target_article_no": "제69조",
-            "target_article_title": "",
-            "target_mst": "",
-            "source_admrul_seq": "62355",
-            "target_url": "https://www.law.go.kr/법령/국민건강보험법/제69조",
-            "resolve_method": "html",
-            "source_provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0001",
-            "reference_id": "law:국민건강보험법#JO0069",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/법률/국민건강보험법.json",
-            "target_git_path": "국민건강보험법/법률/국민건강보험법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제1조",
-            "source_clause": "제1조",
-            "link_text": "「국민건강보험법 시행령」",
-            "line_text": "",
-            "target_law_name": "국민건강보험법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "",
-            "source_admrul_seq": "62355",
-            "target_url": "https://www.law.go.kr/법령/국민건강보험법 시행령",
-            "resolve_method": "html",
-            "source_provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0001",
-            "reference_id": "law:국민건강보험법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
-            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제1조",
-            "source_clause": "제1조",
-            "link_text": "제32조",
-            "line_text": "",
-            "target_law_name": "국민건강보험법 시행령",
-            "target_article_no": "제32조",
-            "target_article_title": "",
-            "target_mst": "",
-            "source_admrul_seq": "62355",
-            "target_url": "https://www.law.go.kr/법령/국민건강보험법 시행령/제32조",
-            "resolve_method": "html",
-            "source_provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0001",
-            "reference_id": "law:국민건강보험법시행령#JO0032",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
-            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "images": [],
         "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0001"
       },
@@ -128,14 +61,7 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0002",
-        "scheduled": [
-          {
-            "enforcement_date": "20270101",
-            "change": "개정",
-            "content": "제2조(월별 보험료액의 상한) 월별 보험료액의 상한액은 다음 각호와 같다.<개정 2018. 12. 31., 2019. 12. 31., 2020. 12. 31., 2021. 12. 30., 2022. 12. 30, 2023. 12. 26., 2024. 12. 30., 2025. 12. 24., 2026. 12. 28.>1. 직장가입자의 보수월액보험료 : 9,431,580원2. 직장가입자의 소득월액 보험료 및 지역가입자의 월별 보험료액 : 4,715,790원"
-          }
-        ]
+        "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0002"
       },
       {
         "article_no": "제3조",
@@ -155,41 +81,9 @@
         "chapter_path": "",
         "content": "제4조(재검토기한) 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 이 고시 발령 후의 법령이나 현실여건의 변화 등을 검토하여 이 고시의 폐지, 개정 등의 조치를 하여야 하는 기한은 2026년 12월 31일까지로 한다.<개정 2018. 12. 31., 2019. 12. 31., 2020. 12. 31., 2021. 12. 30., 2022. 12. 30., 2023. 12. 26, 2024. 12. 30., 2025. 12. 24.>",
         "enforcement_date": "",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "행정규칙",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」",
-            "line_text": "",
-            "target_law_name": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "",
-            "source_admrul_seq": "62355",
-            "target_url": "https://www.law.go.kr/행정규칙/훈령ㆍ예규 등의 발령 및 관리에 관한 규정",
-            "resolve_method": "html",
-            "source_provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0004",
-            "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
-            "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
-          }
-        ],
+        "relations": [],
         "images": [],
-        "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0004",
-        "scheduled": [
-          {
-            "enforcement_date": "20270101",
-            "change": "개정",
-            "content": "제4조(재검토기한) 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 이 고시 발령 후의 법령이나 현실여건의 변화 등을 검토하여 이 고시의 폐지, 개정 등의 조치를 하여야 하는 기한은 2027년 12월 31일까지로 한다.<개정 2018. 12. 31., 2019. 12. 31., 2020. 12. 31., 2021. 12. 30., 2022. 12. 30., 2023. 12. 26, 2024. 12. 30., 2025. 12. 24. 2026. 12. 28.>"
-          }
-        ]
+        "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0004"
       }
     ]
   },
@@ -303,18 +197,6 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260101"
-    },
-    {
-      "promulgation_date": "20261228",
-      "promulgation_no": "2026-280",
-      "content": "부칙 <제2026-280호, 2026. 12. 28.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.제2조(월별 건강보험료액의 상한과 하한에 관한 적용례) 제2조 개정 규정 및 제3조 개정 규정은 2027년 1월분 보험료를 산정하는 경우부터 적용한다.",
-      "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#ADDENDUM",
-      "is_future": true,
-      "source_mst": "2100000290764",
-      "source_version_uid": "",
-      "source_revision_type": "일부개정",
-      "version_enforcement_date": "20270101",
-      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -338,16 +220,11 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 4,
-    "by_category": {
-      "법령": 3,
-      "행정규칙": 1
-    },
-    "by_relation_type": {
-      "citation": 4
-    },
+    "relations_total": 0,
+    "by_category": {},
+    "by_relation_type": {},
     "articles_total": 4,
-    "articles_with_relations": 2,
+    "articles_with_relations": 0,
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
@@ -362,10 +239,8 @@
   "addendum_provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#ADDENDUM",
   "amendment_provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [
-    "20270101"
-  ],
-  "has_future": true,
-  "version_count": 2,
+  "future_enforcement_dates": [],
+  "has_future": false,
+  "version_count": 1,
   "git_path": "월별 건강보험료액의 상한과 하한에 관한 고시/월별 건강보험료액의 상한과 하한에 관한 고시.json"
 }
