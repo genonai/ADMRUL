@@ -1,16 +1,16 @@
 {
   "law_id": "35842",
-  "mst": "2100000286822",
+  "mst": "2100000288454",
   "law_name": "항공영어구술능력증명시험 실시요령",
   "law_abbr": "",
   "law_type": "고시",
   "doc_target": "admrul",
   "doc_kind": "행정규칙",
   "adm_uid": "admrul:35842",
-  "promulgation_no": "2026-565",
-  "promulgation_date": "20261014",
-  "enforcement_date": "20261020",
-  "revision_date": "20261014",
+  "promulgation_no": "2026-649",
+  "promulgation_date": "20261120",
+  "enforcement_date": "20261126",
+  "revision_date": "20261120",
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
@@ -19,7 +19,7 @@
     "담당자명": "이세운",
     "행정규칙종류코드": "B0003",
     "행정규칙명": "항공영어구술능력증명시험 실시요령",
-    "발령일자": "20261014",
+    "발령일자": "20261120",
     "행정규칙종류": "고시",
     "제개정구분코드": "200403",
     "조문형식여부": "Y",
@@ -27,16 +27,16 @@
     "전화번호": "044-201-4257",
     "제개정구분명": "일부개정",
     "소관부처코드": "1613000",
-    "생성일자": "20261020",
+    "생성일자": "20261126",
     "행정규칙ID": "35842",
-    "시행일자": "20261020",
-    "담당부서기관코드": "1613845",
-    "발령번호": "2026-565",
-    "행정규칙일련번호": "2100000286822",
+    "시행일자": "20261126",
+    "담당부서기관코드": "1613918",
+    "발령번호": "2026-649",
+    "행정규칙일련번호": "2100000288454",
     "상위부처명": "국토교통부"
   },
   "amendment_text": "",
-  "revision_reason": "◇ 제ㆍ개정 이유\n항공종사자가 필수로 취득해야 하는 항공영어구술능력증명 시험의 공정성, 객관성을 제고하기 위하여 국제민간항공기구(ICAO) 국제기준을 반영하여 시험위원의 자격기준과 교육체계를 정비하고, 시험문제 관리부터 시험결과 통보 등에 관한 절차를 개선하며, 항공영어구술능력증명 시험을 실시하는 수탁기관의 수행 업무 관리를 체계화하여 정하는 등 현행 제도의 운영상 나타난 일부 미비점을 개선ㆍ보완하려는 것임.\n◇ 주요내용\n가. (시험위원 자격기준 개선) 항공전문가로 일정기간 평가업무를 수행하고 영어전문가 표준화교육 등 이수 시 영어전문가로 위촉토록 개선\n나. (시험위원 관리 강화) 시험위원의 경미한 위반행위 시 일정기간 효력을 정지하고, 시험의 공정성 또는 신뢰성을 중대하게 훼손하거나 자격요건을 상실한 경우에는 해촉하도록 단계적 관리체계 마련\n다. (항공영어구술능력증명 결과 관리 강화) 결과를 항공종사자 자격증명서에 등급 또는 제한사항(LIMITATIONS)으로 배서하는 기준 마련\n라. (시험운영 품질관리 체계 구축) 시험운영 세부절차를 포함한 연간업무수행계획 수립하여 시험운영의 지속적인 품질개선 체계 마련",
+  "revision_reason": "◇ 개정 이유\nㅇ 국제민간항공기구(ICAO) 국제기준에 맞춰 현재 3개 지방항공청과 항공교통본부로 분산되어 있는 관제서비스를 항공교통본부로 단일화하고, 공항안전 기능 강화를 위해 항공정책실 내 공항운영과를 공항안전관리단 및 공항환경과로 분리 개편하는 등의 내용으로 「국토교통부와 그 소속기관 직제 시행규칙」이 개정됨에 따라 해당 항공안전조직 개편사항을 반영하기 위하여 개정하려는 것임.\n◇ 주요내용\nㅇ 항공자격국제협력팀장을 항공자격팀장으로 개정(제24조)",
   "body": {
     "format": "articles",
     "article_count": 32,
@@ -44,8 +44,8 @@
       {
         "article_no": "제1조",
         "article_title": "목적",
-        "chapter": "제1장 총 칙",
-        "chapter_path": "제1장 총 칙",
+        "chapter": "제1장 총칙",
+        "chapter_path": "제1장 총칙",
         "content": "제1조(목적) 이 요령은 「항공안전법」 제135조제7항 및 같은 법 시행령 제26조제8항에 따라 같은 법 제45조제2항에 따른 항공영어구술능력증명시험의 실시에 관한 업무를 위탁받은 한국교통안전공단 또는 영어평가 관련 전문기관 또는 단체에 대하여 「항공안전법 시행규칙」 제99조제4항에 따라 항공영어구술능력증명시험의 구체적인 실시방법 등에 관하여 필요한 사항을 정함을 목적으로 한다.",
         "enforcement_date": "",
         "relations": [
@@ -67,9 +67,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0001",
             "reference_id": "law:항공안전법#JO0135",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/법률/항공안전법.json",
-            "target_git_path": "항공안전법/법률/항공안전법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/법률/항공안전법.json"
           },
           {
             "relation_type": "citation",
@@ -89,9 +87,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0001",
             "reference_id": "law:항공안전법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_git_path": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -111,9 +107,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0001",
             "reference_id": "law:항공안전법시행령#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_git_path": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -133,9 +127,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0001",
             "reference_id": "law:항공안전법#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/법률/항공안전법.json",
-            "target_git_path": "항공안전법/법률/항공안전법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/법률/항공안전법.json"
           },
           {
             "relation_type": "citation",
@@ -155,9 +147,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0001",
             "reference_id": "law:항공안전법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "citation",
@@ -177,9 +167,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0001",
             "reference_id": "law:항공안전법시행규칙#JO0099",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           }
         ],
         "images": [],
@@ -188,8 +176,8 @@
       {
         "article_no": "제2조",
         "article_title": "용어의 정의",
-        "chapter": "제1장 총 칙",
-        "chapter_path": "제1장 총 칙",
+        "chapter": "제1장 총칙",
+        "chapter_path": "제1장 총칙",
         "content": "제2조(용어의 정의) ① 이 고시에서 사용하는 용어의 뜻은 다음 각 호와 같다.1. \"항공영어구술능력증명시험\" 이라 함은 「항공안전법」 제45조에 따른 항공영어구술능력증명을 취득하기 위하여 평가하는 것을 말한다.2. \"시험위원\"이라 함은 평가인력, 면접인력, 출제인력을 말한다.3. \"평가인력\"이라 함은 응시자의 항공영어구술능력증명을 평가하는 업무를 수행하는 자를 말한다.4. \"면접인력\"이라 함은 응시자를 면접하여 구두로 질문하고 응답을 듣는 업무를 수행하는 자를 말한다.5. \"출제인력\"이라 함은 시험문제를 출제하거나, 검토하거나, 선정하거나, 평가하는 업무를 수행하는 자를 말한다.② 이 요령에서 사용하는 용어는 이 요령에 달리 규정된 경우를 제외하고는 「항공안전법」(이하 \"법\"이라 한다)ㆍ같은 법 시행령(이하 \"영\"이라 한다)ㆍ같은 법 시행규칙(이하 \"규칙\"이라 한다) 및 「국제민간항공협약」 부속서 1(Annex 1) 및 동 부속서에 관련된 매뉴얼(Doc9835 Manual on the Implementation of ICAO Language Proficiency Requirements)에서 사용되는 용어의 정의와 그 뜻을 같이 한다.",
         "enforcement_date": "",
         "relations": [
@@ -211,9 +199,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0002",
             "reference_id": "law:항공안전법#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/법률/항공안전법.json",
-            "target_git_path": "항공안전법/법률/항공안전법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/법률/항공안전법.json"
           },
           {
             "relation_type": "citation",
@@ -233,9 +219,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0002",
             "reference_id": "law:항공안전법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_git_path": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -255,9 +239,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0002",
             "reference_id": "law:항공안전법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           }
         ],
         "images": [],
@@ -266,8 +248,8 @@
       {
         "article_no": "제3조",
         "article_title": "적용범위",
-        "chapter": "제1장 총 칙",
-        "chapter_path": "제1장 총 칙",
+        "chapter": "제1장 총칙",
+        "chapter_path": "제1장 총칙",
         "content": "제3조(적용범위) 이 요령은 법 제135조제7항 및 영 제26조제8항에 따라 법 제45조제2항에 따른 항공영어구술능력증명시험(이하 \"시험\"이라 한다)의 실시에 관한 업무를 위탁받은 한국교통안전공단(이하 \"공단\"이라 한다) 또는 영 제26조제8항 및 규칙 제319조에 따라 국토교통부장관이 지정하여 고시하는 영어 평가 관련 전문기관ㆍ단체(이하 \"평가기관\"이라 한다)에 적용한다.",
         "enforcement_date": "",
         "relations": [
@@ -289,9 +271,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0003",
             "reference_id": "law:항공안전법#JO0135",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/법률/항공안전법.json",
-            "target_git_path": "항공안전법/법률/항공안전법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/법률/항공안전법.json"
           },
           {
             "relation_type": "citation",
@@ -311,9 +291,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0003",
             "reference_id": "law:항공안전법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_git_path": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -333,9 +311,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0003",
             "reference_id": "law:항공안전법시행령#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_git_path": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -355,9 +331,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0003",
             "reference_id": "law:항공안전법#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/법률/항공안전법.json",
-            "target_git_path": "항공안전법/법률/항공안전법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/법률/항공안전법.json"
           },
           {
             "relation_type": "citation",
@@ -377,9 +351,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0003",
             "reference_id": "law:항공안전법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_git_path": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -399,9 +371,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0003",
             "reference_id": "law:항공안전법시행령#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_git_path": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -421,9 +391,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0003",
             "reference_id": "law:항공안전법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "citation",
@@ -443,9 +411,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0003",
             "reference_id": "law:항공안전법시행규칙#JO0319",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           }
         ],
         "images": [],
@@ -509,18 +475,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565295",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742267",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0007",
             "target_unit": "BJ0001",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별지/별지1_서약서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -552,11 +513,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0008",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0022",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -588,11 +545,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0009",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -611,18 +564,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565307",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742279",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0009",
             "target_unit": "BJ0003",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BJ0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별지/별지3_시험위원 효력정지·해촉에 대한 이의신청서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -654,11 +602,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0010",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "citation",
@@ -678,9 +622,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0010",
             "reference_id": "law:민법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "민법/법률/민법.json"
           },
           {
             "relation_type": "citation",
@@ -700,9 +642,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0010",
             "reference_id": "law:민법#JO0777",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "민법/법률/민법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -722,11 +662,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0010",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -746,11 +682,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0010",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -782,9 +714,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0011",
             "reference_id": "law:항공안전법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -807,12 +737,9 @@
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0011",
             "target_unit": "BJ0050",
-            "reference_id": "law:항공안전법시행규칙#FORM0050",
+            "reference_id": "law:항공안전법시행규칙#BJ0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_file_path": "항공안전법/시행규칙/서식/서식50_항공영어구술능력증명시험 응시원서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -831,18 +758,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565313",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742285",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0011",
             "target_unit": "BJ0004",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별지/별지4_응시원서 접수대장.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -874,11 +796,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0012",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -897,18 +815,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000286822&bylNo=0001&bylBrNo=00",
+            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000288454&bylNo=0001&bylBrNo=00",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0012",
             "target_unit": "BYL0001",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별표/별표1_항공영어구술능력증명 시험문제 구성(제12조제2항 관련).hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -940,11 +853,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0013",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -987,11 +896,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0015",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1011,11 +916,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0015",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -1047,11 +948,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0016",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1071,11 +968,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0016",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1094,18 +987,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000286822&bylNo=0002&bylBrNo=00",
+            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000288454&bylNo=0002&bylBrNo=00",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0016",
             "target_unit": "BYL0002",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별표/별표2_5등급 이하 시험 채점 기준(제16조제2항 관련).hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1124,18 +1012,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000286822&bylNo=0003&bylBrNo=00",
+            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000288454&bylNo=0003&bylBrNo=00",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0016",
             "target_unit": "BYL0003",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별표/별표3_등급 환산표(제16조제2항 관련).hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1155,11 +1038,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0016",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -1190,18 +1069,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565319",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742291",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "target_unit": "BJ0005",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BJ0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별지/별지5_시험결과 통보 서식.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1220,18 +1094,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565325",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742297",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "target_unit": "BJ0006",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BJ0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별지/별지6_항공영어구술증명시험 결과에 관한 이의신청서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1250,18 +1119,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565331",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742303",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "target_unit": "BJ0007",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BJ0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별지/별지7_항공영어구술능력증명시험 결과통보서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1280,18 +1144,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565331",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742303",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "target_unit": "BJ0007",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BJ0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별지/별지7_항공영어구술능력증명시험 결과통보서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "citation",
@@ -1311,9 +1170,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "reference_id": "law:항공안전법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "citation",
@@ -1333,9 +1190,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "reference_id": "law:항공안전법시행규칙#JO0100",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "citation",
@@ -1355,9 +1210,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "reference_id": "law:항공안전법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1380,12 +1233,9 @@
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "target_unit": "BJ0038",
-            "reference_id": "law:항공안전법시행규칙#FORM0038",
+            "reference_id": "law:항공안전법시행규칙#BJ0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_file_path": "항공안전법/시행규칙/서식/서식38_항공종사자 자격증명서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "citation",
@@ -1405,9 +1255,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "reference_id": "law:항공안전법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1430,12 +1278,9 @@
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "target_unit": "BJ0038",
-            "reference_id": "law:항공안전법시행규칙#FORM0038",
+            "reference_id": "law:항공안전법시행규칙#BJ0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_file_path": "항공안전법/시행규칙/서식/서식38_항공종사자 자격증명서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1454,18 +1299,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565337",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742309",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0017",
             "target_unit": "BJ0008",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BJ0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별지/별지8_항공영어구술능력증명시험 유효성 결과.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -1530,11 +1370,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0021",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -1566,11 +1402,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0022",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1589,18 +1421,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000286822&bylNo=0004&bylBrNo=00",
+            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000288454&bylNo=0004&bylBrNo=00",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0022",
             "target_unit": "BYL0004",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별표/별표4_시험위원 직무교육(제22조제1항 관련).hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1620,11 +1447,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0022",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -1646,7 +1469,7 @@
         "article_title": "위원회의 구성",
         "chapter": "제4장 시험관리위원회 구성ㆍ운영",
         "chapter_path": "제4장 시험관리위원회 구성ㆍ운영",
-        "content": "제24조(위원회의 구성) ① 위원회는 위원장 1명을 포함하여 10명 이내의 위원으로 구성한다.② 위원장은 국토교통부 항공자격국제협력팀장으로 하고, 위원은 다음 각 호의 자로 한다.1. 한국교통안전공단 항공자격처장 또는 그 지정 대리인2. 평가기관의 장 또는 그 지정대리인(공단 외 평가기관이 지정된 경우에 한함)3. 평가인력기준에 해당하는 자 중 국토교통부장관이 위촉하는 자",
+        "content": "제24조(위원회의 구성) ① 위원회는 위원장 1명을 포함하여 10명 이내의 위원으로 구성한다.② 위원장은 국토교통부 항공자격팀장으로 하고, 위원은 다음 각 호의 자로 한다.1. 한국교통안전공단 항공자격처장 또는 그 지정 대리인2. 평가기관의 장 또는 그 지정대리인(공단 외 평가기관이 지정된 경우에 한함)3. 평가인력기준에 해당하는 자 중 국토교통부장관이 위촉하는 자",
         "enforcement_date": "",
         "relations": [],
         "images": [],
@@ -1677,8 +1500,8 @@
       {
         "article_no": "제27조",
         "article_title": "고유식별정보의 처리",
-        "chapter": "제5장 보 칙",
-        "chapter_path": "제5장 보 칙",
+        "chapter": "제5장 보칙",
+        "chapter_path": "제5장 보칙",
         "content": "제27조(고유식별정보의 처리) ① 공단등의 장은 영 제29조에 따라 고유식별정보가 포함된 정보를 처리할 수 있으며, 개인정보보호법령을 준수하여야 한다.② 제1항에 따른 정보의 보관기간은 다음 각 호와 같다.1. 응시자의 성적 : 영구2. 응시원서 정보 : 5년(정보 수집일에 해당하는 해의 말일부터 계산한다)",
         "enforcement_date": "",
         "relations": [
@@ -1700,9 +1523,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0027",
             "reference_id": "law:항공안전법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_git_path": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1722,9 +1543,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0027",
             "reference_id": "law:항공안전법시행령#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_git_path": "항공안전법/시행령/항공안전법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행령/항공안전법 시행령.json"
           }
         ],
         "images": [],
@@ -1733,8 +1552,8 @@
       {
         "article_no": "제28조",
         "article_title": "정보공개의 금지",
-        "chapter": "제5장 보 칙",
-        "chapter_path": "제5장 보 칙",
+        "chapter": "제5장 보칙",
+        "chapter_path": "제5장 보칙",
         "content": "제28조(정보공개의 금지) 공단등의 장은 시험업무를 수행하는 과정에서 알게 된 응시자에 대한 개인별 인적사항, 시험결과 등에 대한 정보에 대하여는 응시자의 동의 없이 이를 공개하여서는 아니된다.",
         "enforcement_date": "",
         "relations": [],
@@ -1744,8 +1563,8 @@
       {
         "article_no": "제29조",
         "article_title": "공단등에 대한 지도ㆍ감독",
-        "chapter": "제5장 보 칙",
-        "chapter_path": "제5장 보 칙",
+        "chapter": "제5장 보칙",
+        "chapter_path": "제5장 보칙",
         "content": "제29조(공단등에 대한 지도ㆍ감독) ① 국토교통부장관이 공단등의 장에게 위탁된 시험업무의 수행사항을 정기ㆍ수시로 지도ㆍ감독할 수 있으며, 지도ㆍ감독을 위하여 자료를 요청하는 경우 공단등의 장은 이에 응하여야 한다.② 공단등의 장은 규칙 제320조제2항에 따른 국토교통부장관의 심사에 대하여는 성실하게 응하여야 한다.③ 공단등의 장은 제2항에 따른 심사결과 지적된 사항에 대하여는 지체 없이 개선하고 그 결과를 국토교통부장관에게 보고하여야 한다.",
         "enforcement_date": "",
         "relations": [
@@ -1767,9 +1586,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0029",
             "reference_id": "law:항공안전법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           },
           {
             "relation_type": "citation",
@@ -1789,9 +1606,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0029",
             "reference_id": "law:항공안전법시행규칙#JO0320",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_git_path": "항공안전법/시행규칙/항공안전법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/시행규칙/항공안전법 시행규칙.json"
           }
         ],
         "images": [],
@@ -1800,8 +1615,8 @@
       {
         "article_no": "제30조",
         "article_title": "평가기관의 휴지 또는 폐지",
-        "chapter": "제5장 보 칙",
-        "chapter_path": "제5장 보 칙",
+        "chapter": "제5장 보칙",
+        "chapter_path": "제5장 보칙",
         "content": "제30조(평가기관의 휴지 또는 폐지) ① 평가기관은 시험업무를 휴지 하고자 하거나 평가기관의 지정을 자진하여 취소하고자 하는 경우에는 휴지 또는 폐지하고자 하는 날로부터 90일 전까지 별지 제9호서식의 신고서를 국토교통부장관에게 제출하여야 한다.② 제1항에 따른 휴지기간은 6개월을 초과할 수 없다.③ 국토교통부장관은 제1항에 따른 휴지 또는 폐지 신고서를 수리한 경우에는 이를 평가기관의 장에게 통보하고 휴지 또는 폐지에 관한 사항을 관보에 고시하여야 한다.",
         "enforcement_date": "",
         "relations": [
@@ -1822,18 +1637,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "35842",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565343",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742315",
             "resolve_method": "html",
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0030",
             "target_unit": "BJ0009",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_file_path": "항공영어구술능력증명시험 실시요령/별지/별지9_항공영어구술능력평가전문기관(휴지·폐지) 신고서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           }
         ],
         "images": [],
@@ -1842,8 +1652,8 @@
       {
         "article_no": "제31조",
         "article_title": "평가기관의 지정 취소",
-        "chapter": "제5장 보 칙",
-        "chapter_path": "제5장 보 칙",
+        "chapter": "제5장 보칙",
+        "chapter_path": "제5장 보칙",
         "content": "제31조(평가기관의 지정 취소) ① 국토교통부장관은 다음 각 호의 어느 하나에 해당하는 경우에는 평가기관의 지정을 취소할 수 있다.1. 거짓 또는 그 밖의 부정한 방법으로 지정을 받은 경우2. 평가기관으로 지정을 받은 후 1년 이내에 시험을 실시한 실적이 없는 경우3. 지정을 받은 때의 지정기준에 미달하거나 천재지변, 화재, 도난 등 정당한 사유 없이 지정기준을 위반한 경우4. 제18조에 따른 변경사항의 보고를 충실히 이행하지 아니한 경우5. 평가기관이 부정한 방법으로 시험을 실시하고 응시자의 등급을 결정한 경우② 국토교통부장관은 제1항에 따라 평가기관의 지정을 취소하고자 하는 경우에는 법 제134조를 준용한다.③ 국토교통부장관은 제1항에 따라 평가기관의 지정을 취소한 경우에는 이를 관보에 고시하여야 한다.",
         "enforcement_date": "",
         "relations": [
@@ -1865,11 +1675,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0031",
             "reference_id": "admrul:항공영어구술능력증명시험실시요령#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_git_path": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "항공영어구술능력증명시험 실시요령/항공영어구술능력증명시험 실시요령.json"
           },
           {
             "relation_type": "citation",
@@ -1889,9 +1695,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0031",
             "reference_id": "law:항공안전법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/법률/항공안전법.json",
-            "target_git_path": "항공안전법/법률/항공안전법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/법률/항공안전법.json"
           },
           {
             "relation_type": "citation",
@@ -1911,9 +1715,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0031",
             "reference_id": "law:항공안전법#JO0134",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/법률/항공안전법.json",
-            "target_git_path": "항공안전법/법률/항공안전법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "항공안전법/법률/항공안전법.json"
           }
         ],
         "images": [],
@@ -1922,8 +1724,8 @@
       {
         "article_no": "제32조",
         "article_title": "재검토기한",
-        "chapter": "제5장 보 칙",
-        "chapter_path": "제5장 보 칙",
+        "chapter": "제5장 보칙",
+        "chapter_path": "제5장 보칙",
         "content": "제32조(재검토기한) 국토교통부장관은 이 고시에 대하여 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 2027년 1월 1일 기준으로 매 3년이 되는 시점(매 3년째의 12월 31일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 하여야 한다.",
         "enforcement_date": "",
         "relations": [
@@ -1945,11 +1747,7 @@
             "source_provision_id": "admrul:항공영어구술능력증명시험실시요령#JO0032",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
           }
         ],
         "images": [],
@@ -1964,10 +1762,10 @@
       "content": "부칙 (「부품등제작자증명 기준」 등 11개 국토교통부 고시 재발령) <제2015-310호,2015. 5. 12.>제1조(시행일) 이 고시는 발령한 날부터 시행한다.제2조(기존 고시의 폐지) ①부터 ⑩까지 생략⑪ 항공영어구술능력증명시험 실시요령(국토교통부 고시 제2014-462호)은 이를 폐지한다.",
       "provision_id": "admrul:항공영어구술능력증명시험실시요령#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000286822",
+      "source_mst": "2100000288454",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20261020"
+      "version_enforcement_date": "20261126"
     },
     {
       "promulgation_date": "20170614",
@@ -1975,10 +1773,10 @@
       "content": "부칙 <제2017-407호,2017. 6. 14.>이 고시는 고시한 날부터 시행한다.",
       "provision_id": "admrul:항공영어구술능력증명시험실시요령#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000286822",
+      "source_mst": "2100000288454",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20261020"
+      "version_enforcement_date": "20261126"
     },
     {
       "promulgation_date": "20170901",
@@ -1986,10 +1784,10 @@
       "content": "부칙 <제2017-594호,2017. 9. 1.>제1조(시행일) 이 고시는 2017년 9월 1일부터 시행한다.제2조(듣기시험 면제에 관한 적용례) 제16조제6항의 개정규정은 이 고시 시행 후 최초로 항공영어구술능력증명시험에 응시하는 사람부터 적용한다.",
       "provision_id": "admrul:항공영어구술능력증명시험실시요령#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000286822",
+      "source_mst": "2100000288454",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20261020"
+      "version_enforcement_date": "20261126"
     },
     {
       "promulgation_date": "20180521",
@@ -1997,10 +1795,10 @@
       "content": "부칙(항공신체검사증명 등에 관한 규정 등 14개 국토교통부고시 일괄개정) <제2018-299호,2018. 5. 18.>이 고시는 발령한 날부터 시행한다.",
       "provision_id": "admrul:항공영어구술능력증명시험실시요령#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000286822",
+      "source_mst": "2100000288454",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20261020"
+      "version_enforcement_date": "20261126"
     },
     {
       "promulgation_date": "20190117",
@@ -2008,10 +1806,10 @@
       "content": "부칙 <제2019-38호,2019. 1. 17.>제1조(시행일) 이 요령은 고시한 날부터 시행한다.제2조(듣기시험 유효기간에 관한 경과조치) 이 요령 시행 당시 듣기시험에 합격한 자는 종전의 요령 제16조제6항에 따른 듣기시험의 유효기간이 남아 있음에도 불구하고, 2019년 1월 31일까지만 말하기시험에 응시할 수 있다.",
       "provision_id": "admrul:항공영어구술능력증명시험실시요령#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000286822",
+      "source_mst": "2100000288454",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20261020"
+      "version_enforcement_date": "20261126"
     },
     {
       "promulgation_date": "20191220",
@@ -2019,10 +1817,10 @@
       "content": "부칙 <제2019-857호,2019. 12. 20.>제1조(시행일) 이 요령은 고시한 날부터 시행한다.",
       "provision_id": "admrul:항공영어구술능력증명시험실시요령#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000286822",
+      "source_mst": "2100000288454",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20261020"
+      "version_enforcement_date": "20261126"
     },
     {
       "promulgation_date": "20200611",
@@ -2030,10 +1828,10 @@
       "content": "부칙 <제2020-441호,2020. 6. 11.>제1조(시행일) 이 고시는 발령한 날부터 시행한다. 다만, 제14조제1항 및 제2항의 개정규정은 2021년 1월 1일부터 시행한다.제2조(항공영어구술능력증명시험 채점의 적용례) 별표2의 개정규정은 이 고시 시행 후 항공영어구술능력증명시험 응시원서를 접수하는 경우부터 적용한다.",
       "provision_id": "admrul:항공영어구술능력증명시험실시요령#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000286822",
+      "source_mst": "2100000288454",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20261020"
+      "version_enforcement_date": "20261126"
     },
     {
       "promulgation_date": "20210303",
@@ -2041,10 +1839,10 @@
       "content": "부칙 <제2021-222호, 2021. 3. 3.>제1조(시행일) 이 고시는 발령한 날부터 시행한다. 다만, 제7조제1항제3호의 개정규정은 2021년 4월 1일부터 시행한다.",
       "provision_id": "admrul:항공영어구술능력증명시험실시요령#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000286822",
+      "source_mst": "2100000288454",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20261020"
+      "version_enforcement_date": "20261126"
     }
   ],
   "appendices": [
@@ -2056,18 +1854,18 @@
       "enforcement_date": "",
       "content": "■ 항공영어구술능력증명시험 실시요령 [별표 1] <개정 2026. 08. 00>\n항공영어구술능력증명 시험문제 구성(제12조제2항 관련)\n1. 항공영어구술능력증명시험 문제 구성은 다음과 같다.\n가. 5등급 이하 시험문제(CBT 평가방식)\n┌───────────────────────┬─────┬───┐\n│출제영역                                      │소요시간  │문항수│\n│                                              │(분)      │      │\n┝━━━┯━━━┯━━━━━━━━━━━━━━━┿━━━━━┿━━━┥\n│PART1 │Task A│상대 교신에 따른 복창확인     │4         │4     │\n│      ├───┼───────────────┼─────┼───┤\n│      │Task B│짧은 교신 청해 및 응대        │6         │6     │\n├───┼───┼───────────────┼─────┼───┤\n│PART2 │Task A│연속/복합 교신 청해 및 응대   │15        │10    │\n│      ├───┼───────────────┼─────┼───┤\n│      │Task B│비정상/비상 상황의 역할극 수행│10        │8     │\n│      ├───┼───────────────┼─────┼───┤\n│      │Task C│비정상 교신 상황              │5         │2     │\n├───┴───┴───────────────┴─────┼───┤\n│ 총 평가시간 : 최대 50분                                  │30개  │\n└─────────────────────────────┴───┘\n나. 6등급 시험 문제(인터뷰 방식)\n┌────────────────────┬──────┐\n│출제영역                                │소요시간(분)│\n┝━━━┯━━━┯━━━━━━━━━━━━┿━━━━━━┥\n│PART1 │-     │자기소개                │2           │\n│      ├───┼────────────┼──────┤\n│      │Task A│역할극 수행             │5           │\n│      ├───┼────────────┼──────┤\n│      │Task B│교신상황듣고 요약하기   │5           │\n├───┼───┼────────────┼──────┤\n│PART2 │Task A│그림(사진) 묘사         │5           │\n│      ├───┼────────────┼──────┤\n│      │Task B│설명 및 논의상황 이끌기 │5           │\n│      ├───┼────────────┼──────┤\n│      │Task C│토의하기                │5           │\n├───┴───┴────────────┴──────┤\n│총 평가시간 : 30분 ~ 40분                             │\n│* 인터뷰 방식에 특성상 유동적일 수 있음               │\n└───────────────────────────┘",
       "is_file_only": false,
-      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000286822&bylNo=0001&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565349",
+      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000288454&bylNo=0001&bylBrNo=00",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742119",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565345",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742115",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565349",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742119",
           "name": "",
           "file_store_url": ""
         }
@@ -2087,18 +1885,18 @@
       "enforcement_date": "",
       "content": "■ 항공영어구술능력증명시험 실시요령 [별표 2] <개정 2026. 08. 00>\n5등급 이하 시험 채점 기준(제16조제2항 관련)\n1. 항공영어구술능력증명시험 5등급 이하 시험 채점 기준은 다음과 같다.\n┌──────┬──────────────┬───────────────┐\n│구 분       │정 의                       │적 용                         │\n┝━━━━━━┿━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━┥\n│원점수      │평가위원이 부여한 점수      │ 1∼5점 (문항별 상이)         │\n├──────┴──────────────┴───────────────┤\n│↓                                                                        │\n├──────┬──────────────┬─────┬─────────┤\n│반영점수    │원점수에 문항의 난이도를    │PART 1    │0점 × 4개 = 0점  │\n│            │고려하여 실제 반영될 값으로 │TASK A*   │3점이하 × 2개    │\n│            │변환한 점수                 │          │이상 = 3점        │\n│            │                            │          │그 외에는 4점     │\n│            │                            ├─────┼────┬────┤\n│            │                            │PART 1    │0점 =0점│3=2.9점 │\n│            │                            │TASK B**  │1=0.7점 │4=4점   │\n│            │                            │          │2=1.3점 │5=5점   │\n├──────┴──────────────┴─────┴────┴────┤\n│↓                                                                        │\n├──────┬──────────────┬───────────────┤\n│가중치점수  │반영점수를 전체 (100%)에    │PART 1 TASK A － 최대 20%     │\n│            │대한 비중으로 나타낸 점수   │PART 1 TASK B － 최대 20%     │\n│            │                            │PART 2 TASK A  - 최대 20%     │\n│            │                            │PART 2 TASK B  - 최대 30%     │\n│            │                            │PART 2 TASK C  - 최대 10%     │\n├──────┴──────────────┴───────────────┤\n│↓                                                                        │\n├──────┬──────────────┬───────────────┤\n│항목별 등급 │모든 TASK의 동일항목        │LEVEL 5 : 90이상∼100%        │\n│            │가중치를 합산하여 등급      │LEVEL 4 : 75이상∼90%미만     │\n│            │산출표에 의해 결정          │LEVEL 3 : 60이상∼75%미만     │\n│            │                            │LEVEL 2 : 35이상∼60%미만     │\n│            │                            │LEVEL 1 : 35%미만             │\n├──────┴──────────────┴───────────────┤\n│항목은 6가지평가영역(발음, 어휘, 문장구조, 이해력, 응대능력, 유창성)을    │\n│말한다.                                                                   │\n└─────────────────────────────────────┘\n* (PART 1 TASK A) 총 4문항으로 각 문항을 원점수(0,3,4)로 평가한다 반영점수 계산은 항목별로 계산하되, 원점수 0이 4개이면 0으로, 3이하가 2개 이상이면 3, 나머지 경우는 4로 계산한다. 반영점수를 아래의 표와 같이 가중치를 적용한다.\n┌────┬────┬────────┬──────┐\n│원점수  │0점×4개│3점이하×2개이상│그 외의 경우│\n┝━━━━┿━━━━┿━━━━━━━━┿━━━━━━┥\n│반영점수│0       │3               │4           │\n├────┼────┼────────┼──────┤\n│가중치  │0       │15%             │20%         │\n└────┴────┴────────┴──────┘\n** (PART 1 TASK B) 6개의 문항으로 구성되며, 각 문항에 대하여 6개 항목에 원점수(0,1,2,3,4,5)로 채점한다. 원점수를 아래표의 반영점수로 환산하고(0, 0.7, 1.3, 2.9, 4, 5), 항목별로 반영점수들을 평균하여 4를 곱한 후 소수점 첫 자리에서 반올림한다. (단 2.5이상 3.5미만은 2로, 1이상 2.5미만은 1로, 1미만은 0으로 한다.)\n┌─────┬─┬──┬──┬──┬─┬─┐\n│원점수    │0 │1   │2   │3   │4 │5 │\n┝━━━━━┿━┿━━┿━━┿━━┿━┿━┥\n│반영점수  │0 │0.7 │1.3 │2.9 │4 │5 │\n├─────┼─┴──┴──┴──┴─┴─┤\n│가중치점수│                            │\n│          │     = 반영점수 평균 × 4   │\n└─────┴──────────────┘\nㅇ (PART 2 점수산출) 평가위원이 입력한  원점수(0,1,2,3,4,5)를  그대로 반영점수로 전환하여 각 태스크별 가중치를 적용한다.\n┌────────────┬────────┬─────┐\n│태스크                  │원점수=반영점수 │가중치(%) │\n┝━━━━━━━━━━━━┿━━━━━━━━┿━━━━━┥\n│TASK A                  │5               │20        │\n│(개별 문항으로 평가 후  ├────────┼─────┤\n│평균산출)               │4               │15        │\n│                        ├────────┼─────┤\n│                        │3               │10        │\n│                        ├────────┼─────┤\n│                        │2               │5         │\n│                        ├────────┼─────┤\n│                        │1               │1         │\n│                        ├────────┼─────┤\n│                        │무응답          │0         │\n├────────────┼────────┼─────┤\n│TASK B                  │5               │30        │\n│(개별 문항으로 평가 후  ├────────┼─────┤\n│평균산출)               │4               │25        │\n│                        ├────────┼─────┤\n│                        │3               │20        │\n│                        ├────────┼─────┤\n│                        │2               │10        │\n│                        ├────────┼─────┤\n│                        │1               │1         │\n│                        ├────────┼─────┤\n│                        │무응답          │0         │\n├────────────┼────────┼─────┤\n│TASK C                  │5               │10        │\n│(개별 문항으로 평가 후  ├────────┼─────┤\n│평균산출)               │4               │7.5       │\n│                        ├────────┼─────┤\n│                        │3               │5         │\n│                        ├────────┼─────┤\n│                        │2               │2.5       │\n│                        ├────────┼─────┤\n│                        │1               │1         │\n│                        ├────────┼─────┤\n│                        │무응답          │0         │\n└────────────┴────────┴─────┘\nㅇ (최종부여) 5개의 태스크에 대한 동일 항목별 점수를 합하여 다음의 등급 환산표를 기준으로 항목별 등급을 결정하고, 결정된 6개 항목의 등급중 가장 낮은 등급을 해당 해당평가위원이 응시자에게 부여하는 등급으로 한다.",
       "is_file_only": false,
-      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000286822&bylNo=0002&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565359",
+      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000288454&bylNo=0002&bylBrNo=00",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742129",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565351",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742121",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565359",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742129",
           "name": "",
           "file_store_url": ""
         }
@@ -2118,18 +1916,18 @@
       "enforcement_date": "",
       "content": "■ 항공영어구술능력증명시험 실시요령 [별표 3] <개정 2026. 08. 00>\n등급 환산표(제16조제2항 관련)\n1. 항공영어구술능력증명시험 등급 환산 기준은 다음과 같다.\n┌────┬─────┬─────┬─────┬────┐\n│LEVEL 5 │LEVEL 4   │LEVEL 3   │LEVEL 2   │LEVEL 1 │\n┝━━━━┿━━━━━┿━━━━━┿━━━━━┿━━━━┥\n│90% 이상│75% 이상~ │60% 이상~ │35% 이상~ │35% 미만│\n│~100%   │90% 미만  │75% 미만  │60% 미만  │        │\n└────┴─────┴─────┴─────┴────┘",
       "is_file_only": false,
-      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000286822&bylNo=0003&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565365",
+      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000288454&bylNo=0003&bylBrNo=00",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742135",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565361",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742131",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565365",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742135",
           "name": "",
           "file_store_url": ""
         }
@@ -2149,18 +1947,18 @@
       "enforcement_date": "",
       "content": "■ 항공영어구술능력증명시험 실시요령 [별표 4] <개정 2026. 08. 00>\n시험위원 직무교육(제22조제1항 관련)\n1. 항공영어구술능력증명 시험위원 직무교육 기준은 다음과 같다.\n┌─────────────────────┬──────────────┐\n│교육내용                                  │교육시간                    │\n│                                          │(교육시기)                  │\n│                                          ├───────┬──────┤\n│                                          │초기교육      │정기교육    │\n│                                          │(최초 위촉시) │(매년)      │\n┝━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━┿━━━━━━┥\n│ 1. 항공영어 관련 규정                    │6시간         │6시간       │\n│   - ICAO Annex 1 및 Doc 9835, Doc10197   │              │            │\n│   - 항공영어구술능력증명시험 실시요령 등 │              │            │\n├─────────────────────┼───────┼──────┤\n│ 2. 항공업무의 이해                       │5시간         │-           │\n│   - 항공운항/교통업무 개요               │              │            │\n│   - 항공기상의 이해                      │              │            │\n│   - 항공운항 관련 비상상황에 대한 이해   │              │            │\n│   - 항공무선통신 환경 등                 │              │            │\n├─────────────────────┼───────┼──────┤\n│ 3. 시험평가 이해 및 평가 실습 훈련       │20시간        │14시간      │\n│   - 샘플링 평가(실전 연습)               │              │            │\n│   - Rating Scale 기준 정립 등            │              │            │\n│   - 표준화 교육                          │              │            │\n├─────────────────────┼───────┼──────┤\n│ 4. 항공영어시험제도 관련 국제 동향       │1시간         │2시간       │\n├─────────────────────┼───────┼──────┤\n│ 5. 항공사고와 인적 요인                  │2시간         │-           │\n├─────────────────────┼───────┼──────┤\n│ 6. 청렴교육                              │1시간         │1시간       │\n├─────────────────────┼───────┼──────┤\n│ 7. 정보보안                              │1시간         │1시간       │\n├─────────────────────┼───────┼──────┤\n│ 8 지식 및 실기평가(모의시험)             │4시간         │-           │\n├─────────────────────┼───────┼──────┤\n│총 계                                     │40시간        │24시간      │\n└─────────────────────┴───────┴──────┘\n* (교육방식) 강의(집합, 온라인), 국가기관 온라인 교육 수강, 토론 교육 등\n",
       "is_file_only": false,
-      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000286822&bylNo=0004&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565371",
+      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000288454&bylNo=0004&bylBrNo=00",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742261",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565367",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742137",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565371",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742261",
           "name": "",
           "file_store_url": ""
         }
@@ -2181,17 +1979,17 @@
       "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제1호서식]\n┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓\n┃                                                                            ┃\n┃서  약  서                                                                  ┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃본인은 「항공안전법」제135조제7항 및 같은 법 시행령 제26조제8항에           ┃\n┃의하여 항공영어구술능력 증명시험의 실시에 관한 업무를 수행함에 있어,        ┃\n┃관련 규정에 따라 신의ㆍ성실의 원칙에 의하여 공정하고 철저하게 임하도        ┃\n┃록 하겠으며 「항공안전법」제135조제7항의 규정을 숙지하였음을 서약합니       ┃\n┃다.                                                                         ┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃                                 년    월    일                             ┃\n┃                                                                            ┃\n┃                                 서  약  인                   (서명 또는 인)┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃                                                                            ┃\n┃   한국교통안전공단 이사장 또는 평가기관장 귀하                             ┃\n┃                                                                            ┃\n┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565295",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742267",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565291",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742263",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565295",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742267",
           "name": "",
           "file_store_url": ""
         }
@@ -2212,17 +2010,17 @@
       "content": "\n■ 항공영어구술능력증명시험 실시요령 [별지 제2호서식]\n\n항공영어구술능력증명시험 응시원서\n──────┬──┬───────┬─────────────────────────────────────────────────\n응시번호  │    │접수번호      │\n──────┴──┴───────┴─────────────────────────────────────────────────\n\n────┬──┬───────┬───────────────────────────────────────────────────\n응시자│성명│한글          │주민등록번호\n│    │              │※ For the foreigner, Date of Birth and Passport Number\n│    ├───────┼───────────────────────────────────────────────────\n│    │영문          │성별\n│    │              │[  ]남     [  ]여\n├──┴───────┼───────────────────────────────────────────────────\n│전화번호            │전자우편주소(E-Mail)\n├──────────┼───────────────────────────────────────────────────\n│국적                │소속\n├──────────┴───────────────────────────────────────────────────\n│주소\n├──────────────────────────────────────────────────────────────\n│응시분야\n│[  ]조종   [  ]항공교통관제(□ 비행장관제 □ 접근관제 □ 지역관제)  [ ]\n│무선통신\n├──────────────────────────────────────────────────────────────\n│응시등급\n│ [  ] 5등급 이하          [  ] 6등급\n├──────────────────────────────────────────────────────────────\n│자격사항\n│[  ]자가용조종사  [  ]사업용조종사  [  ]운송용조종사  [  ]항공교통관제사  [  ]없음\n────┴──────────────────────────────────────────────────────────────\n위와 같이    년도 제   차 항공영어구술능력증명시험에 응시하고자 응시원서를 제출\n하며, 본인이 위에 기재한 사항은 사실과 다르지 않음을 확인합니다.\n\n년     월     일\n\n응시자                         (서명 또는 인)\n\n한국교통안전공단이사장 또는   귀하\n평가기관장\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n자르는 선\n━━━━━━━━━            ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n───────┬───────────────────────────────────────────────────────────\n응시번호    │   년도 제   차 항공영어구술능력증명시험 응시표\n───────┤\n│\n────┬──┴────────┬──────────────────────────────────────────────────\n성명  │ 한글                 │ 생년월일\n├───────────┤\n│ 영문                 │\n────┴───────────┴──────────────────────────────────────────────────\n년     월     일\n\n┏━━┓\n한국교통안전공단이사장 또는 ┃직인┃\n평가기관장                  ┃    ┃\n┗━━┛\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n─────┬──────────────────────────────┬──────────────────────────────\n첨부서류│ 유효한 5등급의 항공영어구술능력증명(6등급 시험 응시자에 한 │수수료\n│정합니다)                                                   │「항공안전법 시행규칙」\n│                                                            │제321조에서 정한 수수료\n─────┴──────────────────────────────┴──────────────────────────────\n\n───────────────────────────────────────────────────────────────────\n응시자 주의사항\n───────────────────────────────────────────────────────────────────\n1. 수험자는 본 응시표와 신분증(주민등록증, 운전면허증, 여권, 청소년증, 항공종사자 자격증명)을 지참해야 시험에 응시할 수 있습니다.\n2. 시험장에서는 이동전화, 카메라, 휴대용 개인정보단말기(PDA) 등의 소지를 금합니다.\n3. 부정행위자나 응시자 주의사항 또는 감독관의 지시에 따르지 않는 사람은 즉시 퇴실 조치하고, 시험을 무효로 합니다.\n4. 시험을 보는 도중에 부정행위를 한 자에 대해서는 그 시험을 무효로 합니다.\n5. 무선통신 분야는 「항공안전법」 제45조제1항제3호의 업무에 종사하는 사람 혹은 종사하려는 사람에 한정하여 응시가 가능합니다.\n6. 6등급 항공영어구술능력증명시험에 응시하려는 경우에는 응시원서 접수 당시 유효한 5등급의 항공영어구술능력증명을 보유해야 합니\n다.\n───────────────────────────────────────────────────────────────────\n210mm×297mm[백상지(80g/㎡) 또는 중질지(80g/㎡)]\n",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565301",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742273",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565297",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742269",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565301",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742273",
           "name": "",
           "file_store_url": ""
         }
@@ -2240,20 +2038,20 @@
       "kind": "별지",
       "title": "시험위원 효력정지·해촉에 대한 이의신청서",
       "enforcement_date": "",
-      "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제3호서식] <개정 2026. 08. 00>\n\n시험위원 효력정지·해촉에 대한 이의신청서\n\n※ 색상이 어두운 난은 신청인이 작성하지 아니하며, [  ]에는 해당되는 곳에 √표를 합니다.\n────────┬──────────────────────────────────────\n접수번호      │접수일자\n────────┴──────────────────────────────────────\n\n───────┬───────────────────────────────────────\n이의신청분야│【  】 효력정지, 【  】 해촉\n━━━━━━━┿━━┯━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n신청인      │성명│전화번호\n├──┼────────────────────────────────────\n│주소│이메일\n───────┴──┴────────────────────────────────────\n\n───────┬───────────────────────────────────────\n결과통지    │년     월     일\n받은 날     │\n━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n결과통지    │\n내용        │\n━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n불복의 이유 │\n│ ※ 내용이 많은 경우 별지에 작성 가능합니다.\n───────┴───────────────────────────────────────\n「항공영어구술능력증명시험 실시요령」 제9조에 따라 위와 같이 이의 신청을 합니다.\n\n년      월      일\n\n신청인 성명 :               (서명 또는 인)\n───────────────────────────────────────────────\n한국교통안전공단 이사장 또는 평가기관장   귀하\n───────────────────────────────────────────────",
+      "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제3호서식] <개정 2026. 08. 00>\n\n시험위원 효력정지ㆍ해촉에 대한 이의신청서\n\n※ 색상이 어두운 난은 신청인이 작성하지 아니하며, [  ]에는 해당되는 곳에 √표를 합니다.\n────────┬──────────────────────────────────────\n접수번호      │접수일자\n────────┴──────────────────────────────────────\n\n───────┬───────────────────────────────────────\n이의신청분야│[  ] 효력정지, [  ] 해촉\n━━━━━━━┿━━┯━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n신청인      │성명│전화번호\n├──┼────────────────────────────────────\n│주소│이메일\n───────┴──┴────────────────────────────────────\n\n───────┬───────────────────────────────────────\n결과통지    │년     월     일\n받은 날     │\n━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n결과통지    │\n내용        │\n━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n불복의 이유 │\n│ ※ 내용이 많은 경우 별지에 작성 가능합니다.\n───────┴───────────────────────────────────────\n「항공영어구술능력증명시험 실시요령」 제9조에 따라 위와 같이 이의 신청을 합니다.\n\n년      월      일\n\n신청인 성명 :               (서명 또는 인)\n───────────────────────────────────────────────\n한국교통안전공단 이사장 또는 평가기관장   귀하\n───────────────────────────────────────────────",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565307",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742279",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565303",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742275",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565307",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742279",
           "name": "",
           "file_store_url": ""
         }
@@ -2274,17 +2072,17 @@
       "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제4호서식] <개정 2026. 08. 00>\n응시원서 접수대장\n┏━━┯━━┯━━━━━━┯━━━┯━━━━┯━━━━━┯━━━┓\n┃응시│응시│성   명     │분야/ │소속기관│생년월일  │연락처┃\n┃번호│날짜│(한글/영문) │등급  │        │(여권번호)│      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┠──┼──┼──────┼───┼────┼─────┼───┨\n┃    │    │            │      │        │          │      ┃\n┗━━┷━━┷━━━━━━┷━━━┷━━━━┷━━━━━┷━━━┛",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565313",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742285",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565309",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742281",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565313",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742285",
           "name": "",
           "file_store_url": ""
         }
@@ -2305,17 +2103,17 @@
       "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제5호서식] <신설 2026. 08 00.>\n시험결과 통보 서식\n┌────────┐\nENGLISH PROFICIENCY TEST FOR          │<성적통지일>    │\nAVIATION                              │   년   월   일 │\n└────────┘\n\n┏━━━━━━┯━━━━━┯━━━━┯━━━━━━━━━━┓\n┃성명        │          │생년월일│                    ┃\n┃(NAME)      │          │(D.O.B) │                    ┃\n┠──────┼─────┼────┼──────────┨\n┃시험일      │          │응시분야│                    ┃\n┃(TEST DATE) │          │(FIELD) │                    ┃\n┗━━━━━━┷━━━━━┷━━━━┷━━━━━━━━━━┛\n┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓\n┃영역 A 과업 수행 역량(PROFILE A : Task Performance)1)                                               ┃\n┃        ┌────────┬──────┬──────┬─────┬────────┬───────┨\n┃등급    │발음            │문장구조    │어휘        │유창성    │이해도          │상호작용      ┃\n┃(LEVEL) │(Pronunciation) │(Structure) │(Vocabulary)│(Fluency) │(Comprehension) │(Interaction) ┃\n┃        ├────────┼──────┼──────┼─────┼────────┼───────┨\n┃        │                │            │            │          │                │              ┃\n┠────┴────────┴──────┴──────┴─────┴────────┴───────┨\n┃최종 등급은 [      ] 입니다.                                                                        ┃\n┃(Your Level is [ 등급 숫자 표기 ])2)                                                                ┃\n┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛\n┏━━━━━━━━━━━━━━━━━━━━━━━━┓\n┃영역 B. 평가 결과 설명(PROFILE B : Description3)┃\n┠──────────┬─────────────┨\n┃발음 (Pronunciation)│ 유창성(Fluency)          ┃\n┠──────────┼─────────────┨\n┃                    │                          ┃\n┠──────────┼─────────────┨\n┃ 문장구조(Structure)│ 이해도(Comprehension)    ┃\n┠──────────┼─────────────┨\n┃                    │                          ┃\n┠──────────┼─────────────┨\n┃ 어휘(Vocabulary)   │ 상호작용(Interaction)    ┃\n┠──────────┼─────────────┨\n┃                    │                          ┃\n┗━━━━━━━━━━┷━━━━━━━━━━━━━┛\n┏━━┓\n한국교통안전공단 이사장 또는  ┃직인┃\n평가기관장                    ┃    ┃\n┗━━┛\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n기재요령\n────────────────────────────────────────────────────────────\n1)「항공안전법 시행규칙」별표 11 ‘항공영어구술능력 등급기준’에 따른 해당 등급 숫자 표기\n2) 등급 숫자표기. 단, 3등급 이하인 경우 “ICAO ANNEX1 제1.2.9.4에 따른 항공영어 숙련도 요건을 충족하지 아니함”으로\n작성\n3)「항공안전법 시행규칙」별표 11 ‘항공영어구술능력 등급기준’에 따른 등급별 해당 내용 작성\n────────────────────────────────────────────────────────────",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565319",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742291",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565315",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742287",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565319",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742291",
           "name": "",
           "file_store_url": ""
         }
@@ -2336,17 +2134,17 @@
       "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제6호서식] <신설 2026. 08 00.>\n\n항공영어구술증명시험 결과에 관한 이의신청서\n\n※ 색상이 어두운 난은 신청인이 작성하지 아니합니다.\n────────────┬───────────────────────┬─────────────────\n접수번호              │접수일시                                      │처리기간    30일\n────────────┴───────────────────────┴─────────────────\n\n─────┬───────────────────┬────────────────────────────\n신청인 │성명                                  │생년월일\n├───────────────────┼────────────────────────────\n│전화번호(휴대폰)                      │이메일\n├───────────────────┴────────────────────────────\n│주소\n│\n─────┴────────────────────────────────────────────────\n\n──────────────────────────────────────────────────────\n처분통지를 받은 날(또는 처분이 있는 것을 처음으로 안 날)\n\n년       월       일\n──────────────────────────────────────────────────────\n통지된 사항 또는 처분의 내용\n\n\n──────────────────────────────────────────────────────\n불복의 이유 ※ 내용이 많은 경우 별지에 작성 가능합니다.\n\n\n\n──────────────────────────────────────────────────────\n「항공영어구술능력증명시험 실시요령」제17조제1항에 따라 항공영어구술능력증명시험 결과에 관한\n이의신청서를 제출합니다.\n\n년       월       일\n\n신청인 성명 :                                (서명 또는 인)\n\n한국교통안전공단 이사장 또는 평가기관장                                                      귀하\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n처리절차\n──────────────────────────────────────────────────────\n\n┌───────┐    ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────┐\n│신청서 작성   │?  │접 수             │?│심 사             │?│결 재             │?│결과 통지 │\n└───────┘    └─────────┘  └─────────┘  └─────────┘  └─────┘\n신청인          제출  한국교통안전공단        한국교통안전공단        한국교통안전공단    통  신청인\n*발표일로부터         또는                    또는                    또는                지\n30일                  평가기관                평가기관                평가기관\n(시험담당 부서)         (시험담당 부서)         (시험담당 부서)\n──────────────────────────────────────────────────────\n210mm×297mm[백상지(80g/㎡) 또는 중질지(80g/㎡)]\n",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565325",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742297",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565321",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742293",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565325",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742297",
           "name": "",
           "file_store_url": ""
         }
@@ -2367,17 +2165,17 @@
       "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제7호서식]  <개정 2026. 08. 00>\n항공영어구술능력증명시험 결과통보서\n┏━━┯━━┯━━━━━━┯━━━━┯━━━━━┯━━━━┯━━┓\n┃응시│응시│성   명     │소속기관│생년월일  │응시분야│최종┃\n┃번호│날짜│(한글/영문) │        │(여권번호)│        │등급┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┠──┼──┼──────┼────┼─────┼────┼──┨\n┃    │    │            │        │          │        │    ┃\n┗━━┷━━┷━━━━━━┷━━━━┷━━━━━┷━━━━┷━━┛",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565331",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742303",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565327",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742299",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565331",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742303",
           "name": "",
           "file_store_url": ""
         }
@@ -2398,17 +2196,17 @@
       "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제8호서식]  <신설 2026. 08. 00>\n항공영어구술능력증명시험 유효성 결과\n1. 항공영어구술능력증명 유효성 현황(총괄)\n┌───┬──────┬───────────┬─────────────────────┐\n│구분  │유효성      │기한내 취득           │기한내 미취득                             │\n│      │만료인원(명)├───┬───┬───┼────┬────┬───────────┤\n│      │            │6등급 │5등급 │4등급 │재취득1)│응시후  │미응시3)              │\n│      │            │      │      │      │        │미취득2)│                      │\n┝━━━┿━━━━━━┿━━━┿━━━┿━━━┿━━━━┿━━━━┿━━━━━━━━━━━┥\n│합  계│            │      │      │      │        │        │                      │\n├───┼──────┼───┼───┼───┼────┼────┼───────────┤\n│조종사│            │      │      │      │        │        │                      │\n├───┼──────┼───┼───┼───┼────┼────┼───────────┤\n│관제사│            │      │      │      │        │        │                      │\n└───┴──────┴───┴───┴───┴────┴────┴───────────┘\n\n┌────────────────────────────────────────────┐\n│※ 기재요령: 1) 재취득: 항공영어구술능력증명 유효기간 만료 후 재취득                    │\n│    2) 응시 후 미취득: 항공영어구술능력증명 유효 기간 내 응시하였으나 재취득하지 못함   │\n│           3) 미응시 : 종전 증명의 유효기간 만료 전후로 기준일까지 응시 이력이 없는 경우│\n└────────────────────────────────────────────┘\n2. 기한내 미취득 인원 상세\n┌──┬──┬──┬─────┬─────┬─────┬────┬─────┐\n│소속│종별│성명│종전증명  │기간내    │기간내    │현등급4)│상실      │\n│    │    │    │유효기간1)│응시횟수2)│최종등급3)│        │기간5)    │\n┝━━┿━━┿━━┿━━━━━┿━━━━━┿━━━━━┿━━━━┿━━━━━┥\n│    │    │    │          │          │          │        │          │\n├──┼──┼──┼─────┼─────┼─────┼────┼─────┤\n│    │    │    │          │          │          │        │          │\n├──┼──┼──┼─────┼─────┼─────┼────┼─────┤\n│    │    │    │          │          │          │        │          │\n├──┼──┼──┼─────┼─────┼─────┼────┼─────┤\n│    │    │    │          │          │          │        │          │\n├──┼──┼──┼─────┼─────┼─────┼────┼─────┤\n│    │    │    │          │          │          │        │          │\n├──┼──┼──┼─────┼─────┼─────┼────┼─────┤\n│    │    │    │          │          │          │        │          │\n└──┴──┴──┴─────┴─────┴─────┴────┴─────┘\n\n┌─────────────────────────────────────┐\n│※ 기재요령: 1) 현재 유효한 항공영어구술능력증명 취득 전 증명서 유효기간  │\n│    2) 유효기간 내 항공영어구술능력증명시험 응시 횟수                     │\n│            3) 유효기간 내 항공영어구술능력증명시험 결과 중 가장 높은 등급│\n│             4) 현재 유효한 항공영어구술능력증명 등급                     │\n│             5) 유효기간 만료 이후 항공영어구술능력증명 취득 전까지 기간  │\n└─────────────────────────────────────┘",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565337",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742309",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565333",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742305",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565337",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742309",
           "name": "",
           "file_store_url": ""
         }
@@ -2426,20 +2224,20 @@
       "kind": "별지",
       "title": "항공영어구술능력평가전문기관(휴지·폐지) 신고서",
       "enforcement_date": "",
-      "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제9호서식]  <개정 2026. 08. 00>\n\n항공영어구술능력평가전문기관\n(□ 휴지ㆍ□ 폐지) 신고서\n※ 색상이 어두운 난은 신고인이 작성하지 아니합니다.\n───────────┬───┬─────────────────────────────────\n접수번호            │접수일│처리기한  7일\n───────────┴───┴─────────────────────────────────\n\n──────┬────┬─────────────────────────────────────\n신고인    │성명    │\n│(대표자)│\n├────┼─────────────────────────────────────\n│기 관 명│\n├────┼─────────────────────────────────────\n│소 재 지│                                 (전화번호:          )\n━━━━━━┿━━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n휴지      │휴지예정│       일(    년    월    일 ~     년    월    일)\n예정기간  │기간    │\n또는      ├────┼─────────────────────────────────────\n폐지예정일│폐지예정│년    월    일\n│일자    │\n━━━━━━┿━━━━┷━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n휴지 또는 │\n폐지사유  │\n──────┴──────────────────────────────────────────\n「항공안전법」제135조제7항, 같은 법 시행령 제26조제8항 및 같은 법 시행규칙 제319조에 따라\n항공영어구술능력증명시험의 실시에 관한 업무를 위하여 지정된 전문기관의 ([ ]휴지ㆍ[ ]폐지)를\n항공영어구술능력증명시험 실시요령 제30조에 따라 신고합니다.\n\n년    월    일\n\n신 고 인  성명 :                   (서명 또는 인)\n\n국토교통부장관 귀하\n───────┬────────────────────────────────────┬────\n구비서류    │ 1. 휴지 또는 폐지 사유 및 시험업무 처리계획서                          │수수료\n│ 2. 시험 응시자 및 진행 중인 시험업무의 처리계획서                      │없음\n│ 3. 시험결과, 평가기록 및 개인정보의 보관·이관 또는 처리계획서         │\n│ 4. 시험문제 및 그 밖의 시험 관련 보안자료의 보관·이관 또는 폐기계획서 │\n───────┴────────────────────────────────────┴────\n210mm×297mm[백상지(80g/㎡) 또는 중질지(80g/㎡)]\n",
+      "content": "■ 항공영어구술능력증명시험 실시요령 [별지 제9호서식]  <개정 2026. 08. 00>\n\n항공영어구술능력평가전문기관\n(□ 휴지ㆍ□ 폐지) 신고서\n※ 색상이 어두운 난은 신고인이 작성하지 아니합니다.\n───────────┬───┬─────────────────────────────────\n접수번호            │접수일│처리기한  7일\n───────────┴───┴─────────────────────────────────\n\n──────┬────┬─────────────────────────────────────\n신고인    │성명    │\n│(대표자)│\n├────┼─────────────────────────────────────\n│기 관 명│\n├────┼─────────────────────────────────────\n│소 재 지│                                 (전화번호:          )\n━━━━━━┿━━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n휴지      │휴지예정│       일(    년    월    일 ~     년    월    일)\n예정기간  │기간    │\n또는      ├────┼─────────────────────────────────────\n폐지예정일│폐지예정│년    월    일\n│일자    │\n━━━━━━┿━━━━┷━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n휴지 또는 │\n폐지사유  │\n──────┴──────────────────────────────────────────\n「항공안전법」제135조제7항, 같은 법 시행령 제26조제8항 및 같은 법 시행규칙 제319조에 따라\n항공영어구술능력증명시험의 실시에 관한 업무를 위하여 지정된 전문기관의 ([ ]휴지ㆍ[ ]폐지)를\n항공영어구술능력증명시험 실시요령 제30조에 따라 신고합니다.\n\n년    월    일\n\n신 고 인  성명 :                   (서명 또는 인)\n\n국토교통부장관 귀하\n───────┬────────────────────────────────────┬────\n구비서류    │ 1. 휴지 또는 폐지 사유 및 시험업무 처리계획서                          │수수료\n│ 2. 시험 응시자 및 진행 중인 시험업무의 처리계획서                      │없음\n│ 3. 시험결과, 평가기록 및 개인정보의 보관ㆍ이관 또는 처리계획서         │\n│ 4. 시험문제 및 그 밖의 시험 관련 보안자료의 보관ㆍ이관 또는 폐기계획서 │\n───────┴────────────────────────────────────┴────\n210mm×297mm[백상지(80g/㎡) 또는 중질지(80g/㎡)]\n",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565343",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742315",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565339",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742311",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170565343",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171742315",
           "name": "",
           "file_store_url": ""
         }
@@ -2454,19 +2252,19 @@
   ],
   "attachments": [
     {
-      "name": "항공영어구술능력증명시험 실시요령_개정전문.hwpx",
-      "url": "http://law.go.kr/flDownload.do?flSeq=170564629",
-      "filename": "항공영어구술능력증명시험 실시요령_개정전문.hwpx",
+      "name": "6. 개정전문_항공영어구술능력증명시험 실시요령(국토교통부고시 제2026-649호).hwpx",
+      "url": "http://law.go.kr/flDownload.do?flSeq=171741459",
+      "filename": "6. 개정전문_항공영어구술능력증명시험 실시요령(국토교통부고시 제2026-649호).hwpx",
       "file_dir": "첨부파일",
-      "local_path": "첨부파일/항공영어구술능력증명시험 실시요령_개정전문.hwpx",
+      "local_path": "첨부파일/6. 개정전문_항공영어구술능력증명시험 실시요령(국토교통부고시 제2026-649호).hwpx",
       "file_store_url": ""
     },
     {
-      "name": "항공영어구술능력증명시험 실시요령_개정전문.pdf",
-      "url": "http://law.go.kr/flDownload.do?flSeq=170564633",
-      "filename": "항공영어구술능력증명시험 실시요령_개정전문.pdf",
+      "name": "6. 개정전문_항공영어구술능력증명시험 실시요령(국토교통부고시 제2026-649호).pdf",
+      "url": "http://law.go.kr/flDownload.do?flSeq=171741463",
+      "filename": "6. 개정전문_항공영어구술능력증명시험 실시요령(국토교통부고시 제2026-649호).pdf",
       "file_dir": "첨부파일",
-      "local_path": "첨부파일/항공영어구술능력증명시험 실시요령_개정전문.pdf",
+      "local_path": "첨부파일/6. 개정전문_항공영어구술능력증명시험 실시요령(국토교통부고시 제2026-649호).pdf",
       "file_store_url": ""
     }
   ],
