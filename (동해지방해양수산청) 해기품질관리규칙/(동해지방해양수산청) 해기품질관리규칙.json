@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0001",
             "reference_id": "law:선박직원법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "선박직원법/시행령/선박직원법 시행령.json"
+            "target_git_path_guess": "선박직원법/시행령/선박직원법 시행령.json",
+            "target_git_path": "선박직원법/시행령/선박직원법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0001",
             "reference_id": "law:선박직원법시행령#JO0016_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "선박직원법/시행령/선박직원법 시행령.json"
+            "target_git_path_guess": "선박직원법/시행령/선박직원법 시행령.json",
+            "target_git_path": "선박직원법/시행령/선박직원법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -119,7 +123,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0002",
             "reference_id": "admrul:해기품질기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "해기품질기준/해기품질기준.json"
+            "target_git_path_guess": "해기품질기준/해기품질기준.json",
+            "target_git_path": "해기품질기준/해기품질기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -139,7 +147,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0002",
             "reference_id": "admrul:해기품질기준#JO0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "해기품질기준/해기품질기준.json"
+            "target_git_path_guess": "해기품질기준/해기품질기준.json",
+            "target_git_path": "해기품질기준/해기품질기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -193,7 +205,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0005",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -213,7 +229,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0005",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -267,7 +287,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0008",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -315,7 +339,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별표/별표1_품질관리업무에 대한 교육.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -340,7 +369,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별지/별지1_교육일지.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -383,7 +417,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0012",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -408,7 +446,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별표/별표2_내부평가에 대한 책임과 권한.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -440,7 +483,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0012_02",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -460,7 +507,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0012_02",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -519,7 +570,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별표/별표3_내부평가절차.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -556,7 +612,12 @@
             "target_unit": "BYL0003_02",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BYL0003_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별표/별표3의2_해기면허의 품질관리체제 내부평가기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -581,7 +642,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별지/별지2_내부평가점검표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -613,7 +679,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0014_03",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0014_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -633,7 +703,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0014_03",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -670,7 +744,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별표/별표4_시정조치 절차.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -695,7 +774,12 @@
             "target_unit": "BJ0003",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BJ0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별지/별지3_시정조치 보고서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -738,7 +822,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0016",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0015",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -763,7 +851,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별지/별지4_부적합사항 보고서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -800,7 +893,12 @@
             "target_unit": "BJ0005",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BJ0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별지/별지5_부적합사항 및 시정조치 기록부.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -825,7 +923,12 @@
             "target_unit": "BJ0005",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#BJ0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_file_path": "(동해지방해양수산청) 해기품질관리규칙/별지/별지5_부적합사항 및 시정조치 기록부.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -868,7 +971,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0017",
             "reference_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json"
+            "target_git_path_guess": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_git_path": "(동해지방해양수산청) 해기품질관리규칙/(동해지방해양수산청) 해기품질관리규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -933,7 +1040,11 @@
             "source_provision_id": "admrul:(동해지방해양수산청)해기품질관리규칙#JO0021",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
