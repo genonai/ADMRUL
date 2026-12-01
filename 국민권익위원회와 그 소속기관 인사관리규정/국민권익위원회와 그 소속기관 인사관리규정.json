@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0001",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0001",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -146,7 +150,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:국민권익위원회와그소속기관인사관리규정#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_file_path": "국민권익위원회와 그 소속기관 인사관리규정/별표/별표1_인사위원회 등의 위원장 및 위원(제4조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -171,7 +180,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:국민권익위원회와그소속기관인사관리규정#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_file_path": "국민권익위원회와 그 소속기관 인사관리규정/별표/별표1_인사위원회 등의 위원장 및 위원(제4조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -201,9 +215,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0005",
-            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
+            "reference_id": "law:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -223,7 +239,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0005",
             "reference_id": "law:공무원인재개발법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원인재개발법/시행령/공무원인재개발법 시행령.json"
+            "target_git_path_guess": "공무원인재개발법/시행령/공무원인재개발법 시행령.json",
+            "target_git_path": "공무원 인재개발법/시행령/공무원 인재개발법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -243,7 +261,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0005",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -263,7 +283,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0005",
             "reference_id": "law:국가공무원복무규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원 복무규정/법률/국가공무원 복무규정.json"
+            "target_git_path_guess": "국가공무원 복무규정/법률/국가공무원 복무규정.json",
+            "target_git_path": "국가공무원 복무규정/법률/국가공무원 복무규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -283,7 +305,11 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0005",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json"
+            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -303,7 +329,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0005",
             "reference_id": "law:공무원고충처리규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -340,7 +368,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:국민권익위원회와그소속기관인사관리규정#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_file_path": "국민권익위원회와 그 소속기관 인사관리규정/별표/별표1_인사위원회 등의 위원장 및 위원(제4조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -438,7 +471,11 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0012",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -463,7 +500,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:국민권익위원회와그소속기관인사관리규정#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_file_path": "국민권익위원회와 그 소속기관 인사관리규정/별표/별표2_직위유형 구분(제12조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -483,7 +525,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0012",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 임용령/법률/공무원 임용령.json"
+            "target_git_path_guess": "공무원 임용령/법률/공무원 임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -503,7 +547,11 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0012",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -521,9 +569,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0012",
-            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
+            "reference_id": "law:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -543,7 +593,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0012",
             "reference_id": "law:공무원수당등에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 수당 등에 관한 규정/법률/공무원 수당 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 수당 등에 관한 규정/법률/공무원 수당 등에 관한 규정.json",
+            "target_git_path": "공무원수당 등에 관한 규정/법률/공무원수당 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -568,7 +620,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:국민권익위원회와그소속기관인사관리규정#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_file_path": "국민권익위원회와 그 소속기관 인사관리규정/별표/별표3_전문직위 수당 지급액(제12조제6항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -588,7 +645,11 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0012",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -625,7 +686,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:국민권익위원회와그소속기관인사관리규정#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_file_path": "국민권익위원회와 그 소속기관 인사관리규정/별표/별표4_고위공무원단 및 과장급 공무원의 보직관리기준(제13조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -657,7 +723,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_02",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -677,7 +745,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_02",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -697,7 +767,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_02",
             "reference_id": "law:국민권익위원회와그소속기관직제#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 직제/법률/국민권익위원회와 그 소속기관 직제.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 직제/법률/국민권익위원회와 그 소속기관 직제.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 직제/법률/국민권익위원회와 그 소속기관 직제.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -717,7 +789,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_02",
             "reference_id": "law:국민권익위원회와그소속기관직제#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 직제/법률/국민권익위원회와 그 소속기관 직제.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 직제/법률/국민권익위원회와 그 소속기관 직제.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 직제/법률/국민권익위원회와 그 소속기관 직제.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -737,7 +811,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_02",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -757,7 +833,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_02",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -789,7 +867,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_03",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -809,7 +889,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_03",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -829,7 +911,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_03",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -849,7 +933,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_03",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -869,7 +955,11 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0013_03",
             "reference_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -934,7 +1024,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0016_02",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -954,7 +1046,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0016_02",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -974,7 +1068,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0016_02",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -994,7 +1090,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0016_02",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1014,7 +1112,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0016_02",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1034,7 +1134,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0016_02",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1054,7 +1156,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0016_02",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1074,7 +1178,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0016_02",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1117,7 +1223,11 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0018",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1137,7 +1247,11 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0018",
             "reference_id": "admrul:공무원임용규칙#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1180,7 +1294,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0020",
             "reference_id": "law:공무원고충처리규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1200,7 +1316,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0020",
             "reference_id": "law:공무원고충처리규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1220,7 +1338,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0020",
             "reference_id": "law:공무원고충처리규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1240,7 +1360,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0020",
             "reference_id": "law:공무원고충처리규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1272,7 +1394,9 @@
             "source_provision_id": "admrul:국민권익위원회와그소속기관인사관리규정#JO0021",
             "reference_id": "law:공무원고충처리규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1309,7 +1433,12 @@
             "target_unit": "BYL0005",
             "reference_id": "admrul:국민권익위원회와그소속기관인사관리규정#BYL0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json"
+            "target_git_path_guess": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_path": "국민권익위원회와 그 소속기관 인사관리규정/국민권익위원회와 그 소속기관 인사관리규정.json",
+            "target_git_file_path": "국민권익위원회와 그 소속기관 인사관리규정/별표/별표5_실무 공무원의 대외직명(제22조제1항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],

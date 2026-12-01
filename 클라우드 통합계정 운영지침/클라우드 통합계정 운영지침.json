@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:클라우드통합계정운영지침#JO0001",
             "reference_id": "law:전자정부법#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자정부법/법률/전자정부법.json"
+            "target_git_path_guess": "전자정부법/법률/전자정부법.json",
+            "target_git_path": "전자정부법/법률/전자정부법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:클라우드통합계정운영지침#JO0001",
             "reference_id": "law:전자정부법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자정부법/시행령/전자정부법 시행령.json"
+            "target_git_path_guess": "전자정부법/시행령/전자정부법 시행령.json",
+            "target_git_path": "전자정부법/시행령/전자정부법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -107,7 +111,9 @@
             "source_provision_id": "admrul:클라우드통합계정운영지침#JO0001",
             "reference_id": "law:전자정부법시행령#JO0035_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자정부법/시행령/전자정부법 시행령.json"
+            "target_git_path_guess": "전자정부법/시행령/전자정부법 시행령.json",
+            "target_git_path": "전자정부법/시행령/전자정부법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -166,7 +172,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:클라우드통합계정운영지침#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "클라우드 통합계정 운영지침/클라우드 통합계정 운영지침.json"
+            "target_git_path_guess": "클라우드 통합계정 운영지침/클라우드 통합계정 운영지침.json",
+            "target_git_path": "클라우드 통합계정 운영지침/클라우드 통합계정 운영지침.json",
+            "target_git_file_path": "클라우드 통합계정 운영지침/별표/별표1_통합계정관리시스템 운영조직별 역할과 소관부서(제4조제2항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -363,7 +374,9 @@
             "source_provision_id": "admrul:클라우드통합계정운영지침#JO0019_01",
             "reference_id": "law:개인정보보호법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json"
+            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -406,7 +419,11 @@
             "source_provision_id": "admrul:클라우드통합계정운영지침#JO0021",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
