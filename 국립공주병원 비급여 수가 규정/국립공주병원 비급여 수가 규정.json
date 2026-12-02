@@ -67,7 +67,11 @@
             "source_provision_id": "admrul:국립공주병원비급여수가규정#JO0001",
             "reference_id": "admrul:국립공주병원기본운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국립공주병원 기본운영규정/국립공주병원 기본운영규정.json"
+            "target_git_path_guess": "국립공주병원 기본운영규정/국립공주병원 기본운영규정.json",
+            "target_git_path": "국립공주병원 기본운영규정/국립공주병원 기본운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -87,7 +91,11 @@
             "source_provision_id": "admrul:국립공주병원비급여수가규정#JO0001",
             "reference_id": "admrul:국립공주병원기본운영규정#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국립공주병원 기본운영규정/국립공주병원 기본운영규정.json"
+            "target_git_path_guess": "국립공주병원 기본운영규정/국립공주병원 기본운영규정.json",
+            "target_git_path": "국립공주병원 기본운영규정/국립공주병원 기본운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -119,7 +127,9 @@
             "source_provision_id": "admrul:국립공주병원비급여수가규정#JO0002",
             "reference_id": "law:국민건강보험법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/법률/국민건강보험법.json"
+            "target_git_path_guess": "국민건강보험법/법률/국민건강보험법.json",
+            "target_git_path": "국민건강보험법/법률/국민건강보험법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -139,7 +149,9 @@
             "source_provision_id": "admrul:국립공주병원비급여수가규정#JO0002",
             "reference_id": "law:의료급여법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "의료급여법/법률/의료급여법.json"
+            "target_git_path_guess": "의료급여법/법률/의료급여법.json",
+            "target_git_path": "의료급여법/법률/의료급여법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -171,7 +183,9 @@
             "source_provision_id": "admrul:국립공주병원비급여수가규정#JO0003",
             "reference_id": "law:국민건강보험요양급여의기준에관한규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json"
+            "target_git_path_guess": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json",
+            "target_git_path": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -191,7 +205,9 @@
             "source_provision_id": "admrul:국립공주병원비급여수가규정#JO0003",
             "reference_id": "law:국민건강보험요양급여의기준에관한규칙#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json"
+            "target_git_path_guess": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json",
+            "target_git_path": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -250,7 +266,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:국립공주병원비급여수가규정#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국립공주병원 비급여 수가 규정/국립공주병원 비급여 수가 규정.json"
+            "target_git_path_guess": "국립공주병원 비급여 수가 규정/국립공주병원 비급여 수가 규정.json",
+            "target_git_path": "국립공주병원 비급여 수가 규정/국립공주병원 비급여 수가 규정.json",
+            "target_git_file_path": "국립공주병원 비급여 수가 규정/별표/별표1_비급여수가 항목 및 금액(제6조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -275,7 +296,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:국립공주병원비급여수가규정#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국립공주병원 비급여 수가 규정/국립공주병원 비급여 수가 규정.json"
+            "target_git_path_guess": "국립공주병원 비급여 수가 규정/국립공주병원 비급여 수가 규정.json",
+            "target_git_path": "국립공주병원 비급여 수가 규정/국립공주병원 비급여 수가 규정.json",
+            "target_git_file_path": "국립공주병원 비급여 수가 규정/별표/별표2_각종 증명 수수료(제6조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -307,7 +333,9 @@
             "source_provision_id": "admrul:국립공주병원비급여수가규정#JO0007",
             "reference_id": "law:국민건강보험법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강 보험법/법률/국민건강 보험법.json"
+            "target_git_path_guess": "국민건강 보험법/법률/국민건강 보험법.json",
+            "target_git_path": "국민건강보험법/법률/국민건강보험법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -327,7 +355,9 @@
             "source_provision_id": "admrul:국립공주병원비급여수가규정#JO0007",
             "reference_id": "law:의료급여법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "의료급여법/법률/의료급여법.json"
+            "target_git_path_guess": "의료급여법/법률/의료급여법.json",
+            "target_git_path": "의료급여법/법률/의료급여법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],

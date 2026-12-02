@@ -67,7 +67,23 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0001",
             "reference_id": "admrul:항공정보업무기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 기준/항공정보업무 기준.json"
+            "target_git_path_guess": "항공정보업무 기준/항공정보업무 기준.json",
+            "target_candidate_paths": [
+              {
+                "git_path": "항공정보업무 기준/admrul_2119115/항공정보업무 기준.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:항공정보업무기준:admrul_2119115#DOC",
+                "is_current": true,
+                "enforcement_date": "20260903"
+              },
+              {
+                "git_path": "항공정보업무 기준/admrul_32014/항공정보업무 기준.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:항공정보업무기준:admrul_32014#DOC",
+                "is_current": true,
+                "enforcement_date": "20260903"
+              }
+            ]
           },
           {
             "relation_type": "citation",
@@ -87,7 +103,23 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0001",
             "reference_id": "admrul:항공정보업무기준#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 기준/항공정보업무 기준.json"
+            "target_git_path_guess": "항공정보업무 기준/항공정보업무 기준.json",
+            "target_candidate_paths": [
+              {
+                "git_path": "항공정보업무 기준/admrul_2119115/항공정보업무 기준.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:항공정보업무기준:admrul_2119115#JO0025",
+                "is_current": true,
+                "enforcement_date": "20260903"
+              },
+              {
+                "git_path": "항공정보업무 기준/admrul_32014/항공정보업무 기준.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:항공정보업무기준:admrul_32014#JO0025",
+                "is_current": true,
+                "enforcement_date": "20260903"
+              }
+            ]
           }
         ],
         "images": [],
@@ -146,7 +178,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별표/별표1_항공정보 품질경영시스템 PDCA 흐름도.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -183,7 +220,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별표/별표2_항공정보업무 관련 부서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -237,7 +279,11 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0008",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -274,7 +320,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별지/별지1_이해관계자 관리 대장.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -344,7 +395,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별지/별지2_변경 및 개선 제안서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -381,7 +437,12 @@
             "target_unit": "BJ0003",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BJ0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별지/별지3_리스크 평가서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -406,7 +467,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별표/별표3_위험도 분류표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -431,7 +497,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별표/별표4_위험도 평가 매트릭스.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -474,7 +545,11 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0016",
             "reference_id": "admrul:항공정보업무교육훈련지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -494,7 +569,11 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0016",
             "reference_id": "admrul:항공정보업무교육훈련지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -548,7 +627,11 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0019",
             "reference_id": "admrul:항공정보업무지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 지침/항공정보업무 지침.json"
+            "target_git_path_guess": "항공정보업무 지침/항공정보업무 지침.json",
+            "target_git_path": "항공정보업무 지침/항공정보업무 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -580,7 +663,11 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0020",
             "reference_id": "admrul:항공정보업무지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 지침/항공정보업무 지침.json"
+            "target_git_path_guess": "항공정보업무 지침/항공정보업무 지침.json",
+            "target_git_path": "항공정보업무 지침/항공정보업무 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -600,7 +687,23 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0020",
             "reference_id": "admrul:항공정보업무기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 기준/항공정보업무 기준.json"
+            "target_git_path_guess": "항공정보업무 기준/항공정보업무 기준.json",
+            "target_candidate_paths": [
+              {
+                "git_path": "항공정보업무 기준/admrul_2119115/항공정보업무 기준.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:항공정보업무기준:admrul_2119115#DOC",
+                "is_current": true,
+                "enforcement_date": "20260903"
+              },
+              {
+                "git_path": "항공정보업무 기준/admrul_32014/항공정보업무 기준.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:항공정보업무기준:admrul_32014#DOC",
+                "is_current": true,
+                "enforcement_date": "20260903"
+              }
+            ]
           },
           {
             "relation_type": "appendix_ref",
@@ -625,7 +728,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별표/별표1_항공정보 품질경영시스템 PDCA 흐름도.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -657,7 +765,11 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0021",
             "reference_id": "admrul:항공정보업무지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 지침/항공정보업무 지침.json"
+            "target_git_path_guess": "항공정보업무 지침/항공정보업무 지침.json",
+            "target_git_path": "항공정보업무 지침/항공정보업무 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -677,7 +789,11 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0021",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영지침/항공정보업무 품질경영시스템 운영지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영지침/항공정보업무 품질경영시스템 운영지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -697,7 +813,11 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0021",
             "reference_id": "admrul:항공정보업무교육훈련지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -756,7 +876,12 @@
             "target_unit": "BYL0005",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BYL0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별표/별표5_내부 심사원 역할 및 심사 결과 처리 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -793,7 +918,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별지/별지4_내부 심사 계획서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -818,7 +948,12 @@
             "target_unit": "BJ0005",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BJ0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별지/별지5_내부심사 점검표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -843,7 +978,12 @@
             "target_unit": "BJ0006",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BJ0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별지/별지6_내부 심사 결과서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -868,7 +1008,12 @@
             "target_unit": "BYL0006",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BYL0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별표/별표6_내부 심사 절차.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -916,7 +1061,12 @@
             "target_unit": "BYL0007",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BYL0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별표/별표7_경영 검토 절차.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -964,7 +1114,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별지/별지9_항공정보 생산물 데이터 품질 모니터링 표본 점검표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1001,7 +1156,12 @@
             "target_unit": "BJ0008",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BJ0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별지/별지8_부적합품 관리대장.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1026,7 +1186,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별지/별지9_항공정보 생산물 데이터 품질 모니터링 표본 점검표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1063,7 +1228,12 @@
             "target_unit": "BYL0008",
             "reference_id": "admrul:항공정보업무품질경영시스템운영지침#BYL0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json"
+            "target_git_path_guess": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_path": "항공정보업무 품질경영시스템 운영 지침/항공정보업무 품질경영시스템 운영 지침.json",
+            "target_git_file_path": "항공정보업무 품질경영시스템 운영 지침/별표/별표8_부적합품 처리 절차.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1095,7 +1265,11 @@
             "source_provision_id": "admrul:항공정보업무품질경영시스템운영지침#JO0032",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],

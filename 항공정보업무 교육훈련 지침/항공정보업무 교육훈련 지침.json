@@ -67,7 +67,23 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0001",
             "reference_id": "admrul:항공정보업무기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 기준/항공정보업무 기준.json"
+            "target_git_path_guess": "항공정보업무 기준/항공정보업무 기준.json",
+            "target_candidate_paths": [
+              {
+                "git_path": "항공정보업무 기준/admrul_2119115/항공정보업무 기준.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:항공정보업무기준:admrul_2119115#DOC",
+                "is_current": true,
+                "enforcement_date": "20260903"
+              },
+              {
+                "git_path": "항공정보업무 기준/admrul_32014/항공정보업무 기준.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:항공정보업무기준:admrul_32014#DOC",
+                "is_current": true,
+                "enforcement_date": "20260903"
+              }
+            ]
           }
         ],
         "images": [],
@@ -137,7 +153,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지1_항공정보업무종사자 연간 교육훈련 계획서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -191,7 +212,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0008",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -228,7 +253,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지2_항공정보업무종사자 교육훈련 계획서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -253,7 +283,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:항공정보업무교육훈련지침#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별표/별표2_항공정보업무종사자 초기교육훈련.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -278,7 +313,12 @@
             "target_unit": "BJ0005",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지5_항공정보업무종사자 초기교육훈련 결과서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -310,7 +350,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0010",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -335,7 +379,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지2_항공정보업무종사자 교육훈련 계획서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -360,7 +409,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:항공정보업무교육훈련지침#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별표/별표3_항공정보업무종사자 직무교육훈련.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -397,7 +451,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지2_항공정보업무종사자 교육훈련 계획서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -422,7 +481,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:항공정보업무교육훈련지침#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별표/별표4_항공정보업무종사자 정기교육훈련.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -465,7 +529,9 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0013",
             "reference_id": "law:항공안전법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "항공안전법/법률/항공안전법.json"
+            "target_git_path_guess": "항공안전법/법률/항공안전법.json",
+            "target_git_path": "항공안전법/법률/항공안전법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -485,7 +551,9 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0013",
             "reference_id": "law:공무원인재개발법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 인재개발법/법률/공무원 인재개발법.json"
+            "target_git_path_guess": "공무원 인재개발법/법률/공무원 인재개발법.json",
+            "target_git_path": "공무원 인재개발법/법률/공무원 인재개발법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -505,7 +573,9 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0013",
             "reference_id": "law:공공기관의운영에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json"
+            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
+            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -542,7 +612,12 @@
             "target_unit": "BJ0003",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지3_항공정보업무종사자 교관관리 대장.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -574,7 +649,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0015",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -611,7 +690,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:항공정보업무교육훈련지침#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별표/별표1_항공정보업무종사자 역량 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -636,7 +720,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지4_항공정보업무 정기_직무 역량 점검표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -661,7 +750,12 @@
             "target_unit": "BJ0006",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지6_항공정보업무 정기_직무 역량 평가결과서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -709,7 +803,12 @@
             "target_unit": "BJ0007",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지7_항공정보업무종사자 교육훈련 수료증.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -729,7 +828,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0018",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -766,7 +869,12 @@
             "target_unit": "BJ0008",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지8_항공정보업무종사자 지정서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -786,7 +894,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0019",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -806,7 +918,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0019",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -826,7 +942,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0019",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -846,7 +966,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0019",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -871,7 +995,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지9_항공정보업무종사자 자격관리 대장.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -903,7 +1032,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0020",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -923,7 +1056,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0020",
             "reference_id": "admrul:항공정보업무교육훈련지침#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -960,7 +1097,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:항공정보업무교육훈련지침#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json"
+            "target_git_path_guess": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_path": "항공정보업무 교육훈련 지침/항공정보업무 교육훈련 지침.json",
+            "target_git_file_path": "항공정보업무 교육훈련 지침/별지/별지9_항공정보업무종사자 자격관리 대장.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -992,7 +1134,11 @@
             "source_provision_id": "admrul:항공정보업무교육훈련지침#JO0022",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],

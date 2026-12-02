@@ -67,7 +67,11 @@
             "source_provision_id": "admrul:함정시운전지침#JO0001",
             "reference_id": "admrul:방위사업관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -87,7 +91,11 @@
             "source_provision_id": "admrul:함정시운전지침#JO0001",
             "reference_id": "admrul:방위사업관리규정#JO0093",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -240,7 +248,11 @@
             "source_provision_id": "admrul:함정시운전지침#JO0013",
             "reference_id": "admrul:표준화업무규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "표준화 업무규정/표준화 업무규정.json"
+            "target_git_path_guess": "표준화 업무규정/표준화 업무규정.json",
+            "target_git_path": "표준화 업무규정/표준화 업무규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -272,7 +284,11 @@
             "source_provision_id": "admrul:함정시운전지침#JO0014",
             "reference_id": "admrul:표준화업무규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "표준화 업무 규정/표준화 업무 규정.json"
+            "target_git_path_guess": "표준화 업무 규정/표준화 업무 규정.json",
+            "target_git_path": "표준화 업무규정/표준화 업무규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -292,7 +308,11 @@
             "source_provision_id": "admrul:함정시운전지침#JO0014",
             "reference_id": "admrul:국방전력발전업무훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json"
+            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_git_path": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -312,7 +332,11 @@
             "source_provision_id": "admrul:함정시운전지침#JO0014",
             "reference_id": "admrul:국방전력발전업무훈령#JO0184",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json"
+            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_git_path": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -443,7 +467,9 @@
             "source_provision_id": "admrul:함정시운전지침#JO0024",
             "reference_id": "law:제조물책임법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "제조물책임법/법률/제조물책임법.json"
+            "target_git_path_guess": "제조물책임법/법률/제조물책임법.json",
+            "target_git_path": "제조물 책임법/법률/제조물 책임법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
