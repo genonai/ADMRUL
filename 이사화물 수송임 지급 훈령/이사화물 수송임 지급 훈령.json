@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0001",
             "reference_id": "law:공무원여비규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 여비규정/법률/공무원 여비규정.json"
+            "target_git_path_guess": "공무원 여비규정/법률/공무원 여비규정.json",
+            "target_git_path": "공무원 여비 규정/법률/공무원 여비 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -121,7 +123,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0004",
             "reference_id": "admrul:이사화물수송임지급훈령#JO0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -141,7 +147,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0004",
             "reference_id": "admrul:이사화물수송임지급훈령#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -161,7 +171,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0004",
             "reference_id": "admrul:이사화물수송임지급훈령#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -209,7 +223,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:이사화물수송임지급훈령#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_file_path": "이사화물 수송임 지급 훈령/별지/별지2_지휘관 확인서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -229,7 +248,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0006",
             "reference_id": "admrul:군주거지원사업운영훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "군 주거지원 사업 운영 훈령/군 주거지원 사업 운영 훈령.json"
+            "target_git_path_guess": "군 주거지원 사업 운영 훈령/군 주거지원 사업 운영 훈령.json",
+            "target_git_path": "군 주거지원 사업 운영 훈령/군 주거지원 사업 운영 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -254,7 +277,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:군주거지원사업운영훈령#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "군 주거지원 사업 운영 훈령/군 주거지원 사업 운영 훈령.json"
+            "target_git_path_guess": "군 주거지원 사업 운영 훈령/군 주거지원 사업 운영 훈령.json",
+            "target_git_path": "군 주거지원 사업 운영 훈령/군 주거지원 사업 운영 훈령.json",
+            "target_git_file_path": "군 주거지원 사업 운영 훈령/별표/별표3_군 주거시설 퇴거 또는 민간주택임대자금 상환, 유예 기한(제2조제17호 및 제18호, 제11조, 제13조, 제14조, 제15조, 제27조, 제28조, 제36조, 제36조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -274,7 +302,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0006",
             "reference_id": "admrul:이사화물수송임지급훈령#JO0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -294,7 +326,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0006",
             "reference_id": "admrul:이사화물수송임지급훈령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -331,7 +367,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:이사화물수송임지급훈령#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_file_path": "이사화물 수송임 지급 훈령/별지/별지2_지휘관 확인서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -368,7 +409,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:이사화물수송임지급훈령#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_file_path": "이사화물 수송임 지급 훈령/별지/별지2_지휘관 확인서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -388,7 +434,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0008",
             "reference_id": "admrul:이사화물수송임지급훈령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -408,7 +458,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0008",
             "reference_id": "admrul:군주거지원사업운영훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "군 주거지원 사업 운영 훈령/군 주거지원 사업 운영 훈령.json"
+            "target_git_path_guess": "군 주거지원 사업 운영 훈령/군 주거지원 사업 운영 훈령.json",
+            "target_git_path": "군 주거지원 사업 운영 훈령/군 주거지원 사업 운영 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -433,7 +487,8 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:이사화물수송임지급훈령#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_missing_unit": true
           }
         ],
         "images": [],
@@ -470,7 +525,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:이사화물수송임지급훈령#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_file_path": "이사화물 수송임 지급 훈령/별지/별지1_이사화물 수송임 지급 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -495,7 +555,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:이사화물수송임지급훈령#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_file_path": "이사화물 수송임 지급 훈령/별지/별지1_이사화물 수송임 지급 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -520,7 +585,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:이사화물수송임지급훈령#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_file_path": "이사화물 수송임 지급 훈령/별지/별지2_지휘관 확인서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -545,7 +615,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:이사화물수송임지급훈령#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_file_path": "이사화물 수송임 지급 훈령/별지/별지2_지휘관 확인서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -577,7 +652,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0010",
             "reference_id": "admrul:이사화물수송임지급훈령#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -602,7 +681,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:이사화물수송임지급훈령#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json"
+            "target_git_path_guess": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_path": "이사화물 수송임 지급 훈령/이사화물 수송임 지급 훈령.json",
+            "target_git_file_path": "이사화물 수송임 지급 훈령/별표/별표1_연안 해상 거리표(제8조 제4항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -622,7 +706,11 @@
             "source_provision_id": "admrul:이사화물수송임지급훈령#JO0010",
             "reference_id": "admrul:임신출산진료비지급등에관한기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임신ㆍ출산 진료비 지급 등에 관한 기준/임신ㆍ출산 진료비 지급 등에 관한 기준.json"
+            "target_git_path_guess": "임신ㆍ출산 진료비 지급 등에 관한 기준/임신ㆍ출산 진료비 지급 등에 관한 기준.json",
+            "target_git_path": "임신·출산 진료비 지급 등에 관한 기준/임신·출산 진료비 지급 등에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -647,7 +735,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:임신출산진료비지급등에관한기준#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임신ㆍ출산 진료비 지급 등에 관한 기준/임신ㆍ출산 진료비 지급 등에 관한 기준.json"
+            "target_git_path_guess": "임신ㆍ출산 진료비 지급 등에 관한 기준/임신ㆍ출산 진료비 지급 등에 관한 기준.json",
+            "target_git_path": "임신·출산 진료비 지급 등에 관한 기준/임신·출산 진료비 지급 등에 관한 기준.json",
+            "target_git_file_path": "임신·출산 진료비 지급 등에 관한 기준/별지/별지1_건강보험 임신·출산 진료비 지급 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
