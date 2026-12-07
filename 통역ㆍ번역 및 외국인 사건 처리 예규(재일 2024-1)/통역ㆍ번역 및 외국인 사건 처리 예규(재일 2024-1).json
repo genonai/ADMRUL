@@ -336,7 +336,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:통역번역및외국인사건처리예규(재일2024-1)#JO0027"
+        "provision_id": "admrul:통역번역및외국인사건처리예규(재일2024-1)#JO0027",
+        "scheduled": [
+          {
+            "enforcement_date": "20261207",
+            "change": "개정",
+            "content": "제27조 (공소장 등의 번역ㆍ송부) ① 참여사무관 등은 공소장 비고란에 피고인이 국어를 해득하지 못하는 것으로 기재되어 있는 경우, 공소장에 대한 외국어 번역문이 첨부되어 있는 때에는 국문 공소장과 함께 그 번역문을 송부하고, 공소장에 번역문이 첨부되어 있지 아니한 때에는 재판장에게 공소장 번역 여부에 관한 결정을 받도록 한다.② 제1항의 경우 재판장은 번역인을 지정하여 공소장을 번역하게 한다.③ 제1심 참여사무관 등은 통역인이 지정된 경우 제1회 공판기일 이전에 미리 통역인에게 공소장부본을 송부하여야 한다.④ 상소심 참여사무관 등은 재판장의 지시에 따라 통역인에게 공소장부본 또는 하급심 판결서사본을 송부할 수 있다."
+          }
+        ]
       },
       {
         "article_no": "제28조",
@@ -347,7 +354,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:통역번역및외국인사건처리예규(재일2024-1)#JO0028"
+        "provision_id": "admrul:통역번역및외국인사건처리예규(재일2024-1)#JO0028",
+        "scheduled": [
+          {
+            "enforcement_date": "20261207",
+            "change": "개정",
+            "content": "제28조 (재판에 관한 안내서의 송부 등) ① 외국인 피고인 사건에서 제1심 참여사무관 등은 공소장과 함께 그 외국인이 해득 가능한 언어로 번역된 재판에 관한 안내서[전산양식 B2102-1 내지 B2102-20], 국선변호인 선정고지서 [전산양식 B2103]를 송부하고, 상소심 참여사무관 등은 그 외국인이 해득 가능한 언어로 번역된 소송기록접수통지서 [전산양식 B2104]를 송부한다.② 외국인 피고인에 대한 약식명령 사건에서 참여사무관 등은 약식명령 등본과 함께 피고인의 국적에 대응하는 외국어로 번역된 약식명령 벌금납부 안내문[전산양식 B4502-1 내지 B4502-20]을 송부한다.③ 제2항에 따른 국적별 대응 외국어는 법원행정처장이 정한다."
+          }
+        ]
       },
       {
         "article_no": "제29조",
@@ -734,6 +748,18 @@
       "version_enforcement_date": "20260907"
     },
     {
+      "promulgation_date": "20261126",
+      "promulgation_no": "1985",
+      "content": "부 칙(2026. 11. 26. 제1985호)제1조(시행일) 이 예규는 2026. 12. 7.부터 시행한다.제2조(적용례) 이 예규는 이 예규 시행 후 접수된 약식명령 청구사건부터 적용한다.",
+      "provision_id": "admrul:통역번역및외국인사건처리예규(재일2024-1)#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2200000109503",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261207",
+      "enforcement_date": "20261207"
+    },
+    {
       "promulgation_date": "99991231",
       "promulgation_no": "9999",
       "content": "부 칙제1조(시행일자) 이 예규는 2005. 1.  1.부터 시행한다.제2조(폐지예규) 통역인의 지정 및 통역료의 산정에 관한 예규(재일 85-2)는 폐지한다.",
@@ -774,8 +800,10 @@
   "addendum_provision_id": "admrul:통역번역및외국인사건처리예규(재일2024-1)#ADDENDUM",
   "amendment_provision_id": "admrul:통역번역및외국인사건처리예규(재일2024-1)#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261207"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "통역ㆍ번역 및 외국인 사건 처리 예규(재일 2024-1)/통역ㆍ번역 및 외국인 사건 처리 예규(재일 2024-1).json"
 }
