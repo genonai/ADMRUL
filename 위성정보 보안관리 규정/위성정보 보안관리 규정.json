@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0001",
             "reference_id": "law:우주개발진흥법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "우주개발 진흥법/시행령/우주개발 진흥법 시행령.json"
+            "target_git_path_guess": "우주개발 진흥법/시행령/우주개발 진흥법 시행령.json",
+            "target_git_path": "우주개발 진흥법/시행령/우주개발 진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0001",
             "reference_id": "law:국가공간정보기본법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json"
+            "target_git_path_guess": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
+            "target_git_path": "국가공간정보 기본법/시행령/국가공간정보 기본법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -234,7 +238,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:위성정보보안관리규정#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "위성정보 보안관리 규정/위성정보 보안관리 규정.json"
+            "target_git_path_guess": "위성정보 보안관리 규정/위성정보 보안관리 규정.json",
+            "target_git_path": "위성정보 보안관리 규정/위성정보 보안관리 규정.json",
+            "target_git_file_path": "위성정보 보안관리 규정/별지/별지1_데이터베이스 복제(복사)본 관리대장.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -299,7 +308,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0016",
             "reference_id": "law:국가공간정보기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -319,7 +330,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0016",
             "reference_id": "law:우주개발진흥법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "우주개발 진흥법/시행령/우주개발 진흥법 시행령.json"
+            "target_git_path_guess": "우주개발 진흥법/시행령/우주개발 진흥법 시행령.json",
+            "target_git_path": "우주개발 진흥법/시행령/우주개발 진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -339,7 +352,8 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0016",
             "reference_id": "law:우주개발진흥법시행령#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "우주개발 진흥법/시행령/우주개발 진흥법 시행령.json"
+            "target_git_path_guess": "우주개발 진흥법/시행령/우주개발 진흥법 시행령.json",
+            "target_missing_unit": true
           },
           {
             "relation_type": "citation",
@@ -359,7 +373,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0016",
             "reference_id": "admrul:우주항공청보안업무시행세칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json"
+            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_git_path": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -379,7 +397,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0016",
             "reference_id": "admrul:우주항공청보안업무시행세칙#JO0024",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json"
+            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_git_path": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -399,7 +421,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0016",
             "reference_id": "admrul:우주항공청보안업무시행세칙#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json"
+            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_git_path": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -424,7 +450,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:위성정보보안관리규정#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "위성정보 보안관리 규정/위성정보 보안관리 규정.json"
+            "target_git_path_guess": "위성정보 보안관리 규정/위성정보 보안관리 규정.json",
+            "target_git_path": "위성정보 보안관리 규정/위성정보 보안관리 규정.json",
+            "target_git_file_path": "위성정보 보안관리 규정/별지/별지2_위성정보 복제ㆍ출력대장.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -467,7 +498,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0018",
             "reference_id": "admrul:우주항공청보안업무시행세칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json"
+            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_git_path": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -487,7 +522,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0018",
             "reference_id": "admrul:우주항공청보안업무시행세칙#JO0054",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json"
+            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_git_path": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -507,7 +546,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0018",
             "reference_id": "admrul:우주항공청보안업무시행세칙#JO0055",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json"
+            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_git_path": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -527,7 +570,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0018",
             "reference_id": "admrul:우주항공청보안업무시행세칙#JO0056",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json"
+            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_git_path": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -559,7 +606,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0019",
             "reference_id": "admrul:보안업무규정시행규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "보안업무규정 시행규칙/보안업무규정 시행규칙.json"
+            "target_git_path_guess": "보안업무규정 시행규칙/보안업무규정 시행규칙.json",
+            "target_git_path": "보안업무규정 시행규칙/보안업무규정 시행규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -579,7 +630,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0019",
             "reference_id": "admrul:보안업무규정시행규칙#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "보안업무규정 시행규칙/보안업무규정 시행규칙.json"
+            "target_git_path_guess": "보안업무규정 시행규칙/보안업무규정 시행규칙.json",
+            "target_git_path": "보안업무규정 시행규칙/보안업무규정 시행규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -627,7 +682,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:위성정보보안관리규정#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "위성정보 보안관리 규정/위성정보 보안관리 규정.json"
+            "target_git_path_guess": "위성정보 보안관리 규정/위성정보 보안관리 규정.json",
+            "target_git_path": "위성정보 보안관리 규정/위성정보 보안관리 규정.json",
+            "target_git_file_path": "위성정보 보안관리 규정/별표/별표1_안전지출 및 파기계획.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -681,7 +741,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0024",
             "reference_id": "law:국가공간정보기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -701,7 +763,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0024",
             "reference_id": "law:국가공간정보기본법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -721,7 +785,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0024",
             "reference_id": "law:국가공간정보기본법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -741,7 +807,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0024",
             "reference_id": "law:국가공간정보기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -761,7 +829,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0024",
             "reference_id": "law:국가공간정보기본법#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -781,7 +851,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0024",
             "reference_id": "law:국가공간정보기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -801,7 +873,9 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0024",
             "reference_id": "law:국가공간정보기본법#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json"
+            "target_git_path_guess": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_git_path": "국가공간정보 기본법/법률/국가공간정보 기본법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -844,7 +918,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0026",
             "reference_id": "admrul:우주항공청보안업무시행세칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json"
+            "target_git_path_guess": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_git_path": "우주항공청 보안업무 시행세칙/우주항공청 보안업무 시행세칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -864,7 +942,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0026",
             "reference_id": "admrul:우주개발사업보안관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "우주개발사업 보안관리 규정/우주개발사업 보안관리 규정.json"
+            "target_git_path_guess": "우주개발사업 보안관리 규정/우주개발사업 보안관리 규정.json",
+            "target_git_path": "우주개발사업 보안관리 규정/우주개발사업 보안관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -896,7 +978,11 @@
             "source_provision_id": "admrul:위성정보보안관리규정#JO0027",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
