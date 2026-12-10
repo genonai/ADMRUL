@@ -151,7 +151,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:2026년배출권거래시장시장조성자의지정고시#JO0001"
+        "provision_id": "admrul:2026년배출권거래시장시장조성자의지정고시#JO0001",
+        "scheduled": [
+          {
+            "enforcement_date": "20261210",
+            "change": "개정",
+            "content": "제1조(목적) 이 고시는 「온실가스 배출권의 할당 및 거래에 관한 법률」 (이하 \"법\"이라 한다) 제22조의2, 같은 법 시행령(이하 \"영\"이라 한다) 제36조, 「배출권 거래시장 시장조성자 지정 및 운영 등에 관한 고시」 제3조에 따라 배출권 거래시장 시장조성자를 지정함을 목적으로 한다."
+          }
+        ]
       },
       {
         "article_no": "제2조",
@@ -188,7 +195,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:2026년배출권거래시장시장조성자의지정고시#JO0002"
+        "provision_id": "admrul:2026년배출권거래시장시장조성자의지정고시#JO0002",
+        "scheduled": [
+          {
+            "enforcement_date": "20261210",
+            "change": "개정",
+            "content": "제2조(시장조성자의 지정) 2027년 지정된 시장조성자의 명칭 및 소재지, 지정일 등에 관한 사항은 별표 1과 같다."
+          }
+        ]
       },
       {
         "article_no": "제3조",
@@ -240,7 +254,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:2026년배출권거래시장시장조성자의지정고시#JO0003"
+        "provision_id": "admrul:2026년배출권거래시장시장조성자의지정고시#JO0003",
+        "scheduled": [
+          {
+            "enforcement_date": "20261210",
+            "change": "개정",
+            "content": "제3조(시장조성자 지정의 유효기간) 「배출권 거래시장 시장조성자 지정 및 운영 등에 관한 고시」 제3조제4항에 따라 2027년에 지정한 시장조성자의 유효기간은 2027년 12월 31일까지로 한다."
+          }
+        ]
       }
     ]
   },
@@ -335,8 +356,10 @@
   "addendum_provision_id": "admrul:2026년배출권거래시장시장조성자의지정고시#ADDENDUM",
   "amendment_provision_id": "admrul:2026년배출권거래시장시장조성자의지정고시#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261210"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "2026년 배출권 거래시장 시장조성자의 지정고시/2026년 배출권 거래시장 시장조성자의 지정고시.json"
 }
