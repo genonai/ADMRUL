@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0001",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0001",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -119,7 +123,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0002",
             "reference_id": "law:책임운영기관의설치운영에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "책임운영기관의 설치ㆍ운영에 관한 법률/법률/책임운영기관의 설치ㆍ운영에 관한 법률.json"
+            "target_git_path_guess": "책임운영기관의 설치ㆍ운영에 관한 법률/법률/책임운영기관의 설치ㆍ운영에 관한 법률.json",
+            "target_git_path": "책임운영기관의 설치ㆍ운영에 관한 법률/법률/책임운영기관의 설치ㆍ운영에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -162,7 +168,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0004",
             "reference_id": "admrul:교육부위임전결규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 위임전결규정/교육부 위임전결규정.json"
+            "target_git_path_guess": "교육부 위임전결규정/교육부 위임전결규정.json",
+            "target_git_path": "교육부 위임전결규정/교육부 위임전결규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -182,7 +192,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0004",
             "reference_id": "admrul:교육부인사운영규정#JO0043",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -236,7 +250,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0007",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -256,7 +272,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0007",
             "reference_id": "law:공무원징계령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -288,7 +306,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -308,7 +328,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -328,7 +352,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0031",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -348,7 +376,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0032",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -368,7 +400,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -388,7 +424,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0034",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -408,7 +448,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0035",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -428,7 +472,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0036",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -448,7 +496,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0037",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -468,7 +520,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0038",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -488,7 +544,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0039",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -508,7 +568,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0040",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -528,7 +592,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0041",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -548,7 +616,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0042",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -568,7 +640,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0008",
             "reference_id": "admrul:교육부인사운영규정#JO0043",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -600,7 +676,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0009",
             "reference_id": "admrul:교육부인사운영규정#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -620,7 +700,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0009",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -640,7 +722,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0009",
             "reference_id": "law:공무원징계령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -660,7 +744,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0009",
             "reference_id": "admrul:공무원보수등의업무지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원보수등의 업무지침/공무원보수등의 업무지침.json"
+            "target_git_path_guess": "공무원보수등의 업무지침/공무원보수등의 업무지침.json",
+            "target_git_path": "공무원보수 등의 업무지침/공무원보수 등의 업무지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -725,7 +813,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0013",
             "reference_id": "law:전문직공무원인사규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json"
+            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_git_path": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -766,9 +856,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:교육부인사운영규정#JO0015",
-            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
+            "reference_id": "law:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -786,9 +878,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정/제8조",
             "resolve_method": "html",
             "source_provision_id": "admrul:교육부인사운영규정#JO0015",
-            "reference_id": "admrul:공무원성과평가등에관한규정#JO0008",
+            "reference_id": "law:공무원성과평가등에관한규정#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -806,9 +900,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정/제13조",
             "resolve_method": "html",
             "source_provision_id": "admrul:교육부인사운영규정#JO0015",
-            "reference_id": "admrul:공무원성과평가등에관한규정#JO0013",
+            "reference_id": "law:공무원성과평가등에관한규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -840,7 +936,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0016",
             "reference_id": "admrul:교육부인사운영규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -872,7 +972,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0017",
             "reference_id": "admrul:교육부인사운영규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [
@@ -914,7 +1018,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0018",
             "reference_id": "law:전문직공무원인사규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json"
+            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_git_path": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -934,7 +1040,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0018",
             "reference_id": "law:전문직공무원인사규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json"
+            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_git_path": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -954,7 +1062,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0018",
             "reference_id": "law:전문직공무원인사규정#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json"
+            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_git_path": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -979,7 +1089,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:교육부인사운영규정#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_file_path": "교육부 인사운영규정/별표/별표4_전문직공무원의 성과계약 등 평가 및 근무성적평가 등급별 평정점.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1004,7 +1119,12 @@
             "target_unit": "BYL0005",
             "reference_id": "admrul:교육부인사운영규정#BYL0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_file_path": "교육부 인사운영규정/별표/별표5_전문직공무원의 근무연수평정점.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1087,7 +1207,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0021",
             "reference_id": "admrul:교육부인사운영규정#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1130,7 +1254,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1150,7 +1276,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:공무원임용령#JO0035_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1170,7 +1298,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1190,7 +1322,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "admrul:공무원임용규칙#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1210,7 +1346,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1230,7 +1368,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:공무원임용령#JO0035_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1250,7 +1390,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:재난및안전관리기본법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "재난 및 안전관리 기본법/시행령/재난 및 안전관리 기본법 시행령.json"
+            "target_git_path_guess": "재난 및 안전관리 기본법/시행령/재난 및 안전관리 기본법 시행령.json",
+            "target_git_path": "재난 및 안전관리 기본법/시행령/재난 및 안전관리 기본법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1275,7 +1417,10 @@
             "target_unit": "BYL0001_03",
             "reference_id": "law:재난및안전관리기본법시행령#BYL0001_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "재난 및 안전관리 기본법/시행령/재난 및 안전관리 기본법 시행령.json"
+            "target_git_path_guess": "재난 및 안전관리 기본법/시행령/재난 및 안전관리 기본법 시행령.json",
+            "target_git_path": "재난 및 안전관리 기본법/시행령/재난 및 안전관리 기본법 시행령.json",
+            "target_git_file_path": "재난 및 안전관리 기본법/시행령/별표/별표1의3_재난 및 그 밖의 각종 사고 유형별 재난관리주관기관(제3조의2 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1295,7 +1440,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:교육시설등의안전및유지관리등에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "교육시설 등의 안전 및 유지관리 등에 관한 법률/법률/교육시설 등의 안전 및 유지관리 등에 관한 법률.json"
+            "target_git_path_guess": "교육시설 등의 안전 및 유지관리 등에 관한 법률/법률/교육시설 등의 안전 및 유지관리 등에 관한 법률.json",
+            "target_git_path": "교육시설 등의 안전 및 유지관리 등에 관한 법률/법률/교육시설 등의 안전 및 유지관리 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1315,7 +1462,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:교육시설등의안전및유지관리등에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "교육시설 등의 안전 및 유지관리 등에 관한 법률/법률/교육시설 등의 안전 및 유지관리 등에 관한 법률.json"
+            "target_git_path_guess": "교육시설 등의 안전 및 유지관리 등에 관한 법률/법률/교육시설 등의 안전 및 유지관리 등에 관한 법률.json",
+            "target_git_path": "교육시설 등의 안전 및 유지관리 등에 관한 법률/법률/교육시설 등의 안전 및 유지관리 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1335,7 +1484,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:영유아보육법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "영유아보육법/법률/영유아보육법.json"
+            "target_git_path_guess": "영유아보육법/법률/영유아보육법.json",
+            "target_git_path": "영유아보육법/법률/영유아보육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1355,7 +1506,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:영유아보육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "영유아보육법/법률/영유아보육법.json"
+            "target_git_path_guess": "영유아보육법/법률/영유아보육법.json",
+            "target_git_path": "영유아보육법/법률/영유아보육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1375,7 +1528,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1395,7 +1550,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:공무원임용령#JO0035_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1415,7 +1572,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:민원처리에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "민원 처리에 관한 법률/법률/민원 처리에 관한 법률.json"
+            "target_git_path_guess": "민원 처리에 관한 법률/법률/민원 처리에 관한 법률.json",
+            "target_git_path": "민원 처리에 관한 법률/법률/민원 처리에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1435,7 +1594,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0023",
             "reference_id": "law:민원처리에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "민원 처리에 관한 법률/법률/민원 처리에 관한 법률.json"
+            "target_git_path_guess": "민원 처리에 관한 법률/법률/민원 처리에 관한 법률.json",
+            "target_git_path": "민원 처리에 관한 법률/법률/민원 처리에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [
@@ -1477,7 +1638,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0024",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1497,7 +1660,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0024",
             "reference_id": "law:공무원임용령#JO0035_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1517,7 +1682,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0024",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json"
+            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1537,7 +1706,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0024",
             "reference_id": "admrul:공무원임용규칙#JO0017",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json"
+            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1624,7 +1797,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0030",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1644,7 +1819,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0030",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1676,7 +1853,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0031",
             "reference_id": "law:전문직공무원인사규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json"
+            "target_git_path_guess": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_git_path": "전문직공무원 인사규정/법률/전문직공무원 인사규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1696,7 +1875,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0031",
             "reference_id": "law:교육부와그소속기관직제시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "교육부와 그 소속기관 직제/시행규칙/교육부와 그 소속기관 직제 시행규칙.json"
+            "target_git_path_guess": "교육부와 그 소속기관 직제/시행규칙/교육부와 그 소속기관 직제 시행규칙.json",
+            "target_git_path": "교육부와 그 소속기관 직제/시행규칙/교육부와 그 소속기관 직제 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1716,7 +1897,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0031",
             "reference_id": "law:교육부와그소속기관직제시행규칙#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "교육부와 그 소속기관 직제/시행규칙/교육부와 그 소속기관 직제 시행규칙.json"
+            "target_git_path_guess": "교육부와 그 소속기관 직제/시행규칙/교육부와 그 소속기관 직제 시행규칙.json",
+            "target_git_path": "교육부와 그 소속기관 직제/시행규칙/교육부와 그 소속기관 직제 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [
@@ -1767,7 +1950,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0032",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1787,7 +1972,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0032",
             "reference_id": "law:공무원임용령#JO0035_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1841,7 +2028,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0035",
             "reference_id": "law:재외공관주재관임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "재외공관주재관임용령/법률/재외공관주재관임용령.json"
+            "target_git_path_guess": "재외공관주재관임용령/법률/재외공관주재관임용령.json",
+            "target_git_path": "재외공관주재관 임용령/법률/재외공관주재관 임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1861,7 +2050,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0035",
             "reference_id": "law:재외공관주재관임용령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "재외공관주재관임용령/법률/재외공관주재관임용령.json"
+            "target_git_path_guess": "재외공관주재관임용령/법률/재외공관주재관임용령.json",
+            "target_git_path": "재외공관주재관 임용령/법률/재외공관주재관 임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1881,7 +2072,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0035",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1901,7 +2094,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0035",
             "reference_id": "law:공무원임용령#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1921,7 +2116,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0035",
             "reference_id": "law:재외국민의교육지원등에관한법률시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json"
+            "target_git_path_guess": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json",
+            "target_git_path": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1941,7 +2138,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0035",
             "reference_id": "law:재외국민의교육지원등에관한법률시행령#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json"
+            "target_git_path_guess": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json",
+            "target_git_path": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1961,7 +2160,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0035",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1981,7 +2182,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0035",
             "reference_id": "law:국가공무원법#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2001,7 +2204,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0035",
             "reference_id": "admrul:교육부인사운영규정#JO0038",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2033,7 +2240,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0036",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2053,7 +2262,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0036",
             "reference_id": "law:공무원임용령#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2073,7 +2284,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0036",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2093,7 +2306,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0036",
             "reference_id": "law:국가공무원법#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2113,7 +2328,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0036",
             "reference_id": "law:재외국민의교육지원등에관한법률시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json"
+            "target_git_path_guess": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json",
+            "target_git_path": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2133,7 +2350,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0036",
             "reference_id": "law:재외국민의교육지원등에관한법률시행령#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json"
+            "target_git_path_guess": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json",
+            "target_git_path": "재외국민의 교육지원 등에 관한 법률/시행령/재외국민의 교육지원 등에 관한 법률 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2231,7 +2450,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0043",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2251,7 +2472,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0043",
             "reference_id": "law:공무원임용령#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2271,7 +2494,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0043",
             "reference_id": "law:공무원임용시험령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json"
+            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_path": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -2296,7 +2521,10 @@
             "target_unit": "BYL0007",
             "reference_id": "law:공무원임용시험령#BYL0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json"
+            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_path": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_file_path": "공무원임용시험령/법률/별표/별표7_일반직공무원(연구직ㆍ지도직 제외) 경력경쟁채용등을 위한 「국가기술자격법」상의 기술ㆍ기능분야 자격증 지정기준(제27조제1항 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -2321,7 +2549,10 @@
             "target_unit": "BYL0008",
             "reference_id": "law:공무원임용시험령#BYL0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json"
+            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_path": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_file_path": "공무원임용시험령/법률/별표/별표8_경력경쟁채용등을 위한 자격증 구분표(제27조제1항 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2341,7 +2572,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0043",
             "reference_id": "admrul:교육부인사운영규정#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2443,7 +2678,8 @@
             "target_unit": "BJ0015",
             "reference_id": "admrul:교육부인사운영규정#BJ0015",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_missing_unit": true
           }
         ],
         "images": [],
@@ -2516,7 +2752,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0046_02",
             "reference_id": "admrul:교육부인사운영규정#JO0046",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2541,7 +2781,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:교육부인사운영규정#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_file_path": "교육부 인사운영규정/별표/별표3_필수교육 대상 및 적용시기.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2595,7 +2840,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0049",
             "reference_id": "admrul:교육부인사운영규정#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2660,7 +2909,11 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0053",
             "reference_id": "admrul:교육부인사운영규정#JO0052",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2708,7 +2961,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:교육부인사운영규정#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json"
+            "target_git_path_guess": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_path": "교육부 인사운영규정/교육부 인사운영규정.json",
+            "target_git_file_path": "교육부 인사운영규정/별표/별표2_교육부 유사경력 환산율표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2740,7 +2998,9 @@
             "source_provision_id": "admrul:교육부인사운영규정#JO0056",
             "reference_id": "law:보안업무규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "보안업무규정/법률/보안업무규정.json"
+            "target_git_path_guess": "보안업무규정/법률/보안업무규정.json",
+            "target_git_path": "보안업무규정/법률/보안업무규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
