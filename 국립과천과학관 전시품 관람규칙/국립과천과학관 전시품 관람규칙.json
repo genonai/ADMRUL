@@ -146,7 +146,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:국립과천과학관전시품관람규칙#JO0006"
+        "provision_id": "admrul:국립과천과학관전시품관람규칙#JO0006",
+        "scheduled": [
+          {
+            "enforcement_date": "20261213",
+            "change": "개정",
+            "content": "제6조(준수사항) ① 관장은 과학관의 전시환경 개선, 전시품의 안전보호 및 관람객 안전 등에 필요한 조치를 하여야 한다. <개정 2026.12.07.>② 관람자는 쾌적한 전시품 관람환경의 유지를 위하여 노력하여야 한다."
+          }
+        ]
       },
       {
         "article_no": "제7조",
@@ -193,7 +200,32 @@
       }
     ]
   },
-  "addenda": [],
+  "addenda": [
+    {
+      "promulgation_date": "20090216",
+      "promulgation_no": "29",
+      "content": "부칙 <제29호, 2009. 2. 16.>제1조(시행일) 이 규칙은 공포한 날부터 시행한다.",
+      "provision_id": "admrul:국립과천과학관전시품관람규칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000289444",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261213",
+      "enforcement_date": "20261213"
+    },
+    {
+      "promulgation_date": "20100322",
+      "promulgation_no": "53",
+      "content": "부칙 <제53호, 2010. 3. 22.>제1조(시행일) 이 규정은 2010년 4월 1일부터 시행한다.",
+      "provision_id": "admrul:국립과천과학관전시품관람규칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000289444",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261213",
+      "enforcement_date": "20261213"
+    }
+  ],
   "appendices": [],
   "attachments": [
     {
@@ -248,8 +280,10 @@
   "addendum_provision_id": "admrul:국립과천과학관전시품관람규칙#ADDENDUM",
   "amendment_provision_id": "admrul:국립과천과학관전시품관람규칙#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261213"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "국립과천과학관 전시품 관람규칙/국립과천과학관 전시품 관람규칙.json"
 }
