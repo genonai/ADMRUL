@@ -275,6 +275,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260613"
+    },
+    {
+      "promulgation_date": "20261130",
+      "promulgation_no": "43",
+      "content": "부칙(자율기구 인공지능이용자정책과의 설치 및 운영에 관한 규정) <제43호, 2026. 11. 30.>제1조(시행일) 이 훈령은 2026년 12월 13일부터 시행한다.제2조(다른 훈령의 폐지) 「자율기구 인공지능이용자보호과의 설치 및 운영에 관한 규정」을 폐지한다.",
+      "provision_id": "admrul:자율기구인공지능이용자보호과의설치및운영에관한규정#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2200000109495",
+      "source_version_uid": "",
+      "source_revision_type": "타법폐지",
+      "version_enforcement_date": "20261213",
+      "enforcement_date": "20261213"
     }
   ],
   "appendices": [
@@ -354,8 +366,14 @@
   "addendum_provision_id": "admrul:자율기구인공지능이용자보호과의설치및운영에관한규정#ADDENDUM",
   "amendment_provision_id": "admrul:자율기구인공지능이용자보호과의설치및운영에관한규정#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261213"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20261213",
+    "revision_type": "타법폐지"
+  },
+  "version_count": 2,
   "git_path": "자율기구 인공지능이용자보호과의 설치 및 운영에 관한 규정/자율기구 인공지능이용자보호과의 설치 및 운영에 관한 규정.json"
 }
