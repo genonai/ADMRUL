@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0001",
             "reference_id": "law:국방과학기술혁신촉진법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0001",
             "reference_id": "law:국방과학기술혁신촉진법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -107,7 +111,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0001",
             "reference_id": "law:국방과학기술혁신촉진법시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -144,7 +150,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:국방기술연구개발업무처리지침#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_file_path": "국방기술 연구개발 업무처리지침/별표/별표3_용어의 정의.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -164,7 +175,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0002",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -184,7 +197,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0002",
             "reference_id": "law:국방과학기술혁신촉진법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -216,7 +231,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0003",
             "reference_id": "admrul:방위사업관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -236,7 +255,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0003",
             "reference_id": "admrul:방위사업관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -256,7 +279,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0003",
             "reference_id": "admrul:방위사업관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -276,7 +303,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0003",
             "reference_id": "admrul:미래도전국방기술연구개발업무처리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "미래도전국방기술 연구개발 업무처리지침/미래도전국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "미래도전국방기술 연구개발 업무처리지침/미래도전국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "미래도전국방기술 연구개발 업무처리지침/미래도전국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -296,7 +327,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0003",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -316,7 +351,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0003",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -336,7 +375,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0003",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0057_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -356,7 +399,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0003",
             "reference_id": "admrul:국방반도체핵심기술연구개발업무처리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방반도체 핵심기술 연구개발 업무처리지침/국방반도체 핵심기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방반도체 핵심기술 연구개발 업무처리지침/국방반도체 핵심기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방반도체 핵심기술 연구개발 업무처리지침/국방반도체 핵심기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -388,7 +435,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0004",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0031",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -408,7 +459,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0004",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -440,7 +495,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0005",
             "reference_id": "law:국방과학기술혁신촉진법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -460,7 +517,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0005",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -480,7 +539,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0005",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -512,7 +573,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0006",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -544,7 +609,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0007",
             "reference_id": "law:국방과학기술혁신촉진법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -564,7 +631,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0007",
             "reference_id": "law:국방과학기술혁신촉진법시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행규칙/국방과학기술혁신 촉진법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -607,7 +676,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0009",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -694,7 +767,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0015",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -726,7 +803,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0016",
             "reference_id": "law:국방과학기술혁신촉진법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -746,7 +825,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0016",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -766,7 +847,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0016",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -786,7 +869,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0016",
             "reference_id": "law:국가연구개발혁신법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json"
+            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
+            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -806,7 +891,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0016",
             "reference_id": "law:국가연구개발혁신법시행령#JO0064",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json"
+            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
+            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -826,7 +913,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0016",
             "reference_id": "admrul:국가연구개발사업동시수행연구개발과제수제한기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국가연구개발사업 동시수행 연구개발과제수 제한기준/국가연구개발사업 동시수행 연구개발과제수 제한기준.json"
+            "target_git_path_guess": "국가연구개발사업 동시수행 연구개발과제수 제한기준/국가연구개발사업 동시수행 연구개발과제수 제한기준.json",
+            "target_git_path": "국가연구개발사업 동시수행 연구개발과제 수 제한 기준/국가연구개발사업 동시수행 연구개발과제 수 제한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -846,7 +937,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0016",
             "reference_id": "admrul:국가연구개발사업동시수행연구개발과제수제한기준#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국가연구개발사업 동시수행 연구개발과제수 제한기준/국가연구개발사업 동시수행 연구개발과제수 제한기준.json"
+            "target_git_path_guess": "국가연구개발사업 동시수행 연구개발과제수 제한기준/국가연구개발사업 동시수행 연구개발과제수 제한기준.json",
+            "target_git_path": "국가연구개발사업 동시수행 연구개발과제 수 제한 기준/국가연구개발사업 동시수행 연구개발과제 수 제한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -878,7 +973,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0017",
             "reference_id": "admrul:방위사업기획관리실무위원회운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업기획ㆍ관리 실무위원회 운영규정/방위사업기획ㆍ관리 실무위원회 운영규정.json"
+            "target_git_path_guess": "방위사업기획ㆍ관리 실무위원회 운영규정/방위사업기획ㆍ관리 실무위원회 운영규정.json",
+            "target_git_path": "방위사업기획·관리실무위원회 운영규정/방위사업기획·관리실무위원회 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -910,7 +1009,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0018",
             "reference_id": "admrul:방위산업기술보호지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json"
+            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_git_path": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -930,7 +1033,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0018",
             "reference_id": "admrul:방위산업기술보호지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json"
+            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_git_path": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -984,7 +1091,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0020_02",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1004,7 +1115,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0020_02",
             "reference_id": "law:국방과학기술혁신촉진법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1024,7 +1137,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0020_02",
             "reference_id": "law:국방과학기술혁신촉진법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1076,7 +1191,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0021",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1096,7 +1213,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0021",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1116,7 +1235,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0021",
             "reference_id": "admrul:국방연구개발사업출연금의지급사용및관리에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방연구개발사업 출연금의 지급ㆍ사용 및 관리에 관한 고시/국방연구개발사업 출연금의 지급ㆍ사용 및 관리에 관한 고시.json"
+            "target_git_path_guess": "국방연구개발사업 출연금의 지급ㆍ사용 및 관리에 관한 고시/국방연구개발사업 출연금의 지급ㆍ사용 및 관리에 관한 고시.json",
+            "target_git_path": "국방연구개발사업 출연금의 지급·사용 및 관리에 관한 고시/국방연구개발사업 출연금의 지급·사용 및 관리에 관한 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1148,7 +1271,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0022",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1168,7 +1293,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0022",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1200,7 +1327,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0023",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1220,7 +1349,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0023",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1240,7 +1371,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0023",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1260,7 +1395,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0023",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0027",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1280,7 +1419,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0023",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0031",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1300,7 +1443,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0023",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1320,7 +1465,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0023",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1385,7 +1532,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0027",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1405,7 +1556,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0027",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1425,7 +1580,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0027",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1473,7 +1632,12 @@
             "target_unit": "BYL0007",
             "reference_id": "admrul:국방기술연구개발업무처리지침#BYL0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_file_path": "국방기술 연구개발 업무처리지침/별표/별표7_사사표기 가이드.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1516,7 +1680,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0031",
             "reference_id": "law:국방과학기술혁신촉진법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1536,7 +1702,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0031",
             "reference_id": "law:국방과학기술혁신촉진법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1579,7 +1747,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0033",
             "reference_id": "law:국방과학기술혁신촉진법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1599,7 +1769,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0033",
             "reference_id": "law:국방과학기술혁신촉진법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1619,7 +1791,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0033",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0031",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1639,7 +1815,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0033",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0031",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1671,7 +1851,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0033_02",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0036",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1691,7 +1875,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0033_02",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0057_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1711,7 +1899,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0033_02",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1743,7 +1935,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0033_03",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1775,7 +1971,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0034",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1795,7 +1995,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0034",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1827,7 +2031,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0035",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1852,7 +2060,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:국방기술연구개발업무처리지침#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_file_path": "국방기술 연구개발 업무처리지침/별표/별표1_연구개발과제의 중복성 검토기준·방법.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1872,7 +2085,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0035",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1897,7 +2114,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:국방기술연구개발업무처리지침#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_file_path": "국방기술 연구개발 업무처리지침/별표/별표1_연구개발과제의 중복성 검토기준·방법.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1929,7 +2151,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0036",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1949,7 +2175,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0036",
             "reference_id": "admrul:국방전력발전업무훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json"
+            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_git_path": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1969,7 +2199,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0036",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0034",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1989,7 +2223,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0036",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0035",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2032,7 +2270,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0038",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0035",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2052,7 +2294,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0038",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0037",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2084,7 +2330,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0039",
             "reference_id": "admrul:방위산업기술보호지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json"
+            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_git_path": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2109,7 +2359,12 @@
             "target_unit": "BYL0010",
             "reference_id": "admrul:방위산업기술보호지침#BYL0010",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json"
+            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_git_path": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_git_file_path": "방위산업기술 보호지침/별표/별표10_기술 연구개발사업 기술보호계획.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2129,7 +2384,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0039",
             "reference_id": "admrul:방위산업기술보호지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json"
+            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_git_path": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2149,7 +2408,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0039",
             "reference_id": "admrul:방위산업기술보호지침#JO0036",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json"
+            "target_git_path_guess": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_git_path": "방위산업기술 보호지침/방위산업기술 보호지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2192,7 +2455,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0040_02",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0040",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2212,7 +2479,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0040_02",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0040",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2244,7 +2515,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0041",
             "reference_id": "admrul:무기체계소프트웨어개발지원에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무기체계 소프트웨어 개발지원에 관한 규정/무기체계 소프트웨어 개발지원에 관한 규정.json"
+            "target_git_path_guess": "무기체계 소프트웨어 개발지원에 관한 규정/무기체계 소프트웨어 개발지원에 관한 규정.json",
+            "target_git_path": "무기체계 소프트웨어 개발 지원에 관한 규정/무기체계 소프트웨어 개발 지원에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2264,7 +2539,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0041",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2307,7 +2586,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0042",
             "reference_id": "admrul:국방과학기술정보관리업무지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방과학기술 정보관리 업무지침/국방과학기술 정보관리 업무지침.json"
+            "target_git_path_guess": "국방과학기술 정보관리 업무지침/국방과학기술 정보관리 업무지침.json",
+            "target_git_path": "국방과학기술 정보관리 업무지침/국방과학기술 정보관리 업무지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2327,7 +2610,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0042",
             "reference_id": "admrul:방위력개선사업예산운용규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위력개선사업 예산운용규정/방위력개선사업 예산운용규정.json"
+            "target_git_path_guess": "방위력개선사업 예산운용규정/방위력개선사업 예산운용규정.json",
+            "target_git_path": "방위력개선사업 예산운용규정/방위력개선사업 예산운용규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2347,7 +2634,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0042",
             "reference_id": "admrul:방위력개선사업예산운용규정#JO0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위력개선사업 예산운용규정/방위력개선사업 예산운용규정.json"
+            "target_git_path_guess": "방위력개선사업 예산운용규정/방위력개선사업 예산운용규정.json",
+            "target_git_path": "방위력개선사업 예산운용규정/방위력개선사업 예산운용규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2367,7 +2658,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0042",
             "reference_id": "admrul:방위사업관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2387,7 +2682,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0042",
             "reference_id": "admrul:방위사업관리규정#JO0173",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2419,7 +2718,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0043",
             "reference_id": "admrul:표준화업무규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "표준화 업무규정/표준화 업무규정.json"
+            "target_git_path_guess": "표준화 업무규정/표준화 업무규정.json",
+            "target_git_path": "표준화 업무규정/표준화 업무규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2439,7 +2742,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0043",
             "reference_id": "admrul:국방전력발전업무훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json"
+            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_git_path": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2459,7 +2766,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0043",
             "reference_id": "admrul:국방전력발전업무훈령#JO0071",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json"
+            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_git_path": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2479,7 +2790,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0043",
             "reference_id": "admrul:국방전력발전업무훈령#JO0072",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json"
+            "target_git_path_guess": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_git_path": "국방전력발전업무훈령/국방전력발전업무훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2499,7 +2814,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0043",
             "reference_id": "admrul:표준화업무규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "표준화 업무규정/표준화 업무규정.json"
+            "target_git_path_guess": "표준화 업무규정/표준화 업무규정.json",
+            "target_git_path": "표준화 업무규정/표준화 업무규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2586,7 +2905,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0049",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0036",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2606,7 +2929,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0049",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0035",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2671,7 +2998,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0052",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0050",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2691,7 +3022,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0052",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0051",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2723,7 +3058,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0053",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0050",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2832,7 +3171,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0057_02",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0036",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2875,7 +3218,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0059",
             "reference_id": "admrul:국방과학기술정보관리업무지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방과학기술 정보관리 업무지침/국방과학기술 정보관리 업무지침.json"
+            "target_git_path_guess": "국방과학기술 정보관리 업무지침/국방과학기술 정보관리 업무지침.json",
+            "target_git_path": "국방과학기술 정보관리 업무지침/국방과학기술 정보관리 업무지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2907,7 +3254,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0060",
             "reference_id": "admrul:방위사업관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2939,7 +3290,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061",
             "reference_id": "admrul:방위사업관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2959,7 +3314,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061",
             "reference_id": "admrul:방위사업관리규정#JO0172",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2979,7 +3338,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061",
             "reference_id": "law:국방과학기술혁신촉진법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2999,7 +3360,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3019,7 +3382,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3039,7 +3404,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061",
             "reference_id": "admrul:지식재산권관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지식재산권 관리지침/지식재산권 관리지침.json"
+            "target_git_path_guess": "지식재산권 관리지침/지식재산권 관리지침.json",
+            "target_git_path": "지식재산권 관리지침/지식재산권 관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3071,7 +3440,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061_02",
             "reference_id": "law:국방과학기술혁신촉진법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3091,7 +3462,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061_02",
             "reference_id": "law:국방과학기술혁신촉진법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3111,7 +3484,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061_02",
             "reference_id": "law:국유재산법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국유재산법/법률/국유재산법.json"
+            "target_git_path_guess": "국유재산법/법률/국유재산법.json",
+            "target_git_path": "국유재산법/법률/국유재산법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3131,7 +3506,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0061_02",
             "reference_id": "law:물품관리법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "물품관리법/법률/물품관리법.json"
+            "target_git_path_guess": "물품관리법/법률/물품관리법.json",
+            "target_git_path": "물품관리법/법률/물품관리법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3163,7 +3540,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0062",
             "reference_id": "law:국방과학기술혁신촉진법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3183,7 +3562,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0062",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3203,7 +3584,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0062",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3223,7 +3606,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0062",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0021",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3243,7 +3630,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0062",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3263,7 +3654,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0062",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0027",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3283,7 +3678,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0062",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -3308,7 +3707,12 @@
             "target_unit": "BYL0006",
             "reference_id": "admrul:국방기술연구개발업무처리지침#BYL0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_file_path": "국방기술 연구개발 업무처리지침/별표/별표6_성실수행 및 창의도전수행 평가기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3345,7 +3749,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:국방기술연구개발업무처리지침#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_file_path": "국방기술 연구개발 업무처리지침/별표/별표2_성실수행 및 창의도전수행 평가위원회 평가위원 추천 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3382,7 +3791,12 @@
             "target_unit": "BYL0006",
             "reference_id": "admrul:국방기술연구개발업무처리지침#BYL0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_file_path": "국방기술 연구개발 업무처리지침/별표/별표6_성실수행 및 창의도전수행 평가기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3414,7 +3828,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0065",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0021",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3434,7 +3852,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0065",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3454,7 +3876,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0065",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0027",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3474,7 +3900,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0065",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -3499,7 +3929,12 @@
             "target_unit": "BYL0006",
             "reference_id": "admrul:국방기술연구개발업무처리지침#BYL0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_file_path": "국방기술 연구개발 업무처리지침/별표/별표6_성실수행 및 창의도전수행 평가기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3519,7 +3954,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0065",
             "reference_id": "admrul:국방기술연구개발업무처리지침#JO0063",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3556,7 +3995,12 @@
             "target_unit": "BYL0006",
             "reference_id": "admrul:국방기술연구개발업무처리지침#BYL0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json"
+            "target_git_path_guess": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_path": "국방기술 연구개발 업무처리지침/국방기술 연구개발 업무처리지침.json",
+            "target_git_file_path": "국방기술 연구개발 업무처리지침/별표/별표6_성실수행 및 창의도전수행 평가기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3588,7 +4032,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0067",
             "reference_id": "law:국방과학기술혁신촉진법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3608,7 +4054,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0067",
             "reference_id": "admrul:방위사업관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json"
+            "target_git_path_guess": "방위사업관리규정/방위사업관리규정.json",
+            "target_git_path": "방위사업관리규정/방위사업관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -3628,7 +4078,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0067",
             "reference_id": "law:국방과학기술혁신촉진법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3648,7 +4100,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0067",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3668,7 +4122,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0067",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3688,7 +4144,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0067",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3708,7 +4166,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0067",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3728,7 +4188,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0067",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3748,7 +4210,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0067",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [
@@ -3790,7 +4254,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0068",
             "reference_id": "law:국방과학기술혁신촉진법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_git_path": "국방과학기술혁신 촉진법/법률/국방과학기술혁신 촉진법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3810,7 +4276,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0068",
             "reference_id": "law:국방과학기술혁신촉진법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3830,7 +4298,9 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0068",
             "reference_id": "law:국방과학기술혁신촉진법시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json"
+            "target_git_path_guess": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_git_path": "국방과학기술혁신 촉진법/시행령/국방과학기술혁신 촉진법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3862,7 +4332,11 @@
             "source_provision_id": "admrul:국방기술연구개발업무처리지침#JO0069",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],

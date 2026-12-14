@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0001",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0001",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -107,7 +111,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0001",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json"
+            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -127,7 +135,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0001",
             "reference_id": "admrul:법무부소속공무원보직관리기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json"
+            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json",
+            "target_git_path": "법무부 소속 공무원 보직관리기준/법무부 소속 공무원 보직관리기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -181,7 +193,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0003",
             "reference_id": "law:법무부와그소속기관직제#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "법무부와 그 소속기관 직제/법률/법무부와 그 소속기관 직제.json"
+            "target_git_path_guess": "법무부와 그 소속기관 직제/법률/법무부와 그 소속기관 직제.json",
+            "target_git_path": "법무부와 그 소속기관 직제/법률/법무부와 그 소속기관 직제.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -235,7 +249,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0006",
             "reference_id": "admrul:법무부소속공무원임용권및임용시험실시권위임규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "법무부소속 공무원 임용권 및 임용시험실시권 위임규칙/법무부소속 공무원 임용권 및 임용시험실시권 위임규칙.json"
+            "target_git_path_guess": "법무부소속 공무원 임용권 및 임용시험실시권 위임규칙/법무부소속 공무원 임용권 및 임용시험실시권 위임규칙.json",
+            "target_git_path": "법무부소속 공무원 임용권 및 임용시험실시권 위임규칙/법무부소속 공무원 임용권 및 임용시험실시권 위임규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -267,7 +285,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0007",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -287,7 +307,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0007",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -307,7 +329,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0007",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json"
+            "target_git_path_guess": "공무원임용규칙/공무원임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -327,7 +353,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0007",
             "reference_id": "law:공무원임용시험령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json"
+            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_path": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -347,7 +375,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0007",
             "reference_id": "law:교정직공무원승진임용규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "교정직공무원 승진임용 규정/법률/교정직공무원 승진임용 규정.json"
+            "target_git_path_guess": "교정직공무원 승진임용 규정/법률/교정직공무원 승진임용 규정.json",
+            "target_git_path": "교정직공무원 승진임용 규정/법률/교정직공무원 승진임용 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -395,7 +425,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:교정공무원인사운영규칙#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_file_path": "교정공무원 인사운영 규칙/별표/별표1_징계자 등에 대한 승진심사 불이익 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -427,7 +462,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0009",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -447,7 +484,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0009",
             "reference_id": "law:공무원임용령#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -467,7 +506,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0009",
             "reference_id": "law:고위공무원단인사규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "고위공무원단 인사규정/법률/고위공무원단 인사규정.json"
+            "target_git_path_guess": "고위공무원단 인사규정/법률/고위공무원단 인사규정.json",
+            "target_git_path": "고위공무원단 인사규정/법률/고위공무원단 인사규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -510,7 +551,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0011",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -535,7 +578,10 @@
             "target_unit": "BYL0005",
             "reference_id": "law:공무원임용령#BYL0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_git_file_path": "공무원임용령/법률/별표/별표5_임용하려는 결원 수에 대한 승진심사 대상 범위(제33조 및 제34조 관련).hwp",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -589,7 +635,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0011_04",
             "reference_id": "law:교정직공무원승진임용규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "교정직공무원 승진임용 규정/법률/교정직공무원 승진임용 규정.json"
+            "target_git_path_guess": "교정직공무원 승진임용 규정/법률/교정직공무원 승진임용 규정.json",
+            "target_git_path": "교정직공무원 승진임용 규정/법률/교정직공무원 승진임용 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -609,7 +657,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0011_04",
             "reference_id": "law:교정직공무원승진임용규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "교정직공무원 승진임용 규정/법률/교정직공무원 승진임용 규정.json"
+            "target_git_path_guess": "교정직공무원 승진임용 규정/법률/교정직공무원 승진임용 규정.json",
+            "target_git_path": "교정직공무원 승진임용 규정/법률/교정직공무원 승진임용 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -629,7 +679,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0011_04",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -649,7 +701,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0011_04",
             "reference_id": "law:국가공무원법#JO0040_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -703,7 +757,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0013",
             "reference_id": "admrul:법무부소속공무원보직관리기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json"
+            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json",
+            "target_git_path": "법무부 소속 공무원 보직관리기준/법무부 소속 공무원 보직관리기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -723,7 +781,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0013",
             "reference_id": "admrul:법무부소속공무원보직관리기준#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json"
+            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json",
+            "target_git_path": "법무부 소속 공무원 보직관리기준/법무부 소속 공무원 보직관리기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -743,7 +805,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0013",
             "reference_id": "admrul:법무부소속공무원보직관리기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json"
+            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json",
+            "target_git_path": "법무부 소속 공무원 보직관리기준/법무부 소속 공무원 보직관리기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -768,7 +834,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:교정공무원인사운영규칙#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_file_path": "교정공무원 인사운영 규칙/별표/별표1_징계자 등에 대한 승진심사 불이익 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -788,7 +859,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0013",
             "reference_id": "admrul:법무부소속공무원보직관리기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json"
+            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json",
+            "target_git_path": "법무부 소속 공무원 보직관리기준/법무부 소속 공무원 보직관리기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -813,7 +888,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:교정공무원인사운영규칙#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_file_path": "교정공무원 인사운영 규칙/별표/별표1_징계자 등에 대한 승진심사 불이익 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -977,7 +1057,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0025",
             "reference_id": "law:형의집행및수용자의처우에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "형의 집행 및 수용자의 처우에 관한 법률/법률/형의 집행 및 수용자의 처우에 관한 법률.json"
+            "target_git_path_guess": "형의 집행 및 수용자의 처우에 관한 법률/법률/형의 집행 및 수용자의 처우에 관한 법률.json",
+            "target_git_path": "형의 집행 및 수용자의 처우에 관한 법률/법률/형의 집행 및 수용자의 처우에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -997,7 +1079,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0025",
             "reference_id": "law:형의집행및수용자의처우에관한법률#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "형의 집행 및 수용자의 처우에 관한 법률/법률/형의 집행 및 수용자의 처우에 관한 법률.json"
+            "target_git_path_guess": "형의 집행 및 수용자의 처우에 관한 법률/법률/형의 집행 및 수용자의 처우에 관한 법률.json",
+            "target_git_path": "형의 집행 및 수용자의 처우에 관한 법률/법률/형의 집행 및 수용자의 처우에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1029,7 +1113,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0026",
             "reference_id": "admrul:교정공무원인사운영규칙#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1126,7 +1214,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0031",
             "reference_id": "admrul:교정공무원인사운영규칙#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1180,7 +1272,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0034",
             "reference_id": "law:사법경찰관리의직무를수행할자와그직무범위에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률/법률/사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률.json"
+            "target_git_path_guess": "사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률/법률/사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률.json",
+            "target_git_path": "사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률/법률/사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1212,7 +1306,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0035",
             "reference_id": "admrul:교정공무원인사운영규칙#JO0052",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1244,7 +1342,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0036",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1264,7 +1364,9 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0036",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1296,7 +1398,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0036_02",
             "reference_id": "admrul:교정공무원인사운영규칙#JO0038",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1339,7 +1445,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0038",
             "reference_id": "admrul:교정공무원인사운영규칙#JO0020",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1359,7 +1469,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0038",
             "reference_id": "admrul:교정공무원인사운영규칙#JO0052",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1539,7 +1653,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:교정공무원인사운영규칙#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_file_path": "교정공무원 인사운영 규칙/별표/별표2_고충전보 점수표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1564,7 +1683,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:교정공무원인사운영규칙#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_file_path": "교정공무원 인사운영 규칙/별표/별표2_고충전보 점수표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1623,7 +1747,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:교정공무원인사운영규칙#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_file_path": "교정공무원 인사운영 규칙/별표/별표3_문책전보 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1648,7 +1777,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:교정공무원인사운영규칙#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_file_path": "교정공무원 인사운영 규칙/별표/별표3_문책전보 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1668,7 +1802,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0054",
             "reference_id": "admrul:법무부소속공무원보직관리기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json"
+            "target_git_path_guess": "법무부소속 공무원 보직관리기준/법무부소속 공무원 보직관리기준.json",
+            "target_git_path": "법무부 소속 공무원 보직관리기준/법무부 소속 공무원 보직관리기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1693,7 +1831,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:교정공무원인사운영규칙#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_file_path": "교정공무원 인사운영 규칙/별표/별표3_문책전보 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1741,7 +1884,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:교정공무원인사운영규칙#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json"
+            "target_git_path_guess": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_path": "교정공무원 인사운영 규칙/교정공무원 인사운영 규칙.json",
+            "target_git_file_path": "교정공무원 인사운영 규칙/별표/별표3_문책전보 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1828,7 +1976,11 @@
             "source_provision_id": "admrul:교정공무원인사운영규칙#JO0062",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
