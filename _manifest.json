@@ -348235,13 +348235,13 @@
   "version_signature": "5bfb44b9ca25d4ffce149c146afe5f5b5e8c3530b8ea3d123eeb768bda8aa386"
  },
  "admrul:admrul:63089": {
-  "attempt_run": "01a27544-0d1",
-  "attempts": 1,
+  "attempt_run": "01a27552-018",
+  "attempts": 0,
   "body_stats": {
    "articles": 37,
    "chars": 9097
   },
-  "collected_signature": null,
+  "collected_signature": "d28b6578e8d5661e2ed1670e2a2c6389a86274759f32a710bc8a540866b000c8",
   "content_hash": "5e8a6b5965947ba0e81746a163097079604b9a459ac1a503c2899aa0bbc3f242",
   "detail_link": "/DRF/lawService.do?OC=test&target=admrul&ID=2100000289594&type=HTML&mobileYn=",
   "doc_domain": "admrul",
@@ -348250,10 +348250,10 @@
   "doc_type": "해양경찰청훈령",
   "emitted_signature": "e988bdc2c7f3566b35af2a6079accff8d8275a14ba00195b05426445d9871bf0",
   "enforcement_date": "20261201",
-  "export_pending": true,
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-14T15:56:22.661649+00:00",
-  "last_collected_at": "2026-12-14T15:56:37.074142+00:00",
+  "last_checked_at": "2026-12-14T16:10:39.576638+00:00",
+  "last_collected_at": "2026-12-14T16:10:45.365856+00:00",
   "last_error": "git commit 실패(rc=1) /workspace/law_ai/data/ADMRUL :: 해양경찰청 소송사무 처리규칙 — timeout after 300.0s: git commit -q",
   "last_git_error": "git commit 실패(rc=1) /workspace/law_ai/data/ADMRUL :: 해양경찰청 소송사무 처리규칙 — timeout after 300.0s: git commit -q",
   "last_git_error_at": "2026-12-14T16:06:08.149059+00:00",
@@ -348262,9 +348262,10 @@
   "mst": "2100000289594",
   "name": "해양경찰청 소송사무 처리규칙",
   "payload_law_id": "63089",
+  "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "failed",
+  "status": "done",
   "version_count": 1,
   "version_signature": "d28b6578e8d5661e2ed1670e2a2c6389a86274759f32a710bc8a540866b000c8"
  },
