@@ -1,17 +1,17 @@
 ---
-법령명: 유럽공동체(EU)·일본 어획증명서 등 발급절차에 관한 규정
+법령명: 유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정
 문서종: 행정규칙
 provision_id: "admrul:유럽공동체(EU)일본어획증명서등발급절차에관한규정#DOC"
 law_id: 81834
-mst: 2100000252250
-시행일자: 20241231
-공포일자: 20241231
-source: "https://www.law.go.kr/행정규칙/유럽공동체(EU)·일본 어획증명서 등 발급절차에 관한 규정"
+mst: 2100000289736
+시행일자: 20261215
+공포일자: 20261215
+source: "https://www.law.go.kr/행정규칙/유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정"
 adm_uid: "admrul:81834"
 ---
 
-# 유럽공동체(EU)·일본 어획증명서 등 발급절차에 관한 규정
-> 예규 · 행정규칙 · 시행 2024-12-31 · 공포 2024-12-31 · 일부개정
+# 유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정
+> 예규 · 행정규칙 · 시행 2026-12-15 · 공포 2026-12-15 · 일부개정
 
 ### 제1조(목적)
 이 예규는 「유럽이사회 불법ㆍ비보고ㆍ비규제(IUU, Illegal, Unreported and Unregulated) 통제법령」 또는 「일본 특정 수산 동식물 등의 국내 유통의 적정화 등에 관한 법률」에 따라 유럽공동체(EU, European Union) 및 일본지역에 수출하는 수산제품의 어획증명서 및 수산제품 설명서, 재수출 증명서 발급에 필요한 세부사항을 규정함을 목적으로 한다.
@@ -20,34 +20,37 @@ adm_uid: "admrul:81834"
 이 예규에서 사용하는 용어의 뜻은 다음과 같다.1. "불법어업"이란 다음 각 목의 어업활동을 말한다.가. 국가 관할권 내 해양에서 자국 또는 외국 선박이 해당 국가의 허가 없이 또는 해당 국가의 법과 규정을 위반하여 행하는 어업활동나. 지역수산관리기구 조약체결국 국기를 게양한 선박이지만 관련 지역수산관리기구에서 채택하고 조약체결국이 체결한 보존관리조치 또는 관련 국제법 조항을 위반하여 조업하는 어업활동다. 관련 지역수산관리기구에 협력하는 국가의 경우를 포함하여 국내법 또는 국제 의무를 위반하여 행하는 어업활동2. "비보고어업"이란 다음 각 목의 어업활동을 말한다.가. 국내법 및 규정을 위반하여 관련 국내 관할 당국에 보고를 하지 않거나 잘못 보고된 어업활동나. 관련 지역수산관리기구의 권한이 미치는 지역에서 해당 기구의 보고절차를 위반하여 수행된 어업활동 및 보고되지 않았거나 잘못 보고된 어업활동3. "비규제어업"이란 다음 각 목의 어업활동을 말한다.가. 관련 지역수산관리기구 관할 아래 있는 지역에서 국적이 없는 선박, 그 지역수산관리기구의 조약체결국이 아닌 국가의 국기를 게양한 어선 또는 그 밖의 다른 조업 실체가 지역수산관리기구의 보존관리조치를 위반하거나 보존관리조치를 따르지 않는 방식으로 이루어지는 어업활동나. 보존관리조치가 없는 지역이나 어업자원에 대해 국제법상의 해양생물자원 보존에 대한 국가의 책임을 따르지 않는 방식으로 행해지는 어업활동4. "어선"이란 어업자원의 상업적인 목적으로 이용되는 조업선, 보조선, 가공선, 운반선 등 모든 선박 말한다. 다만, 컨테이너 선박은 제외한다.5. "수산제품"이란 「통일상품명 및 부호체계에 관한 국제협약」에 따른 품목분류표상의 품목번호 중 제3장 03류, 제16장 16.04류 및 16.05류로 시작하는 관세대상이 되는 모든 제품을 말한다.6. "보존관리조치"란 하나 또는 그 이상의 해양생물자원 종의 보존과 관리를 위한 조치로 국제법과 「유럽이사회 불법ㆍ비보고ㆍ비규제 통제법령」 규정에 따라 채택되고 효력이 발효 중인 조치를 말한다.7. "수출"이란 수산제품을 어획 또는 가공의 형태로 유럽공동체의 영토 내로 이동하는 것을 말하며, 유럽공동체 영토 내의 항구에 옮겨 싣기 위하여 이동하는 것을 포함한다.8. "전재(轉載)"란 한 어선에서 보유하고 있는 수산제품의 전부 또는 일부를 다른 어선으로 옮겨 싣는 것을 말한다.9. "지역수산관리기구"란 국제법에서 기구를 수립하는 협약 또는 협정에 따라 해양생물자원에 대한 보존관리조치를 수립하는데 권한이 있다고 인정하는 소(小)지역, 지역 또는 이와 유사한 조직을 말한다.
 
 ### 제3조(적용범위)
-이 예규는 「통일상품명 및 부호체계에 관한 국제협약」에 따른 품목분류표상의 품목번호 중 유럽공동체는 제3장 03류, 제16장 16.04류 및 16.05류로 시작하는 모든 제품에 적용되고 일본은 제3장 03.02류, 03.03류, 03.04류, 03.05류 및 03.07류, 제16장 16.04류 및 16.05류로 시작하는 모든 제품에 적용된다. 다만, [별표 1](https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000252250&bylNo=0001&bylBrNo=00) 품목은 제외한다.
+이 예규는 「통일상품명 및 부호체계에 관한 국제협약」에 따른 품목분류표상의 품목번호 중 유럽공동체는 제3장 03류, 제16장 16.04류 및 16.05류로 시작하는 모든 제품에 적용되고 일본은 제3장 03.02류, 03.03류, 03.04류, 03.05류 및 03.07류, 제16장 16.04류 및 16.05류로 시작하는 모든 제품에 적용된다. 다만, [별표 1](https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000289736&bylNo=0001&bylBrNo=00) 품목은 제외한다.
 
 ### 제4조(어획증명서 등 발급 신청)
-① 유럽공동체 지역으로 국내산 및 원양산 수산제품을 수출하려고 하는 자는 다음 각 호의 서식을 작성하여 국립수산물품질관리원장(이하 "원장"이라 한다)에게 제출해야 한다.1. [별지 제1호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953533)의 유럽공동체 어획증명서2. [별지 제3호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953545)의 수산제품 설명서3. [별지 제5호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953557)의 유럽공동체 어획증명서 등 발급 신청서4. [별지 제6호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953565)의 조업확인서② 제1항에 따라 유럽공동체 어획증명서발급을 신청하려는 자는 다음 각 호의 어획증명서를 작성해야 한다.1. 수출품이 단일 화물인 경우: 하나의 유럽공동체 어획증명서 1부2. 수출품이 혼합 화물인 경우: 각 화물마다 별도의 유럽공동체 어획증명서 1부3. 수출품이 각 다른 어획물에서 유래한 제품으로 화물이 구성된 경우: 간편 유럽공동체 어획증명서 작성이 가능한 경우를 제외하고는 각 어획물마다 별도의 어획증명서 1부③ 유럽공동체 지역으로 수출하려고 하는 수산제품이 소형어선의 어획물로서 소형어선이 다음 각 호의 선박 중 어느 하나에 해당할 때는 [별지 제2호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953539)의 간편 유럽공동체 어획증명서를 작성하여 신청할 수 있다.1. 양망기(towed gear)가 없는 전체 길이 12미터 미만 선박2. 양망기가 있는 전체 길이 8미터 미만 선박3. 상부구조물이 없는 선박4. 20톤 미만 선박④ 수입수산물을 가공하여 수출하려고 하는 자는 [별지 제3호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953545)의 수산제품 설명서에 수출국에서 발급한 유럽공동체 어획증명서 1부를 첨부하여 원장에게 발급을 신청해야 하며, 신청하려고 하는 가공공장(어선을 포함한다)은 반드시 유럽공동체에 등록된 가공공장이어야 한다.⑤ 유럽공동체 지역 또는 그 이외 지역으로 수입 원상태로 재수출되는 수산제품의 재수출 증명서를 발급받으려고 하는 자는 [별지 제8호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953577)의 재수출 증명서 1부와 원상태로의 수출을 증명하는 서류를 첨부하여 원장에게 발급을 신청해야 한다.
+① 유럽공동체 지역으로 국내산 및 원양산 수산제품을 수출하려고 하는 자는 다음 각 호의 서식을 작성하여 사업장 소재지 또는 수산제품이 있는 장소를 관할하는 국립수산물품질관리원 지원장(이하 "지원장"이라 한다)에게 제출해야 한다.1. [별지 제1호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680629)의 유럽공동체 어획증명서2. [별지 제3호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680641)의 수산제품 설명서3. [별지 제5호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680655)의 유럽공동체 어획증명서 등 발급 신청서4. [별지 제6호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680661)의 조업확인서② 제1항에 따라 유럽공동체 어획증명서발급을 신청하려는 자는 다음 각 호의 어획증명서를 작성해야 한다.1. 수출품이 단일 화물인 경우: 하나의 유럽공동체 어획증명서 1부2. 수출품이 혼합 화물인 경우: 각 화물마다 별도의 유럽공동체 어획증명서 1부3. 수출품이 각 다른 어획물에서 유래한 제품으로 화물이 구성된 경우: 간편 유럽공동체 어획증명서 작성이 가능한 경우를 제외하고는 각 어획물마다 별도의 어획증명서 1부③ 유럽공동체 지역으로 수출하려고 하는 수산제품이 소형어선의 어획물로서 소형어선이 다음 각 호의 선박 중 어느 하나에 해당할 때는 [별지 제2호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680635)의 간편 유럽공동체 어획증명서를 작성하여 신청할 수 있다.1. 양망기(towed gear)가 없는 전체 길이 12미터 미만 선박2. 양망기가 있는 전체 길이 8미터 미만 선박3. 상부구조물이 없는 선박4. 20톤 미만 선박④ 수입수산물을 가공하여 수출하려고 하는 자는 [별지 제3호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680641)의 수산제품 설명서에 수출국에서 발급한 유럽공동체 어획증명서 1부를 첨부하여 지원장에게 발급을 신청해야 하며, 신청하려고 하는 가공공장(어선을 포함한다)은 반드시 유럽공동체에 등록된 가공공장이어야 한다.⑤ 유럽공동체 지역 또는 그 이외 지역으로 수입 원상태로 재수출되는 수산제품의 비가공 증명서를 발급받으려고 하는 자는 [별지 제9호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680681)의 비가공 증명서 1부와 원상태로의 수출을 증명하는 서류를 첨부하여 지원장에게 발급을 신청해야 한다.
 
 ### 제5조(어획증명서 등 발급)
-① 원장은 [제4조](https://www.law.go.kr/행정규칙/유럽공동체%28EU%29·일본%20어획증명서%20등%20발급절차에%20관한%20규정/제4조)에 따라 유럽공동체 어획증명서 및 수산제품 설명서, 재수출 증명서의 발급 신청이 있는 때에는 다음 각 호의 사항을 확인해야 한다.1. 유럽공동체에서 정한 IUU 어업활동 대상에 포함되어 있는지2. 국제수산기구 또는 지역수산기구의 불법어업 목록에 포함되어 있는지3. 우리나라 연근해 어선의 경우 최근 2년간 불법어업으로 인한 행정처분을 받은 실적이 있는지4. 우리나라 원양 어선의 경우 최근 2년간 불법어업으로 인한 행정처분을 받은 실적이 있거나 현재 관련 기관에서 조사받고 있는지5. 선박위치정보(VMS, Vessel Monitoring System)와 조업일지의 위치가 일치하는지 및 선박위치정보가 작동하는지6. 연안국 입어(入漁) 조업 시 연안국 어업허가 여부7. 어선에 전재 시 해당 수역 관할 연안국의 전재 허가 여부8. 외국의 항구 입항 시 하역 신고 및 해당 정부기관의 승인 여부9. 수입 원상태로 재수출되는지 여부(재수출 증명서의 경우에 한정한다)② 원장이 제1항 각 호의 사항을 확인한 결과 이상이 없는 때에는 다음 각 호와 같이 문서번호를 부여하고 서명날인을 한 후 [별지 제1호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953533)의 유럽공동체 어획증명서, [별지 제2호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953539)의 간편 유럽공동체 어획증명서 또는 [별지 제3호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953545)의 수산물 수산제품 설명서, [별지 제8호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953577)의 재수출 증명서를 신청인에게 발급한다.1. 문서번호 란에는 [별표 2](https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000252250&bylNo=0002&bylBrNo=00)와 같이 국립수산물품질관리원 지원의 약식 부호를 붙일 것2. 증명서의 구분을 위해 국립수산물품질관리원 지원 영문약호 뒤에 다음 각 호의 증명서약호와 발급연도, 일련번호 부여가. 어획증명서: CC나. 수산제품 설명서: SF다. 간편어획증명서: CS라. 재수출 증명서: CT3. 원장은 [별지 제7호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953571)의 EU어획증명서 발급대장을 작성ㆍ관리
+① 지원장은 [제4조](https://www.law.go.kr/행정규칙/유럽공동체%28EU%29ㆍ일본%20어획증명서%20등%20발급절차에%20관한%20규정/제4조)에 따라 유럽공동체 어획증명서 및 수산제품 설명서, 비가공 증명서의 발급 신청이 있는 때에는 다음 각 호의 사항을 확인해야 한다.1. 유럽공동체에서 정한 IUU 어업활동 대상에 포함되어 있는지2. 국제수산기구 또는 지역수산기구의 불법어업 목록에 포함되어 있는지3. 우리나라 연근해 어선의 경우 최근 2년간 불법어업으로 인한 행정처분을 받은 사실이 있는지. 다만, 어획증명서 등의 발급을 신청한 자와 해당 수산제품 생산자가 다를 경우, 불법어업으로 인한 행정처분은 해당 수산제품과 관련된 것에 한한다.4. 우리나라 원양 어선의 경우 최근 2년간 불법어업으로 인한 행정처분을 받은 사실이 있거나 현재 관련 기관에서 조사받고 있는지. 다만, 어획증명서 등의 발급을 신청한 자와 해당 수산제품 생산자가 다를 경우, 불법어업으로 인한 행정처분이나 관련 기관의 조사는 해당 수산제품과 관련된 것에 한한다.5. 선박위치정보(VMS, Vessel Monitoring System)와 조업일지의 위치가 일치하는지 및 선박위치정보가 작동하는지6. 연안국 입어(入漁) 조업 시 연안국 어업허가 여부7. 어선에 전재 시 해당 수역 관할 연안국의 전재 허가 여부8. 외국의 항구 입항 시 하역 신고 및 해당 정부기관의 승인 여부9. 수입 원상태로 재수출되는지 여부(재수출 증명서의 경우에 한정한다)② 지원장이 제1항 각 호의 사항을 확인한 결과 이상이 없는 때에는 다음 각 호와 같이 문서번호를 부여하고 서명날인을 한 후 [별지 제1호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680629)의 유럽공동체 어획증명서, [별지 제2호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680635)의 간편 유럽공동체 어획증명서 또는 [별지 제3호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680641)의 수산물 수산제품 설명서, [별지 제9호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680681)의 비가공 증명서를 신청인에게 서면 또는 전자적인 방법으로 발급한다.1. 문서번호 란에는 [별표 2](https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000289736&bylNo=0002&bylBrNo=00)와 같이 국립수산물품질관리원 지원의 약식 부호를 붙일 것2. 증명서의 구분을 위해 국립수산물품질관리원 지원 영문약호 뒤에 다음 각 호의 증명서약호와 발급연도, 일련번호 부여가. 어획증명서: CC나. 수산제품 설명서: SF다. 간편어획증명서: CS라. 비가공 증명서: CT3. 지원장은 [별지 제7호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680667)의 EU어획증명서 발급대장을 작성ㆍ관리
 
 ### 제6조(전자적인 수단의 이용)
 선박이 우리나라 항만에 정박하고 있지 않을 경우, 선박의 대표자가 어획증명서를 작성하여 원장에게 전자우편, 팩스 등 전자적인 수단으로 발급을 신청할 수 있다.
 
 ### 제7조(거짓발급신청 등의 조치)
-① 원장은 어획증명서 발급 신청서의 내용이 거짓임을 확인한 경우, 해당증명서의 발급을 취소하고 취소일부터 1년간 해당 신청인에 대해 증명서 발급을 중단할 수 있다.② 원장은 제1항에 따라 증명서의 발급을 취소한 경우 취소내용을 해양수산부장관에게 보고하고, 해양수산부장관은 취소내용을 유럽공동체에 통보해야 한다.
+① 지원장은 어획증명서 발급 신청서의 내용이 거짓임을 확인한 경우, 해당증명서의 발급을 취소하고 해당사실을 국립수산물품질관리원장(이하 "원장"이라 한다)에게 보고해야 하며, 원장은 취소일부터 1년간 해당 신청인에 대해 증명서 발급을 중단할 수 있다.② 원장은 제1항에 따른 내용을 해양수산부장관에게 보고하고, 해양수산부장관은 증명서발급 취소내용을 유럽공동체에 통보해야 한다.
 
 ### 제8조(IUU어업 선박목록 작성 등)
 우리나라 선박과 외국선박의 IUU어업 목록은 다음 각 호의 소관 과장이 매월 20일까지 작성하여 원장에게 통보해야 한다.1. 연근해 선박: 지도교섭과장2. 원양 선박: 원양산업과장3. 국제수산기구 등에 등재된 외국선박: 국제협력총괄과장
 
 ### 제9조(유럽공동체 지역 이외 어획증명서 발급 신청)
-원장은 유럽공동체 지역 이외로 수출하는 수산제품에 대한 증명서 발급 신청이 있을 때는 이 예규에 준하여 발급할 수 있다.
+지원장은 유럽공동체 지역 이외로 수출하는 수산제품에 대한 증명서 발급 신청이 있을 때는 이 예규에 준하여 발급할 수 있다.
+
+### 제9조의2(제3국 어획증명서의 확인)
+① 유럽공동체 지역으로 수산제품을 수출하기 위하여 유럽공동체 지역 또는 우리나라에 해당하지 않는 제3국(이하 "제3국"이라 한다)이 발급한 어획증명서와 관련하여, 해당 제3국이 해당 수산제품의 국내 전재 또는 양륙 여부에 대해 확인을 요청한 경우, 지원장은 전자시스템의 조회 또는 관련 서류, 자료 등의 확인을 통해 다음 각 호의 사항을 확인할 수 있다.1. 해당 수산제품을 전재하거나 양륙한 선박명 또는 운반선명2. 해당 수산제품의 전재 또는 양륙 사실 및 그 일시ㆍ장소3. 해당 수산제품의 종류 및 전재ㆍ양륙 수량4. 그 밖에 해당 수산제품의 전재 또는 양륙 사실을 확인하기 위하여 필요한 사항② 원장은 제1항에 따른 확인 결과 해당 수산제품의 전재 또는 양륙 사실이 확인되는 경우, 제3국 어획증명서 등에 해당 사실을 확인하는 서명 등을 할 수 있다.③ 원장은 제1항 및 제2항에 따른 확인 및 서명 내역을 [별지 제10호서식](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680687)의 제3국 수산제품 전재ㆍ양륙 사실확인 관리대장에 기록ㆍ관리해야 한다.
 
 ### 제10조(처리기간 및 보존기간)
 ① 원장은 증명서의 발급 신청이 있는 때에는 접수일부터 7일 이내에 처리해야 한다.② 원장은 증명서 발급을 위해 검토한 서류 및 발급한 증명서 사본을 발급한 날부터 3년 동안 보관해야 한다.
 
 ### 제11조(재검토기한)
-해양수산부장관은 이 예규에 대하여 [「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」](https://www.law.go.kr/행정규칙/훈령ㆍ예규%20등의%20발령%20및%20관리에%20관한%20규정)에 따라 2024년 7월 1일 기준으로 매 3년이 되는 시점(매 3년째의 6월 30일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 해야 한다.
+해양수산부장관은 이 예규에 대하여 [「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」](https://www.law.go.kr/행정규칙/훈령ㆍ예규%20등의%20발령%20및%20관리에%20관한%20규정)에 따라 2027년 1월 1일 기준으로 매 3년이 되는 시점(매 3년째의 12월 31일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 해야 한다.
 
-## 별표·별지·서식 (10)
-### 별표 1 수산제품의 정의에 포함되지 않는 제품 리스트  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953511) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953519) · [뷰어](https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000252250&bylNo=0001&bylBrNo=00))
+## 별표·별지·서식 (12)
+### 별표 1 수산제품의 정의에 포함되지 않는 제품 리스트  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680325) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680333) · [뷰어](https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000289736&bylNo=0001&bylBrNo=00))
 ```text
 [별표 1]
 수산제품의 정의에 포함되지 않는 제품 리스트
@@ -188,99 +191,188 @@ adm_uid: "admrul:81834"
 ○ 1605 90 00 - 기타 조제 또는 저장 처리한 수생무척추동물
 ```
 
-### 별표 2 국립수산물품질관리원 지원의 약호  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953521) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953525) · [뷰어](https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000252250&bylNo=0002&bylBrNo=00))
+### 별표 2 국립수산물품질관리원 지원의 약호  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680335) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680619) · [뷰어](https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000289736&bylNo=0002&bylBrNo=00))
 [별표 2]
 국립수산물품질관리원 지원의 약호
 
-### 별지 1 European Union Catch Certificate  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953527) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953533))
+### 별지 1 European Union Catch Certificate  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680621) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680629))
 ```text
 [별지 제1호서식]
+┌─────────────────────────────────────────────────────────┐
+│EUROPEAN UNION CATCH CERTIFICATE                                                                                  │
+├───────────────────────┬─────────────────────────────────┤
+│Document number                               │Validating authority                                              │
+├─────────────────┬─────┴───────────────┬─────────────────┤
+│Name                              │Address                                   │Telephone                         │
+│                                  │                                          │Fax                               │
+├─────────────────┼──────────────────┬──┴───┬─────────────┤
+│2. Fishing vessel name            │Flag-home port and registration     │Call sign   │IMO number or, if         │
+│                                  │number                              │            │not applicable, other     │
+│                                  │                                    │            │unique vessel             │
+│                                  │                                    │            │identifier (if            │
+│                                  │                                    │            │applicable)               │
+│                                  │                                    │            │                          │
+├─────────────────┼──────────────────┴──────┴─────────────┤
+│Fishing license no - valid until  │Mobile satellite service no Telefax no Telephone no Email address (if issued) │
+│                                  │                                                                              │
+├─────────────────┼───────────────────┬───────────────────┤
+│Fishing gear(1)                   │                                      │                                      │
+├─────────────┬───┴─────────────┬─────┴───────────────────┤
+│3. Description of product │Type of processing authorised on  │4. References to applicable conservation          │
+│                          │board                             │and management measure                            │
+│                          │                                  │                                                  │
+├────┬────────┴───┬───────┬─────┴──────┬──────┬───────────┤
+│Species │Product code            │Catch area(s) │Estimated weight to     │Net catch   │Verified weight       │
+│        │                        │and catch     │be landed in kg         │weight in kg│landed (net catch     │
+│        │                        │date(s) (from │                        │            │weight in kg)(3)      │
+│        │                        │-             │                        │            │                      │
+│        │                        │to)(2)        │                        │            │                      │
+├────┼────────────┼───────┼────────────┼──────┼───────────┤
+│        │                        │              │                        │            │                      │
+├────┴────────────┴───────┴────────────┴──────┴───────────┤
+│5. Name of master of fishing vessel or of fishing license holder - Signature                                      │
+├───────────────────┬─────────┬─────────────┬─────────────┤
+│6. Declaration of transhipment at sea │Signature         │Transhipment              │Estimated weight          │
+│Name of master of fishing vessel      │and date          │date/area/position        │(kg)                      │
+│                                      │                  │                          │                          │
+├─────────────┬─────┴┬────────┴──┬─────────┬┴─────────────┤
+│Master of receiving vessel│Signature   │Vessel name           │Call sign         │IMO number or, if not       │
+│                          │            │                      │                  │applicable, other unique    │
+│                          │            │                      │                  │vessel identifier (if       │
+│                          │            │                      │                  │applicable)                 │
+│                          │            │                      │                  │                            │
+├─────────────┴──────┴───────────┴─────────┴──────────────┤
+│7. Transhipment and/or landing authorisation within a port area:                                                  │
+├──┬─────┬────────┬────┬─────┬──────┬───────┬─────────────┤
+│Name│Authority │Signature       │Address │Tele-     │Port of     │Date of       │Seal (stamp)              │
+│    │          │                │        │phone     │landing (as │landing (as   │                          │
+│    │          │                │        │          │appropriate │appropriate   │                          │
+│    │          │                │        │          │)           │)             │                          │
+│    │          │                │        │          ├──────┼───────┼─────┬───────┤
+│    │          │                │        │          │Port of     │Date of       │Name and  │Seal          │
+│    │          │                │        │          │trashipment │trashipment   │registrati│(stamp)       │
+│    │          │                │        │          │(as         │(as           │on number │              │
+│    │          │                │        │          │appropriate │appropriate   │of        │              │
+│    │          │                │        │          │)           │)             │receiving │              │
+│    │          │                │        │          │            │              │vessel    │              │
+│    │          │                │        │          │            │              ├─────┤              │
+│    │          │                │        │          │            │              │IMO       │              │
+│    │          │                │        │          │            │              │number    │              │
+│    │          │                │        │          │            │              │or, if not│              │
+│    │          │                │        │          │            │              │applicable│              │
+│    │          │                │        │          │            │              │, other   │              │
+│    │          │                │        │          │            │              │unique    │              │
+│    │          │                │        │          │            │              │vessel    │              │
+│    │          │                │        │          │            │              │idenfifier│              │
+│    │          │                │        │          │            │              │(if       │              │
+│    │          │                │        │          │            │              │applicable│              │
+│    │          │                │        │          │            │              │) of      │              │
+│    │          │                │        │          │            │              │receiving │              │
+│    │          │                │        │          │            │              │vessel    │              │
+├──┴─────┴─────┬──┴────┴────┬┴──────┴────┬──┴─────┴───────┤
+│8. Name and address of      │Signature               │Date                    │Seal                            │
+│exporter                    │                        │                        │                                │
+├──────────────┴────────────┴────────────┴────────────────┤
+│9. Flag State authority validation:                                                                               │
+├────────────────┬────────────┬───────────┬───────────────┤
+│Name/Title                      │Signature               │Date                  │Seal(stamp)                   │
+├────────────────┴────────────┴───────────┴───────────────┤
+│10. Transport details: See Appendix                                                                               │
+├─────────────────────────────────────────────────────────┤
+│11. Importer declaration:                                                                                         │
+├─────────────────┬────────┬───────┬──────────────────────┤
+│Company, name, address, EORI(4),  │Signature       │Date          │Seal                                        │
+│number and contact details of     │                │              │                                            │
+│importer(specify details)         │                │              │                                            │
+├─────────────────┼────────┼───────┼──────────────────────┤
+│Company, name, address, EORI(4),  │Signature       │Date          │Seal                                        │
+│number and contact details of     │                │              │                                            │
+│representative of the importer    │                │              │                                            │
+│(specify details)                 │                │              │                                            │
+├─────────────────┼────────┼───────┼───────────┬──────────┤
+│Product description               │CN code         │              │Net weight in kg      │Net fishery         │
+│                                  │                │              │                      │Product weight in   │
+│                                  │                │              │                      │kg                  │
+├─────────────────┼────────┼───────┴───────────┴──────────┤
+│Document under Article 14(1) of   │Yes/no(as       │References                                                  │
+│Regulation (EC) No 1005/2008      │appropriate)    │                                                            │
+├─────────────────┼────────┼──────────────────────────────┤
+│Document under Article 14(2) of   │Yes/no(as       │References(processing atatement document number(s))         │
+│Regulation (EC) No 1005/2008      │appropriate)    │                                                            │
+├─────────────────┼────────┴──────────────────────────────┤
+│Member State and office of import │                                                                              │
+├─────────────────┼───────────────┬───────────────────────┤
+│Means of transport upon arrival   │Transport document reference  │Estimated time of arrival(if submission       │
+│(airplane, vehicle, ship, train)  │                              │under Article 12(1) of Regulation             │
+│                                  │                              │(EC) No 1005/2008                             │
+├─────────────────┼───────────────┼───────────────────────┤
+│Customs declaration number(if     │CHED(5) number(if available)  │                                              │
+│issued)                           │                              │                                              │
+├───────────────┬─┴──┬─────────┬──┴──────────┬────────────┤
+│12. Import control: Authority │Place   │Importation       │Importation               │Verification            │
+│                              │        │authorised(6)     │suspended(6)              │requested-date          │
+├───────────────┼────┴─────────┴─────────────┴──┬─────────┤
+│13. Refusal of catch          │Catch certificate refused on the basis of the following       │(6)               │
+│certificate                   │provisions of Regulation (EC) No 1005/2008:                   │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(1), point(a)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(1), point(b)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(1), point(c)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(1), point(d)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(1), point(e)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(1), point(f)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(1), point(g)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(2), point(a)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(2), point(b)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(2), point(c)                                       │                  │
+├───────────────┼───────────────────────────────┼─────────┤
+│                              │Article 18(2), point(d)                                       │                  │
+└───────────────┴───────────────────────────────┴─────────┘
 European Union Catch Certificate
-┌───────────────────────────────────────────────────────┐
-│EUROPEAN UNION CATCH CERTIFICATE                                                                              │
-├───────────────────┬───────────────────────────────────┤
-│Document number                       │Validating authority                                                  │
-├──────────────┬────┴───────────────────┬───────────────┤
-│1. Name                     │Address                                         │Tel.                          │
-│                            │                                                │Fax                           │
-├──────────────┼────────────────────┬───┴─────┬─────────┤
-│2. Fishing vessel name      │Flag-Home port and registration number  │Call sign         │IMO/Lloyd's       │
-│                            │                                        │                  │number(if issued) │
-│                            │                                        │                  │                  │
-│                            │                                        │                  │                  │
-├──────────────┴──┬─────────────────┴─────────┴─────────┤
-│Fishing licence No-Valid to       │Inmarsat No, Fax No, Telephone No, E-mail address(if issued)              │
-│                                  │                                                                          │
-│                                  │                                                                          │
-├──────────────┬──┴──────────────┬──────────────────────┤
-│3. Description of product   │Type of processing authorised on  │4. References of applicable conservation    │
-│                            │board                             │and management measures                     │
-│                            │                                  │                                            │
-│                            │                                  │                                            │
-├────┬─────────┴┬─────────┬──────┴┬──────────┬──────────┤
-│Species │Product code        │Catch area(s) and │Estimated live│Estimated weight    │Verified weight     │
-│        │                    │dates             │weight(kg)    │to be landed(kg)    │landed(kg)          │
-│        │                    │                  │              │                    │where appropriate   │
-├────┼──────────┼─────────┼───────┼──────────┼──────────┤
-│        │                    │                  │              │                    │                    │
-│        │                    │                  │              │                    │                    │
-│        │                    │                  │              │                    │                    │
-├────┴──────────┴─────────┴───────┴──────────┴──────────┤
-│5. Name of master of fishing vessel-Signature-Seal :                                                          │
-├──────────────────────┬───────┬───────────┬────────────┤
-│6. Declaration of transhipment at sea       │Signature     │Transhipment date/    │Estimated weight(kg)    │
-│  Name of master of fishing vessel          │and date      │area/position         │                        │
-│                                            │              │                      │                        │
-│                                            │              │                      │                        │
-├─────────────┬──────┬─┴───────┴┬─────────┬┴────────────┤
-│Master of receiving vessel│Signature   │Vessel name         │Call sign         │IMO/Lloyds number         │
-│                          │            │                    │                  │(if issued)               │
-│                          │            │                    │                  │                          │
-├─────────────┴──────┴──────────┴─────────┴─────────────┤
-│7. Transhipment authorisation within a port area                                                              │
-├──┬─────┬─────────┬─────┬────┬────────┬────────┬───────┤
-│Name│Authority │Signature         │Address   │Tel.    │Port of landing │Date of landing │Seal (stamp)  │
-│    │          │                  │          │        │                │                │              │
-│    │          │                  │          │        │                │                │              │
-├──┴─────┴─┬───────┴─────┴─┬──┴────────┴─┬──────┴───────┤
-│8. Name and address │Signature                     │Date                      │Seal                        │
-│   of exporter      │                              │                          │                            │
-│                    │                              │                          │                            │
-│                    │                              │                          │                            │
-├──────────┴───────────────┴─────────────┴──────────────┤
-│9. Flag State authority validation :                                                                          │
-├──────────────┬─────────────┬───────┬──────────────────┤
-│Name/title                  │Signature                 │Date          │Seal(stamp)                         │
-│                            │                          │              │                                    │
-│                            │                          │              │                                    │
-├──────────────┴─────────────┴───────┴──────────────────┤
-│10. Transport details(see Appendix)                                                                           │
-├───────────────────────────────────────────────────────┤
-│11. Importer declaration                                                                                      │
-├──────────────┬──────┬────────────┬────────┬───────────┤
-│Name and address of importer│Signature   │Date                    │Seal            │Product CN dode       │
-├──────────────┼──────┼─────┬──────┼────────┼───────────┤
-│Documents under             │References  │          │            │                │                      │
-│Articles 14(1),(2)of        │            │          │            │                │                      │
-│Regulation(EC)No .../2008   │            │          │            │                │                      │
-│                            │            │          │            │                │                      │
-│                            │            │          │            │                │                      │
-├──────────────┴─┬────┴─┬───┴────┬─┴────────┴─┬─────────┤
-│12. Import control－authority   │Place       │Importation     │Importation             │Verification      │
-│                                │            │authorised(*)   │suspended(*)            │requested-date    │
-│                                │            │                │                        │                  │
-│                                │            │                │                        │                  │
-├────────────────┼──────┴────────┼────────────┼─────────┤
-│Customs declaration             │Number                        │Date                    │Place             │
-│(if issued)                     │                              │                        │                  │
-│                                │                              │                        │                  │
-│                                │                              │                        │                  │
-├────────────────┴───────────────┴────────────┴─────────┤
-│(*) Tick as appropriate                                                                                       │
-└───────────────────────────────────────────────────────┘
+(1) Code to be used in accordance with International standard statistical classification of fishing gear.
+(2) Catch area:
+- FAO area(s);
+- exclusive economic zone(s) and/or high seas; and
+- relevant regional fisheries management organization convention area(s).
+(3) To be filled in only if verified in the context of an official inspection.
+(4) Economic Operators Registration and Identification.
+(5) Common Health Entry Document.
+(6) Tick as appropriate.
+Appendix
+TRANSPORT DETAILS(1)
+────────────┬─────────────┬─────────────
+Country of expor-     │ 2. Exporter signature    │3. Point of destination
+taion                 │                          │
+Port/airport/other    │                          │
+point of departure    │                          │
+────────────┼──────────┬──┼────┬────────
+Vessel name and flag  │Container number(s) │Name│Address │Signature
+Flight number/        │list attached       │    │        │
+airway bill number    │                    │    │        │
+Truck nationality and │                    │    │        │
+registration number   │                    │    │        │
+Railway bill number   │                    │    │        │
+Freight bill number   │                    │    │        │
+Other transport       │                    │    │        │
+documents(e.g. bill   │                    │    │        │
+of                    │                    │    │        │
+lading, CMR(2), air   │                    │    │        │
+waybill)              │                    │    │        │
+────────────┴──────────┴──┴────┴────────
+(1) In the case of use of multiple modes of transport or multiple shipments, the information related to the transport has to be provided for each mode of transport used for each shipment.
+(2) Contract for the International Carriage of Goods by Road.’.
 ```
 
-### 별지 2 European Union Catch Certificate  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953535) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953539))
+### 별지 2 European Union Catch Certificate  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680631) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680635))
 ```text
 [별지 제2호서식]
 European Union Catch Certificate
@@ -340,10 +432,11 @@ Simplified form for fishery products fulfilling the requirements in Article 6 of
 ────────────────────────────────────────────────────
 ```
 
-### 별지 3 Statement of Fishery Products  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953541) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953545))
+### 별지 3 Statement of Fishery Products  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680637) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680641))
 ```text
 [별지 제3호서식]
 Statement of Fishery Products
+DOCUMENT NUMBER :
 I confirm that the processed fishery products: ... (product description and Combined Nomenclature code) have been obtained from catches imported under the following catch certificate(s):
 ┌─────────┬───────┬─────┬─────────┬──────┬─────┬────────┐
 │Catch certificate │Vessel name(s)│Validation│Catch description │Total landed│Catch     │Processed       │
@@ -377,32 +470,37 @@ Endorsement by the competent authority:
 ┌─────┬──────────┬───┬───┐
 │Official: │Signature and seal: │Date: │Place:│
 └─────┴──────────┴───┴───┘
+<전문개정>
 ```
 
-### 별지 4 삭제  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953547) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953551))
+### 별지 4 삭제  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680643) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680647))
 [별지 제4호서식] 삭제
 
-### 별지 5 유럽공동체(EU)·일본 어획증명서 등 발급 신청서  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953553) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953557))
+### 별지 5 유럽공동체(EU)·일본 어획증명서 등 발급 신청서  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680649) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680655))
 ```text
 [별지 제5호서식]
 
 유럽공동체(EU)ㆍ일본 어획증명서 등 발급 신청서
 
 
-──────┬─┬───────┬─────────┬─────────┬────────────────────────
-접수번호  │  │접수일시      │                  │처리기한          │
-──────┴┬┴───────┴─────────┴─────────┴────────────────────────
-구분        │□ 어획증명서   □ 간편어획증명서   □ 수산제품 설명서  □ 재수출 증명서
-───────┴─────────────────────────────────────────────────────
+───────┬─┬───────┬─────────┬─────────┬────────────────────────
+접수번호    │  │접수일시      │                  │처리기한          │
+───────┴┬┴───────┴─────────┴─────────┴────────────────────────
+구분          │□ 어획증명서   □ 간편어획증명서   □ 수산제품 설명서  □ 비가공 증명서
+────────┴─────────────────────────────────────────────────────
 
-────┬────────────┬───────────────────────────────────────────
-신청인│업체명                  │대표자
+─────┬────────────┬───────────────────────────────────────────
+신청인  │업체명                  │대표자
 ├────────────┴───────────────────────────────────────────
 │주소
 │                          (전화번호:                     )
-────┴────────────────────────────────────────────────────────
+─────┼─────────────┬──────────────────────────────────────────
+신청내용│품명                      │발급중량
+├─────────────┼──────────────────────────────────────────
+│                          │
+─────┴─────────────┴──────────────────────────────────────────
 
-─────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────
 「유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정」에 따라 상기 품종
 에 대한 증명서 발급을 신청합니다.
 
@@ -411,10 +509,10 @@ Endorsement by the competent authority:
 신청인:                      (서명 또는 인)
 
 국립수산물품질관리원 ○○지원장  귀하
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-─────┬───────────────────────────────────────────────┬───────
-첨부서류│                                                                                              │수수료 없음
+──────┬───────────────────────────────────────────────┬───────
+첨부서류  │                                                                                              │수수료 없음
 │■ 어획증명서(간편어획증명서 포함)                                                            │
 │ ○ 연안어획물                                                                                │
 │   1. 별지 제1호서식 또는 별지 제2호서식에 따른 (간편)어획증명서 1부                          │
@@ -430,19 +528,22 @@ Endorsement by the competent authority:
 │                                                                                              │
 │■ 수산제품 설명서                                                                            │
 │   1. 별지 제3호서식에 따른 수산제품 설명서 1부                                               │
-│   2. 제3국 어획증명서 사본 1부                                                               │
+│   2. 기국 어획증명서 사본 1부                                                                │
+│   3. 수출 위생증명서 사본 1부(다만, 전산시스템을 통해 확인할 수 있는 경우에는 해당           │
+│서류의 제출을 생략할 수 있다)                                                                 │
 │                                                                                              │
-│■ 재수출 설명서                                                                              │
-│   1. 별지 제8호서식에 따른 재수출 증명서 1부                                                 │
+│■ 비가공 설명서                                                                              │
+│   1. 별지 제9호서식에 따른 재수출 증명서 1부                                                 │
 │   2. 제3국 어획증명서 사본 1부                                                               │
-│   3. 수출 위생증명서 사본 1부                                                                │
-│   4. 수출입 필증(원상태 수출 확인용) 사본 1부                                                │
-│   5. 선하증권(B/L) 1부                                                                       │
-─────┴───────────────────────────────────────────────┴───────
+│   3. 수출 위생증명서 사본 1부(국내 통관 시 해당합니다)                                       │
+│   4. 세관 발급 비가공증명서(국내 미통관 시 해당합니다)                                       │
+│   5. 수출입 필증(원상태 수출 확인용) 사본 1부                                                │
+│   6. 선하증권(B/L) 1부                                                                       │
+──────┴───────────────────────────────────────────────┴───────
 210mm×297mm[백상지 80g/㎡(재활용품)]
 ```
 
-### 별지 6 조업 확인서  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953561) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953565))
+### 별지 6 조업 확인서  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680657) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680661))
 ```text
 [별지 제6호서식]
 조업 확인서
@@ -473,7 +574,7 @@ EU등록번호  ││선적항      │
 신청인:                  (서명 또는 인)
 ```
 
-### 별지 7 EC어획증명서발급대장  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953567) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953571))
+### 별지 7 EC어획증명서발급대장  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680663) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680667))
 ```text
 [별지 제7호서식]
 ┌─────────────────────────────────────┐
@@ -504,7 +605,7 @@ EU등록번호  ││선적항      │
 └────┴────┴────┴──┴──┴────┴────┴───┴──┘
 ```
 
-### 별지 8 재수출 증명서  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953573) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=147953577))
+### 별지 8 재수출 증명서  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680669) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680673))
 ```text
 [별지 제8호서식]
 재수출 증명서
@@ -549,11 +650,145 @@ EU등록번호  ││선적항      │
 ┗━━━━━━┷━━━━━━━┷━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
 
+### 별지 9 비가공 증명서  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680675) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680681))
+```text
+[별지 제9호서식]
+비가공 증명서
+Template for the document referred to in Article 14(1)(b)(ii) of Regulation (EC) No 1005/2008
+┌─────────────────────────────────────────────────────┐
+│Document number                                                                                           │
+├─────────────────────────────────────────────────────┤
+│1.Declaring Authority                                                                                     │
+├─────────────────────────────────────────────────────┤
+│Name                                                                                                      │
+├─────────────────────────────────────────────────────┤
+│Address                                                                                                   │
+├────────────────────┬────────────────────────────────┤
+│Email                                   │Tel.                                                            │
+├────────────────────┴────────────────────────────────┤
+│2.Arrival to the place of storage － details                                                              │
+├────────────────────┬────────────────────────────────┤
+│Place of departure of the product:      │                                                                │
+├────────────────────┼────────────────────────────────┤
+│Date of departure:                      │                                                                │
+├────────────────────┼────────────────────────────────┤
+│Last port, airport or other point of departure before │                                                                │
+│arrival to the country of storage       │                                                                │
+├────────────────────┼────────────────────────────────┤
+│Details of transport                    │                                                                │
+│(Vessel name and flag / flight number － airway bill │                                                                │
+│/ railway bill / freight bill － truck registration │                                                                │
+│number)                                 │                                                                │
+├────────────────────┼────────────────────────────────┤
+│Container number(s) (where applicable)  │                                                                │
+├────────────────────┼────────────────────────────────┤
+│Date of arrival to the place of storage (unloading)│                                                                │
+├────────────────────┼────────────────────────────────┤
+│Place of storage                        │                                                                │
+├────────────────────┴────────────────────────────────┤
+│3.Consignment details (upon arrival to the place of storage)                                              │
+├──────────────┬────┬────┬─────────┬────────┬─────────┤
+│                            │        │        │Catch Certificate │                │                  │
+│                            │        │        │/ Processing      │                │Net fishery       │
+│Description of the fishery  │        │Product │Statement/non-    │Net weight in   │product weight in │
+│products                    │Species │Code    │manipulation      │kg entering the │kg entering the   │
+│                            │        │        │declaration       │place of storage│place of storage  │
+│                            │        │        │number(s) (if     │                │                  │
+│                            │        │        │applicable)       │                │                  │
+├──────────────┼────┼────┼─────────┼────────┼─────────┤
+│                            │        │        │                  │                │                  │
+├──────────────┼────┼────┼─────────┼────────┼─────────┤
+│…                          │        │        │                  │                │                  │
+├──────────────┴────┴────┴─────────┴────────┴─────────┤
+│4.Storage facility details                                                                                │
+├──────┬─────────────┬──────┬─────────────────────────┤
+│            │                          │Approval    │Stored as (tick as appropriate)                   │
+│Name        │Address                   │number (if  ├────────┬───────┬────────┤
+│            │                          │applicable) │Chilled         │Frozen        │Other           │
+├──────┼─────────────┼──────┼────────┼───────┼────────┤
+│            │                          │            │                │              │                │
+├──────┴─────────────┴──────┴────────┴───────┴────────┤
+│5.Consignment details (upon departure from the place of storage)                                          │
+├──────────────┬────┬────┬─────────┬────────┬─────────┤
+│                            │        │        │Catch Certificate │                │                  │
+│                            │        │        │/ Processing      │                │Net fishery       │
+│Description of the fishery  │        │Product │Statement/non-    │Net weight in   │product weight in │
+│products                    │Species │Code    │manipulation      │kg leaving the  │kg leaving the    │
+│                            │        │        │declaration       │place of        │place of storage  │
+│                            │        │        │number(s) (if     │storage         │                  │
+│                            │        │        │applicable)       │                │                  │
+├──────────────┼────┼────┼─────────┼────────┼─────────┤
+│                            │        │        │                  │                │                  │
+├──────────────┼────┼────┼─────────┼────────┼─────────┤
+│…                          │        │        │                  │                │                  │
+├──────────────┴────┴────┴─────────┴────────┴─────────┤
+│6.Departure from the place of storage － details                                                          │
+├────────────────────┬────────────────────────────────┤
+│Date of departure from the place of     │                                                                │
+│storage(reloading)                      │                                                                │
+├────────────────────┼────────────────────────────────┤
+│Port, airport or other point of departure from the │                                                                │
+│country of storage                      │                                                                │
+├────────────────────┼────────────────────────────────┤
+│Details of transport                    │                                                                │
+│(Vessel name and flag / flight number － airway bill │                                                                │
+│/ railway bill / freight bill － truck registration │                                                                │
+│number)                                 │                                                                │
+├────────────────────┼────────────────────────────────┤
+│Container number(s) (where applicable)  │                                                                │
+├────────────────────┼────────────────────────────────┤
+│Point of destination: Port, airport or other point of │                                                                │
+│destination                             │                                                                │
+├────────────────────┴────────────────────────────────┤
+│7.Exporter details                                                                                        │
+├───────────────┬───────────────────┬─────────────────┤
+│                              │                                      │Date of submission of this        │
+│Company name                  │Address                               │document by exporter to the       │
+│                              │                                      │competent authority               │
+├───────────────┼───────────────────┼─────────────────┤
+│                              │                                      │                                  │
+├───────────────┴───────────────────┴─────────────────┤
+│8.Declaration by the competent authority                                                                  │
+├─────────────────────────────────────────────────────┤
+│I hereby declare that the information provided in this document is correct and that the products concerned │
+│did not undergo operations other than unloading, reloading or any operation designed to preserve them in good │
+│and genuine condition, and remained under the surveillance of the declaring authority.                    │
+├─────┬─────────┬───────────────────┬─────────────────┤
+│Name of   │Name and title    │Signature and seal                    │Date                              │
+│the       │of the            │                                      │                                  │
+│authority │official          │                                      │                                  │
+├─────┴─────────┼───────────────────┼─────────────────┤
+│                              │                                      │                                  │
+└───────────────┴───────────────────┴─────────────────┘
+```
+
+### 별지 10 제3국 수산제품의 국내 전재·양륙 사실 확인 관리대장  ([HWP](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680683) · [PDF](https://www.law.go.kr/LSW/flDownload.do?flSeq=172680687))
+```text
+[별지 제10호서식]
+제3국 수산제품의 국내 전재ㆍ양륙 사실 확인 관리대장
+
+
+┌────────────────────────────────────────┐
+│EC어획증명서확인·날인대장                                                      │
+├────┬───────┬────┬──┬──┬────┬────┬───┬──┤
+│발급일자│어획증명서번호│업체명  │품명│중량│조업선명│운반선명│도착항│비고│
+│        │              │(대표자)│    │(kg)│        │        │      │    │
+├────┼───────┼────┼──┼──┼────┼────┼───┼──┤
+│        │              │        │    │    │        │        │      │    │
+├────┼───────┼────┼──┼──┼────┼────┼───┼──┤
+│        │              │        │    │    │        │        │      │    │
+├────┼───────┼────┼──┼──┼────┼────┼───┼──┤
+│        │              │        │    │    │        │        │      │    │
+├────┼───────┼────┼──┼──┼────┼────┼───┼──┤
+│        │              │        │    │    │        │        │      │    │
+├────┼───────┼────┼──┼──┼────┼────┼───┼──┤
+│        │              │        │    │    │        │        │      │    │
+└────┴───────┴────┴──┴──┴────┴────┴───┴──┘
+```
+
 ## 첨부파일
-- 📎 [2. 개정본문 (유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정 일부개정예규안).pdf](http://law.go.kr/flDownload.do?flSeq=147953115)
-- 📎 [2. 개정본문 (유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정 일부개정예규안).hwpx](http://law.go.kr/flDownload.do?flSeq=147953111)
-- 📎 [1. 개정안 (유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정 일부개정).hwpx](http://law.go.kr/flDownload.do?flSeq=147953119)
-- 📎 [1. 개정안 (유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정 일부개정).pdf](http://law.go.kr/flDownload.do?flSeq=147953123)
+- 📎 [(전문) 유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정 일부개정.hwpx](http://law.go.kr/flDownload.do?flSeq=172661171)
+- 📎 [(전문) 유럽공동체(EU)ㆍ일본 어획증명서 등 발급절차에 관한 규정 일부개정.pdf](http://law.go.kr/flDownload.do?flSeq=172661175)
 
 ## 부칙
 ### 부칙 (공포 2022-05-12 제131호)
@@ -564,3 +799,6 @@ EU등록번호  ││선적항      │
 
 ### 부칙 (공포 2024-12-31 제220호)
 부칙 <제220호, 2024. 12. 31.>이 예규는 발령한 날부터 시행한다.
+
+### 부칙 (공포 2026-12-15 제236호)
+부칙 <제236호, 2026. 12. 15.>이 예규는 발령한 날부터 시행한다. 다만, 일본에 대해서는 발령한 날로부터 3개월이 경과한 날부터 시행한다
