@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0001",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0001",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -119,7 +123,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0002",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -139,7 +145,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0002",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -159,7 +167,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0002",
             "reference_id": "law:국적법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -179,7 +189,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0002",
             "reference_id": "law:출입국관리법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -199,7 +211,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0002",
             "reference_id": "law:출입국관리법#JO0039",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -219,7 +233,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0002",
             "reference_id": "admrul:국적업무처리지침#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -256,7 +274,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:국적업무처리지침#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별표/별표1_국적업무 전담 지방출입국ㆍ외국인관서의 명칭ㆍ위치 및 관할구역(제3조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -299,7 +322,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0005",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -319,7 +344,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0005",
             "reference_id": "law:국적법시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -339,7 +366,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0005",
             "reference_id": "law:국적법시행규칙#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -359,7 +388,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0005",
             "reference_id": "law:국적법시행규칙#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -379,7 +410,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0005",
             "reference_id": "law:국적법시행규칙#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -399,7 +432,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0005",
             "reference_id": "law:국적법시행규칙#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -424,7 +459,12 @@
             "target_unit": "BJ0008",
             "reference_id": "admrul:국적업무처리지침#BJ0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지8_가족관계 통보서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -467,7 +507,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0007",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -487,7 +529,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0007",
             "reference_id": "law:국적법시행령#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -512,7 +556,12 @@
             "target_unit": "BJ0011",
             "reference_id": "admrul:국적업무처리지침#BJ0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지11_귀화불허 통지서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -560,7 +609,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:국적업무처리지침#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지1_귀화심사결정서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -592,7 +646,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0010",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -612,7 +668,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0010",
             "reference_id": "law:국적법시행규칙#JO0006_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -637,7 +695,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:국적업무처리지침#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별표/별표2_해외 범죄경력증명서 추가 제출 및 제출 면제 대상(제10조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -680,7 +743,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0012",
             "reference_id": "law:출입국관리법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -700,7 +765,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0012",
             "reference_id": "law:출입국관리법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -754,7 +821,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0015",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -774,7 +843,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0015",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -794,7 +865,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0015",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -814,7 +887,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0015",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -834,7 +909,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0015",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -854,7 +931,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0015",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -874,7 +953,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0015",
             "reference_id": "admrul:국적업무처리지침#JO0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -906,7 +989,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -926,7 +1011,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:국적법시행규칙#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -946,7 +1033,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -966,7 +1055,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -986,7 +1077,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1006,7 +1099,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:장애인복지법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "장애인복지법/시행규칙/장애인복지법 시행규칙.json"
+            "target_git_path_guess": "장애인복지법/시행규칙/장애인복지법 시행규칙.json",
+            "target_git_path": "장애인복지법/시행규칙/장애인복지법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1026,7 +1121,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:장애인복지법시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "장애인복지법/시행규칙/장애인복지법 시행규칙.json"
+            "target_git_path_guess": "장애인복지법/시행규칙/장애인복지법 시행규칙.json",
+            "target_git_path": "장애인복지법/시행규칙/장애인복지법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1051,7 +1148,10 @@
             "target_unit": "BYL0001",
             "reference_id": "law:장애인복지법시행규칙#BYL0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "장애인복지법/시행규칙/장애인복지법 시행규칙.json"
+            "target_git_path_guess": "장애인복지법/시행규칙/장애인복지법 시행규칙.json",
+            "target_git_path": "장애인복지법/시행규칙/장애인복지법 시행규칙.json",
+            "target_git_file_path": "장애인복지법/시행규칙/별표/별표1_장애인의 장애 정도(제2조 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1071,7 +1171,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1091,7 +1193,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1111,7 +1215,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:국적법#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1131,7 +1237,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:장애인복지법#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "장애인복지법/법률/장애인복지법.json"
+            "target_git_path_guess": "장애인복지법/법률/장애인복지법.json",
+            "target_git_path": "장애인복지법/법률/장애인복지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1151,7 +1259,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:장애인복지법#JO0032_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "장애인복지법/법률/장애인복지법.json"
+            "target_git_path_guess": "장애인복지법/법률/장애인복지법.json",
+            "target_git_path": "장애인복지법/법률/장애인복지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1171,7 +1281,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:의료법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "의료법/법률/의료법.json"
+            "target_git_path_guess": "의료법/법률/의료법.json",
+            "target_git_path": "의료법/법률/의료법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1191,7 +1303,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0016",
             "reference_id": "law:의료법#JO0003_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "의료법/법률/의료법.json"
+            "target_git_path_guess": "의료법/법률/의료법.json",
+            "target_git_path": "의료법/법률/의료법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1223,7 +1337,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0017",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1243,7 +1359,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0017",
             "reference_id": "law:국적법시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1263,7 +1381,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0017",
             "reference_id": "law:출입국관리법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json"
+            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_git_path": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1283,7 +1403,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0017",
             "reference_id": "law:출입국관리법시행령#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json"
+            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_git_path": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1303,7 +1425,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0017",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1323,7 +1447,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0017",
             "reference_id": "law:국적법시행령#JO0004_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1355,7 +1481,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0018",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1375,7 +1503,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0018",
             "reference_id": "law:국적법시행령#JO0004_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1395,7 +1525,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0018",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1415,7 +1547,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0018",
             "reference_id": "law:국적법시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1440,7 +1574,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:국적업무처리지침#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별표/별표3_종합평가 면제 대상자 등(제18조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1483,7 +1622,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0020",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1503,7 +1644,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0020",
             "reference_id": "law:국적법시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1528,7 +1671,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:국적업무처리지침#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별표/별표4_면접심사 면제 대상자(제20조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1553,7 +1701,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:국적업무처리지침#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별표/별표4_면접심사 면제 대상자(제20조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1573,7 +1726,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0020",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1593,7 +1748,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0020",
             "reference_id": "law:국적법시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1625,7 +1782,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0021",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1645,7 +1804,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0021",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1665,7 +1826,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0021",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1685,7 +1848,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0021",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1717,7 +1882,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0022",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1737,7 +1904,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0022",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1757,7 +1926,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0022",
             "reference_id": "law:민법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json"
+            "target_git_path_guess": "민법/법률/민법.json",
+            "target_git_path": "민법/법률/민법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1777,7 +1948,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0022",
             "reference_id": "law:민법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json"
+            "target_git_path_guess": "민법/법률/민법.json",
+            "target_git_path": "민법/법률/민법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1797,7 +1970,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0022",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1817,7 +1992,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0022",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1842,7 +2019,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:국적업무처리지침#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지4_혼인관계 단절 확인서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1862,7 +2044,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0022",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1882,7 +2066,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0022",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1925,7 +2111,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1945,7 +2133,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:국적법시행령#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1965,7 +2155,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:독립유공자예우에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json"
+            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_git_path": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1985,7 +2177,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:독립유공자예우에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json"
+            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_git_path": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2005,7 +2199,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2025,7 +2221,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:국적법시행령#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2045,7 +2243,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:국가유공자등예우및지원에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json"
+            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json",
+            "target_git_path": "국가유공자 등 예우 및 지원에 관한 법률/법률/국가유공자 등 예우 및 지원에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2065,7 +2265,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:국가유공자등예우및지원에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json"
+            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json",
+            "target_git_path": "국가유공자 등 예우 및 지원에 관한 법률/법률/국가유공자 등 예우 및 지원에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2085,7 +2287,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:상훈법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json"
+            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json",
+            "target_git_path": "상훈법/시행령/상훈법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -2110,7 +2314,10 @@
             "target_unit": "BYL0001",
             "reference_id": "law:상훈법시행령#BYL0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json"
+            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json",
+            "target_git_path": "상훈법/시행령/상훈법 시행령.json",
+            "target_git_file_path": "상훈법/시행령/별표/별표1_훈장 및 포장의 종류 및 등급별 명칭(제11조 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2130,7 +2337,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:정부표창규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json"
+            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_git_path": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2150,7 +2359,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:정부표창규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json"
+            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_git_path": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2170,7 +2381,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2190,7 +2403,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:국적법시행령#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2210,7 +2425,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:상훈법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json"
+            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json",
+            "target_git_path": "상훈법/시행령/상훈법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -2235,7 +2452,10 @@
             "target_unit": "BYL0001",
             "reference_id": "law:상훈법시행령#BYL0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json"
+            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json",
+            "target_git_path": "상훈법/시행령/상훈법 시행령.json",
+            "target_git_file_path": "상훈법/시행령/별표/별표1_훈장 및 포장의 종류 및 등급별 명칭(제11조 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2255,7 +2475,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:정부표창규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json"
+            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_git_path": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2275,7 +2497,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0023",
             "reference_id": "law:정부표창규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json"
+            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_git_path": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -2300,7 +2524,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:국적업무처리지침#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지9_특별공로자 귀화추천서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2325,7 +2554,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:국적업무처리지침#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지9_특별공로자 귀화추천서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2350,7 +2584,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:국적업무처리지침#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지9_특별공로자 귀화추천서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2382,7 +2621,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0024",
             "reference_id": "law:국적법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2402,7 +2643,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0024",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2422,7 +2665,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0024",
             "reference_id": "law:국적법시행령#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2442,7 +2687,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0024",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2462,7 +2709,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0024",
             "reference_id": "admrul:국적업무처리지침#JO0023",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2482,7 +2733,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0024",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2514,7 +2767,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025",
             "reference_id": "admrul:국적업무처리지침#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2534,7 +2791,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025",
             "reference_id": "admrul:국적업무처리지침#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2554,7 +2815,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025",
             "reference_id": "admrul:국적업무처리지침#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2574,7 +2839,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025",
             "reference_id": "admrul:국적업무처리지침#JO0010",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2594,7 +2863,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025",
             "reference_id": "admrul:국적업무처리지침#JO0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2614,7 +2887,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025",
             "reference_id": "admrul:국적업무처리지침#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2634,7 +2911,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025",
             "reference_id": "admrul:국적업무처리지침#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2654,7 +2935,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025",
             "reference_id": "admrul:국적업무처리지침#JO0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2674,7 +2959,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025",
             "reference_id": "admrul:국적업무처리지침#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2699,7 +2988,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:국적업무처리지침#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지2_국적회복심사결정서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2742,7 +3036,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_03",
             "reference_id": "admrul:국적업무처리지침#JO0025_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2796,7 +3094,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "admrul:국적업무처리지침#JO0025_05",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2816,7 +3118,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "admrul:국적업무처리지침#JO0025_07",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2836,7 +3142,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "law:독립유공자예우에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json"
+            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_git_path": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2856,7 +3164,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "law:독립유공자예우에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json"
+            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_git_path": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2876,7 +3186,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "law:국가유공자등예우및지원에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json"
+            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json",
+            "target_git_path": "국가유공자 등 예우 및 지원에 관한 법률/법률/국가유공자 등 예우 및 지원에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2896,7 +3208,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "law:국가유공자등예우및지원에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json"
+            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json",
+            "target_git_path": "국가유공자 등 예우 및 지원에 관한 법률/법률/국가유공자 등 예우 및 지원에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2916,7 +3230,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "law:독립유공자예우에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json"
+            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_git_path": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2936,7 +3252,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "law:독립유공자예우에관한법률#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json"
+            "target_git_path_guess": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_git_path": "독립유공자예우에 관한 법률/법률/독립유공자예우에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2956,7 +3274,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "law:국가유공자등예우및지원에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json"
+            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json",
+            "target_git_path": "국가유공자 등 예우 및 지원에 관한 법률/법률/국가유공자 등 예우 및 지원에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2976,7 +3296,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_06",
             "reference_id": "law:국가유공자등예우및지원에관한법률#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json"
+            "target_git_path_guess": "국가유공자등예우 및 지원에 관한 법률/법률/국가유공자등예우 및 지원에 관한 법률.json",
+            "target_git_path": "국가유공자 등 예우 및 지원에 관한 법률/법률/국가유공자 등 예우 및 지원에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3008,7 +3330,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_07",
             "reference_id": "admrul:국적업무처리지침#JO0025_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3028,7 +3354,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_07",
             "reference_id": "admrul:국적업무처리지침#JO0025_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -3048,7 +3378,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_07",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3068,7 +3400,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_07",
             "reference_id": "law:국적법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3088,7 +3422,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0025_07",
             "reference_id": "law:출입국관리법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json"
+            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_git_path": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -3113,7 +3449,10 @@
             "target_unit": "BYL0001_02",
             "reference_id": "law:출입국관리법시행령#BYL0001_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json"
+            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_git_path": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_git_file_path": "출입국관리법/시행령/별표/별표1의2_장기체류자격(제12조 관련).hwp",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3145,7 +3484,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0026",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3165,7 +3506,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0026",
             "reference_id": "law:국적법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3185,7 +3528,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0026",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3205,7 +3550,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0026",
             "reference_id": "law:국적법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3225,7 +3572,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0026",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3245,7 +3594,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0026",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3277,7 +3628,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0027",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3297,7 +3650,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0027",
             "reference_id": "law:국적법시행령#JO0004_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -3322,7 +3677,12 @@
             "target_unit": "BJ0006",
             "reference_id": "admrul:국적업무처리지침#BJ0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지6_불참사유서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3354,7 +3714,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0028",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3374,7 +3736,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0028",
             "reference_id": "law:국적법시행령#JO0004_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -3399,7 +3763,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:국적업무처리지침#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별표/별표3_종합평가 면제 대상자 등(제18조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3431,7 +3800,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0029",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3451,7 +3822,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0029",
             "reference_id": "law:국적법시행령#JO0004_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3471,7 +3844,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0029",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3491,7 +3866,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0029",
             "reference_id": "law:국적법시행령#JO0009_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3534,7 +3911,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0031",
             "reference_id": "admrul:국적업무처리지침#JO0027",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3554,7 +3935,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0031",
             "reference_id": "admrul:국적업무처리지침#JO0028",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3574,7 +3959,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0031",
             "reference_id": "admrul:국적업무처리지침#JO0029",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3606,7 +3995,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0032",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3626,7 +4017,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0032",
             "reference_id": "law:국적법시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3646,7 +4039,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0032",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3666,7 +4061,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0032",
             "reference_id": "law:국적법시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3686,7 +4083,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0032",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3706,7 +4105,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0032",
             "reference_id": "law:지방공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공무원법/법률/지방공무원법.json"
+            "target_git_path_guess": "지방공무원법/법률/지방공무원법.json",
+            "target_git_path": "지방공무원법/법률/지방공무원법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3738,7 +4139,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3758,7 +4161,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:국적법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3778,7 +4183,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법#JO0023_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/법률/병역법.json"
+            "target_git_path_guess": "병역법/법률/병역법.json",
+            "target_git_path": "병역법/법률/병역법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3798,7 +4205,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법#JO0062",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/법률/병역법.json"
+            "target_git_path_guess": "병역법/법률/병역법.json",
+            "target_git_path": "병역법/법률/병역법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3818,7 +4227,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법#JO0063",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/법률/병역법.json"
+            "target_git_path_guess": "병역법/법률/병역법.json",
+            "target_git_path": "병역법/법률/병역법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3838,7 +4249,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법#JO0063_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/법률/병역법.json"
+            "target_git_path_guess": "병역법/법률/병역법.json",
+            "target_git_path": "병역법/법률/병역법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3858,7 +4271,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법#JO0065",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/법률/병역법.json"
+            "target_git_path_guess": "병역법/법률/병역법.json",
+            "target_git_path": "병역법/법률/병역법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3878,7 +4293,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법#JO0065_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/법률/병역법.json"
+            "target_git_path_guess": "병역법/법률/병역법.json",
+            "target_git_path": "병역법/법률/병역법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3898,7 +4315,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/시행령/병역법 시행령.json"
+            "target_git_path_guess": "병역법/시행령/병역법 시행령.json",
+            "target_git_path": "병역법/시행령/병역법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3918,7 +4337,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법시행령#JO0135_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/시행령/병역법 시행령.json"
+            "target_git_path_guess": "병역법/시행령/병역법 시행령.json",
+            "target_git_path": "병역법/시행령/병역법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3938,7 +4359,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/시행령/병역법 시행령.json"
+            "target_git_path_guess": "병역법/시행령/병역법 시행령.json",
+            "target_git_path": "병역법/시행령/병역법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3958,7 +4381,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:병역법시행령#JO0137",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/시행령/병역법 시행령.json"
+            "target_git_path_guess": "병역법/시행령/병역법 시행령.json",
+            "target_git_path": "병역법/시행령/병역법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3978,7 +4403,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:군인사법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "군인사법/법률/군인사법.json"
+            "target_git_path_guess": "군인사법/법률/군인사법.json",
+            "target_git_path": "군인사법/법률/군인사법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3998,7 +4425,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0033",
             "reference_id": "law:군인사법#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "군인사법/법률/군인사법.json"
+            "target_git_path_guess": "군인사법/법률/군인사법.json",
+            "target_git_path": "군인사법/법률/군인사법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -4030,7 +4459,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0034",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4050,7 +4481,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0034",
             "reference_id": "law:국적법시행규칙#JO0010_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4070,7 +4503,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0034",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4090,7 +4525,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0034",
             "reference_id": "law:국적법시행규칙#JO0010_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4110,7 +4547,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0034",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4130,7 +4569,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0034",
             "reference_id": "law:국적법시행규칙#JO0010_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -4162,7 +4603,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0035",
             "reference_id": "law:국적법#JO0014_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4182,7 +4625,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0035",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4202,7 +4647,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0035",
             "reference_id": "law:국적법시행령#JO0018_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -4234,7 +4681,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0036",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4254,7 +4703,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0036",
             "reference_id": "law:국적법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -4279,7 +4730,12 @@
             "target_unit": "BJ0010",
             "reference_id": "admrul:국적업무처리지침#BJ0010",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지10_국적판정 심사 실태조사 보고서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -4299,7 +4755,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0036",
             "reference_id": "law:국적법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4319,7 +4777,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0036",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4339,7 +4799,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0036",
             "reference_id": "law:국적법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -4364,7 +4826,12 @@
             "target_unit": "BJ0007",
             "reference_id": "admrul:국적업무처리지침#BJ0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지7_국적판정심사결정서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4396,7 +4863,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0037",
             "reference_id": "admrul:국적업무처리지침#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4428,7 +4899,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0038",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4448,7 +4921,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0038",
             "reference_id": "law:국적법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4468,7 +4943,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0038",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4488,7 +4965,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0038",
             "reference_id": "law:국적법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -4520,7 +4999,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0039",
             "reference_id": "law:국적법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4540,7 +5021,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0039",
             "reference_id": "law:국적법시행령#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행령/국적법 시행령.json"
+            "target_git_path_guess": "국적법/시행령/국적법 시행령.json",
+            "target_git_path": "국적법/시행령/국적법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -4565,7 +5048,12 @@
             "target_unit": "BJ0028",
             "reference_id": "admrul:국적업무처리지침#BJ0028",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지28_허가의 취소와 관련한 소명 절차 안내.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -4590,7 +5078,12 @@
             "target_unit": "BJ0030",
             "reference_id": "admrul:국적업무처리지침#BJ0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지30_소명조서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -4615,7 +5108,12 @@
             "target_unit": "BJ0029",
             "reference_id": "admrul:국적업무처리지침#BJ0029",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지29_출석통지서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4647,7 +5145,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4667,7 +5167,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법시행규칙#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json"
+            "target_git_path_guess": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_git_path": "국적법/시행규칙/국적법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4687,7 +5189,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4707,7 +5211,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4727,7 +5233,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4747,7 +5255,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4767,7 +5277,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4787,7 +5299,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4807,7 +5321,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4827,7 +5343,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4847,7 +5365,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -4872,7 +5392,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:국적업무처리지침#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별표/별표3_종합평가 면제 대상자 등(제18조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -4892,7 +5417,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4912,7 +5439,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4932,7 +5461,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "admrul:국적업무처리지침#JO0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -4952,7 +5485,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4972,7 +5507,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4992,7 +5529,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5012,7 +5551,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0040",
             "reference_id": "law:국적법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -5044,7 +5585,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5064,7 +5607,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5084,7 +5629,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:출입국관리법#JO0102",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5104,7 +5651,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:출입국관리법#JO0105",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5124,7 +5673,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:출입국관리법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json"
+            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_git_path": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5144,7 +5695,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:출입국관리법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json"
+            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_git_path": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -5169,7 +5722,10 @@
             "target_unit": "BYL0001_02",
             "reference_id": "law:출입국관리법시행령#BYL0001_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json"
+            "target_git_path_guess": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_git_path": "출입국관리법/시행령/출입국관리법 시행령.json",
+            "target_git_file_path": "출입국관리법/시행령/별표/별표1의2_장기체류자격(제12조 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5189,7 +5745,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5209,7 +5767,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5229,7 +5789,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:국적법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5249,7 +5811,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:국적법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국적법/법률/국적법.json"
+            "target_git_path_guess": "국적법/법률/국적법.json",
+            "target_git_path": "국적법/법률/국적법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5269,7 +5833,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:출입국관리법#JO0105",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5289,7 +5855,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:출입국관리법#JO0068",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5309,7 +5877,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:출입국관리법#JO0068",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5329,7 +5899,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0041",
             "reference_id": "law:출입국관리법#JO0061",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -5361,7 +5933,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0042",
             "reference_id": "law:상훈법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json"
+            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json",
+            "target_git_path": "상훈법/시행령/상훈법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -5386,7 +5960,10 @@
             "target_unit": "BYL0001",
             "reference_id": "law:상훈법시행령#BYL0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json"
+            "target_git_path_guess": "상훈법/시행령/상훈법 시행령.json",
+            "target_git_path": "상훈법/시행령/상훈법 시행령.json",
+            "target_git_file_path": "상훈법/시행령/별표/별표1_훈장 및 포장의 종류 및 등급별 명칭(제11조 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5406,7 +5983,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0042",
             "reference_id": "law:정부표창규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json"
+            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_git_path": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5426,7 +6005,9 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0042",
             "reference_id": "law:정부표창규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json"
+            "target_git_path_guess": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_git_path": "정부 표창 규정/법률/정부 표창 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -5451,7 +6032,12 @@
             "target_unit": "BJ0023",
             "reference_id": "admrul:국적업무처리지침#BJ0023",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_file_path": "국적업무처리지침/별지/별지23_명예국민증 수여대장.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5483,7 +6069,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0043",
             "reference_id": "admrul:국적업무처리지침#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -5503,7 +6093,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0043",
             "reference_id": "admrul:국적업무처리지침#JO0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json"
+            "target_git_path_guess": "국적업무처리지침/국적업무처리지침.json",
+            "target_git_path": "국적업무처리지침/국적업무처리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5535,7 +6129,11 @@
             "source_provision_id": "admrul:국적업무처리지침#JO0044",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],

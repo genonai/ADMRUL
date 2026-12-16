@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0001",
             "reference_id": "law:축산법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0001",
             "reference_id": "law:축산법시행규칙#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -119,7 +123,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0002",
             "reference_id": "law:축산법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/법률/축산법.json"
+            "target_git_path_guess": "축산법/법률/축산법.json",
+            "target_git_path": "축산법/법률/축산법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -139,7 +145,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0002",
             "reference_id": "law:축산법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/법률/축산법.json"
+            "target_git_path_guess": "축산법/법률/축산법.json",
+            "target_git_path": "축산법/법률/축산법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -159,7 +167,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0002",
             "reference_id": "law:축산법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -179,7 +189,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0002",
             "reference_id": "law:축산법시행규칙#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -199,7 +211,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0002",
             "reference_id": "admrul:가축검정기준#JO0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -219,7 +235,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0002",
             "reference_id": "law:축산법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -239,7 +257,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0002",
             "reference_id": "law:축산법시행규칙#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -259,7 +279,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0002",
             "reference_id": "law:축산법시행규칙#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -307,7 +329,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:가축검정기준#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표2_한우 사양관리 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -332,7 +359,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:가축검정기준#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표4_한우·젖소 친자감정 유전자 검사 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -357,7 +389,12 @@
             "target_unit": "BYL0005",
             "reference_id": "admrul:가축검정기준#BYL0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표5_한우 유전체정보 수집 및 활용.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -394,7 +431,12 @@
             "target_unit": "BYL0005",
             "reference_id": "admrul:가축검정기준#BYL0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표5_한우 유전체정보 수집 및 활용.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -414,7 +456,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0005",
             "reference_id": "admrul:가축검정기준#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -439,7 +485,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:가축검정기준#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표1_한우·젖소 정액 검사기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -487,7 +538,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:가축검정기준#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표1_한우·젖소 정액 검사기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -507,7 +563,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0007",
             "reference_id": "law:가축전염병예방법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "가축전염병 예방법/법률/가축전염병 예방법.json"
+            "target_git_path_guess": "가축전염병 예방법/법률/가축전염병 예방법.json",
+            "target_git_path": "가축전염병 예방법/법률/가축전염병 예방법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -577,7 +635,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:가축검정기준#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표4_한우·젖소 친자감정 유전자 검사 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -597,7 +660,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0011",
             "reference_id": "law:가축전염병예방법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "가축전염병 예방법/법률/가축전염병 예방법.json"
+            "target_git_path_guess": "가축전염병 예방법/법률/가축전염병 예방법.json",
+            "target_git_path": "가축전염병 예방법/법률/가축전염병 예방법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -617,7 +682,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0011",
             "reference_id": "admrul:가축검정기준#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -649,7 +718,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0012",
             "reference_id": "admrul:가축검정기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -669,7 +742,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0012",
             "reference_id": "admrul:가축검정기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -689,7 +766,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0012",
             "reference_id": "admrul:가축검정기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -714,7 +795,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:가축검정기준#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표3_한우 도체조사 및 평가기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -734,7 +820,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0012",
             "reference_id": "admrul:가축검정기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -759,7 +849,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:가축검정기준#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표3_한우 도체조사 및 평가기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -802,7 +897,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0014",
             "reference_id": "law:가축전염병예방법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "가축전염병 예방법/법률/가축전염병 예방법.json"
+            "target_git_path_guess": "가축전염병 예방법/법률/가축전염병 예방법.json",
+            "target_git_path": "가축전염병 예방법/법률/가축전염병 예방법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -834,7 +931,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0015",
             "reference_id": "admrul:가축검정기준#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -871,7 +972,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:가축검정기준#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표2_한우 사양관리 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -930,7 +1036,12 @@
             "target_unit": "BYL0006",
             "reference_id": "admrul:가축검정기준#BYL0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표6_젖소 씨수소 생산용 수정란 및 정액 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -967,7 +1078,12 @@
             "target_unit": "BYL0008",
             "reference_id": "admrul:가축검정기준#BYL0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표8_젖소 씨수송아지 및 씨수소 사양관리 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -999,7 +1115,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0021",
             "reference_id": "law:축산법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1019,7 +1137,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0021",
             "reference_id": "law:축산법시행규칙#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1044,7 +1164,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:가축검정기준#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표1_한우·젖소 정액 검사기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1069,7 +1194,12 @@
             "target_unit": "BYL0007",
             "reference_id": "admrul:가축검정기준#BYL0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표7_젖소 수소 월령별 체중 및 영양소 요구량.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1094,7 +1224,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:가축검정기준#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표1_한우·젖소 정액 검사기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1175,7 +1310,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:가축검정기준#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표4_한우·젖소 친자감정 유전자 검사 기준.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1212,7 +1352,12 @@
             "target_unit": "BYL0009",
             "reference_id": "admrul:가축검정기준#BYL0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표9_젖소 검정항목과 조사기입 방법.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1332,7 +1477,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0036",
             "reference_id": "admrul:가축검정기준#JO0037",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1380,7 +1529,12 @@
             "target_unit": "BYL0010",
             "reference_id": "admrul:가축검정기준#BYL0010",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표10_젖소 산유능력 305일 보정계수.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1478,7 +1632,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0045",
             "reference_id": "law:축산법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1498,7 +1654,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0045",
             "reference_id": "law:축산법시행규칙#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1523,7 +1681,12 @@
             "target_unit": "BYL0013",
             "reference_id": "admrul:가축검정기준#BYL0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표13_돼지 농장검정용 선발지수.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1560,7 +1723,12 @@
             "target_unit": "BYL0014",
             "reference_id": "admrul:가축검정기준#BYL0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표14_돼지 품종별, 산차별 산자수 보정계수.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1603,7 +1771,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0048",
             "reference_id": "law:축산법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1623,7 +1793,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0048",
             "reference_id": "law:축산법시행규칙#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1688,7 +1860,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0052",
             "reference_id": "admrul:가축검정기준#JO0051",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1731,7 +1907,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0054",
             "reference_id": "admrul:가축검정기준#JO0051",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1763,7 +1943,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0055",
             "reference_id": "admrul:가축검정기준#JO0051",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1828,7 +2012,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0059",
             "reference_id": "law:축산법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1848,7 +2034,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0059",
             "reference_id": "law:축산법시행규칙#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json"
+            "target_git_path_guess": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_git_path": "축산법/시행규칙/축산법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1951,7 +2139,12 @@
             "target_unit": "BYL0015",
             "reference_id": "admrul:가축검정기준#BYL0015",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_git_file_path": "가축검정기준/별표/별표15_염소 체척 측정 부위.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1971,7 +2164,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0066",
             "reference_id": "admrul:가축검정기준#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "가축검정기준/가축검정기준.json"
+            "target_git_path_guess": "가축검정기준/가축검정기준.json",
+            "target_git_path": "가축검정기준/가축검정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2036,7 +2233,11 @@
             "source_provision_id": "admrul:가축검정기준#JO0070",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2068,7 +2269,9 @@
             "source_provision_id": "admrul:가축검정기준#JO0071",
             "reference_id": "law:행정규제기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "행정규제기본법/법률/행정규제기본법.json"
+            "target_git_path_guess": "행정규제기본법/법률/행정규제기본법.json",
+            "target_git_path": "행정규제기본법/법률/행정규제기본법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],

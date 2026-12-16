@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0001",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0001",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -105,9 +109,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0001",
-            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
+            "reference_id": "law:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -139,7 +145,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "admrul:관세청장권한의위임및운영에관한훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json"
+            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_git_path": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -159,7 +169,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "admrul:관세청장권한의위임및운영에관한훈령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json"
+            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_git_path": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -179,7 +193,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "admrul:관세청장권한의위임및운영에관한훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json"
+            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_git_path": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -199,7 +217,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "admrul:관세청장권한의위임및운영에관한훈령#JO0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json"
+            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_git_path": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -219,7 +241,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "admrul:관세청장권한의위임및운영에관한훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json"
+            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_git_path": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -239,7 +265,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "admrul:관세청장권한의위임및운영에관한훈령#JO0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json"
+            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_git_path": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -259,7 +289,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "admrul:관세청장권한의위임및운영에관한훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json"
+            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_git_path": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -279,7 +313,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "admrul:관세청장권한의위임및운영에관한훈령#JO0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json"
+            "target_git_path_guess": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_git_path": "관세청장 권한의 위임 및 운영에 관한 훈령/관세청장 권한의 위임 및 운영에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -299,7 +337,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "law:관세청과그소속기관직제#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json"
+            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_git_path": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -319,7 +359,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "law:관세청과그소속기관직제#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json"
+            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_git_path": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -339,7 +381,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -359,7 +403,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "law:국가공무원법#JO0040",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -379,7 +425,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "law:국가공무원법#JO0040_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -399,7 +447,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -419,7 +469,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "law:국가공무원법#JO0040_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -439,7 +491,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -459,7 +513,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0002",
             "reference_id": "law:공무원임용령#JO0035_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -484,7 +540,12 @@
             "target_unit": "BYL0008_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0008_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표8의2_전문직무 분류(제79조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -509,7 +570,12 @@
             "target_unit": "BYL0008",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표8_관세행정업무별 직무분류(제2조 및 제77조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -541,7 +607,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0003",
             "reference_id": "law:책임운영기관의설치운영에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "책임운영기관의 설치ㆍ운영에 관한 법률/법률/책임운영기관의 설치ㆍ운영에 관한 법률.json"
+            "target_git_path_guess": "책임운영기관의 설치ㆍ운영에 관한 법률/법률/책임운영기관의 설치ㆍ운영에 관한 법률.json",
+            "target_git_path": "책임운영기관의 설치ㆍ운영에 관한 법률/법률/책임운영기관의 설치ㆍ운영에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -561,7 +629,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0003",
             "reference_id": "law:책임운영기관의설치운영에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "책임운영기관의 설치ㆍ운영에 관한 법률/법률/책임운영기관의 설치ㆍ운영에 관한 법률.json"
+            "target_git_path_guess": "책임운영기관의 설치ㆍ운영에 관한 법률/법률/책임운영기관의 설치ㆍ운영에 관한 법률.json",
+            "target_git_path": "책임운영기관의 설치ㆍ운영에 관한 법률/법률/책임운영기관의 설치ㆍ운영에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -593,7 +663,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0004",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -613,7 +685,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0004",
             "reference_id": "law:국가공무원법#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -633,7 +707,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0004",
             "reference_id": "law:관세청과그소속기관직제#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json"
+            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_git_path": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -653,7 +729,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0004",
             "reference_id": "law:관세청과그소속기관직제#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json"
+            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_git_path": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -690,7 +768,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표1_인사관리위원회의 위원(제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -715,7 +798,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표1_인사관리위원회의 위원(제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -740,7 +828,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표1_인사관리위원회의 위원(제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -783,7 +876,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0007",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -803,7 +898,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0007",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -846,7 +943,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0009",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -866,7 +965,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0009",
             "reference_id": "law:국가공무원법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -886,7 +987,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0009",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -906,7 +1009,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0009",
             "reference_id": "law:공무원임용령#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -938,7 +1043,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0010",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -958,7 +1065,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0010",
             "reference_id": "law:국가공무원법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -978,7 +1087,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0010",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -998,7 +1109,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0010",
             "reference_id": "law:공무원임용령#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1018,7 +1131,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0010",
             "reference_id": "law:공무원임용시험령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json"
+            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_path": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1038,7 +1153,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0010",
             "reference_id": "law:공무원임용시험령#JO0049_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json"
+            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_path": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1070,7 +1187,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0011",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1090,7 +1209,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0011",
             "reference_id": "law:공무원임용령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1138,7 +1259,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표2_근무성적평가 단위(제13조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1163,7 +1289,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표3_근무성적평정의 평가자 및 확인자 지정(제13조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1195,7 +1326,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0014",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1227,7 +1362,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0015",
             "reference_id": "admrul:공무원성과평가등에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_git_path": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1252,7 +1391,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:공무원성과평가등에관한지침#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_git_path": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_git_file_path": "공무원 성과평가 등에 관한 지침/별지/별지1_성과계약서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1284,7 +1428,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0016",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0015",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1309,7 +1457,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지4_성과면담결과.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1329,7 +1482,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0016",
             "reference_id": "admrul:공무원성과평가등에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_git_path": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1354,7 +1511,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:공무원성과평가등에관한지침#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_git_path": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_git_file_path": "공무원 성과평가 등에 관한 지침/별지/별지2_최종평가서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1402,7 +1564,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지1_공무원 성과계획서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1422,7 +1589,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0018",
             "reference_id": "law:정부업무평가기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부업무평가 기본법/법률/정부업무평가 기본법.json"
+            "target_git_path_guess": "정부업무평가 기본법/법률/정부업무평가 기본법.json",
+            "target_git_path": "정부업무평가 기본법/법률/정부업무평가 기본법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1459,7 +1628,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지2_공무원 근무성적평가서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1479,7 +1653,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0019",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1504,7 +1682,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지4_성과면담결과.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1524,7 +1707,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0019",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0039",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1544,7 +1731,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0019",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1569,7 +1760,12 @@
             "target_unit": "BJ0005",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지5_평가단위별 평가결과.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1589,7 +1785,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0019",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0020",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1614,7 +1814,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지4_성과면담결과.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1644,9 +1849,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0020",
-            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
+            "reference_id": "law:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1664,9 +1871,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정/제18조",
             "resolve_method": "html",
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0020",
-            "reference_id": "admrul:공무원성과평가등에관한규정#JO0018",
+            "reference_id": "law:공무원성과평가등에관한규정#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1691,7 +1900,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표4_근무성적평가위원회 위원(제20조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1716,7 +1930,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표4_근무성적평가위원회 위원(제20조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1748,7 +1967,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0021",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0019",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1773,7 +1996,12 @@
             "target_unit": "BJ0006",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지6_근무성적평가위원회 평가결과.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1798,7 +2026,12 @@
             "target_unit": "BYL0005",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표5_5급 이하 공무원 평정순위별 평정점(제21조제4항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1835,7 +2068,12 @@
             "target_unit": "BJ0007",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지7_이의신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1860,7 +2098,12 @@
             "target_unit": "BJ0007_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0007_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지7의2_이의신청 심사결정서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1885,7 +2128,12 @@
             "target_unit": "BJ0007_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0007_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지7의2_이의신청 심사결정서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1917,7 +2165,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0023",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0080",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1937,7 +2189,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0023",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0082_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1967,9 +2223,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0024",
-            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
+            "reference_id": "law:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1987,9 +2245,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정/제25조",
             "resolve_method": "html",
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0024",
-            "reference_id": "admrul:공무원성과평가등에관한규정#JO0025",
+            "reference_id": "law:공무원성과평가등에관한규정#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2026,7 +2286,12 @@
             "target_unit": "BYL0013",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표13_계급별 월경력평정점(제25조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2046,7 +2311,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0025",
             "reference_id": "admrul:공무원성과평가등에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_git_path": "공무원 성과평가 등에 관한 지침/공무원 성과평가 등에 관한 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2076,9 +2345,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0026",
-            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
+            "reference_id": "law:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2096,9 +2367,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정/제27조",
             "resolve_method": "html",
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0026",
-            "reference_id": "admrul:공무원성과평가등에관한규정#JO0027",
+            "reference_id": "law:공무원성과평가등에관한규정#JO0027",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -2123,7 +2396,12 @@
             "target_unit": "BYL0006",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표6_인사명부가점 평정의 부여요건과 기준(제26조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2167,7 +2445,12 @@
             "target_unit": "BJ0008",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지8_경력·가점평정표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2204,7 +2487,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지9_승진후보자명부.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2236,7 +2524,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0029",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0021",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2256,7 +2548,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0029",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2276,7 +2572,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0029",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2301,7 +2601,12 @@
             "target_unit": "BYL0007",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표7_승진후보자명부상 동점자 선순위 결정기준(제29조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2333,7 +2638,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2353,7 +2660,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "reference_id": "law:공무원임용령#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2373,7 +2682,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0031",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2393,7 +2706,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2418,7 +2735,12 @@
             "target_unit": "BJ0010",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0010",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지10_업무추진실적서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2438,7 +2760,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0038",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2458,7 +2784,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0039",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2483,7 +2813,12 @@
             "target_unit": "BYL0007_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0007_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표7의2_개인성과평가점수 직급별 산정방식(제30조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2544,7 +2879,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0033",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2583,7 +2922,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0034",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2603,7 +2944,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0034",
             "reference_id": "law:공무원임용령#JO0010_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2635,7 +2978,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0035",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2655,7 +3002,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0035",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2687,7 +3038,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0036",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2707,7 +3062,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0036",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2739,7 +3098,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0037",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2759,7 +3122,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0037",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2791,7 +3158,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0038",
             "reference_id": "law:관세청과그소속기관직제#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json"
+            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_git_path": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2811,7 +3180,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0038",
             "reference_id": "law:관세청과그소속기관직제#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json"
+            "target_git_path_guess": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_git_path": "관세청과 그 소속기관 직제/법률/관세청과 그 소속기관 직제.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2848,7 +3219,12 @@
             "target_unit": "BYL0007_03",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0007_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표7의3_인사평가가점표(제39조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2880,7 +3256,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2900,7 +3278,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "law:공무원임용령#JO0035_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2920,7 +3300,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2940,7 +3324,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "admrul:공무원임용규칙#JO0017",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -2960,7 +3348,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0031",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2985,7 +3377,12 @@
             "target_unit": "BYL0007_04",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0007_04",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표7의4_특별승진후보자 추천권자(제40조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3005,7 +3402,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -3025,7 +3426,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -3045,7 +3450,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "admrul:공무원임용규칙#JO0017",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3065,7 +3474,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0080",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3085,7 +3498,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0082_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3105,7 +3522,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0040",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0039",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3137,7 +3558,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0041",
             "reference_id": "law:공무원보수규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json"
+            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json",
+            "target_git_path": "공무원보수규정/법률/공무원보수규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3157,7 +3580,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0041",
             "reference_id": "law:공무원보수규정#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json"
+            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json",
+            "target_git_path": "공무원보수규정/법률/공무원보수규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3177,7 +3602,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0041",
             "reference_id": "law:공무원보수규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json"
+            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json",
+            "target_git_path": "공무원보수규정/법률/공무원보수규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3197,7 +3624,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0041",
             "reference_id": "law:공무원보수규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json"
+            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json",
+            "target_git_path": "공무원보수규정/법률/공무원보수규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3217,7 +3646,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0041",
             "reference_id": "law:공무원보수규정#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json"
+            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json",
+            "target_git_path": "공무원보수규정/법률/공무원보수규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3276,7 +3707,12 @@
             "target_unit": "BYL0007_05",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0007_05",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표7의5_6급이하 세관공무원에 대한 전보권역별 전보기준(제43조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3296,7 +3732,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0043",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0070",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -3316,7 +3756,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0043",
             "reference_id": "law:공무원임용시험령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json"
+            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_path": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3336,7 +3778,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0043",
             "reference_id": "law:공무원임용시험령#JO0020_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json"
+            "target_git_path_guess": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_git_path": "공무원임용시험령/법률/공무원임용시험령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3356,7 +3800,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0043",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3376,7 +3822,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0043",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3415,7 +3863,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0043_02",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3435,7 +3885,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0043_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0044",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -3455,7 +3909,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0043_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0043",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3494,7 +3952,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0044",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0043",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -3514,7 +3976,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0044",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3534,7 +3998,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0044",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -3559,7 +4025,12 @@
             "target_unit": "BYL0007_06",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0007_06",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표7의6_유사직위 등 필수보직기간(제44조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3609,7 +4080,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0046",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3629,7 +4102,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0046",
             "reference_id": "law:국가공무원법#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -3804,7 +4279,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0059",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3824,7 +4301,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0059",
             "reference_id": "law:공무원임용령#JO0043_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3844,7 +4323,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0059",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -3869,7 +4352,12 @@
             "target_unit": "BYL0009",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표9_전문직위 수당 지급 기준(제59조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -3889,7 +4377,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0059",
             "reference_id": "admrul:관세청직위유형별보직관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청 직위유형별 보직관리 지침/관세청 직위유형별 보직관리 지침.json"
+            "target_git_path_guess": "관세청 직위유형별 보직관리 지침/관세청 직위유형별 보직관리 지침.json",
+            "target_git_path": "관세청 직위유형별 보직관리 지침/관세청 직위유형별 보직관리 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -3921,7 +4413,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0060",
             "reference_id": "admrul:고위공무원단인사규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고위공무원단 인사규칙/고위공무원단 인사규칙.json"
+            "target_git_path_guess": "고위공무원단 인사규칙/고위공무원단 인사규칙.json",
+            "target_git_path": "고위공무원단 인사규칙/고위공무원단 인사규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4030,7 +4526,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0065",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4050,7 +4548,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0065",
             "reference_id": "law:공무원임용령#JO0035_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4070,7 +4570,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0065",
             "reference_id": "admrul:공무원임용규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -4090,7 +4594,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0065",
             "reference_id": "admrul:공무원임용규칙#JO0027",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json"
+            "target_git_path_guess": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_git_path": "공무원 임용규칙/공무원 임용규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4140,7 +4648,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0067",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4160,7 +4670,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0067",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -4192,7 +4704,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0068",
             "reference_id": "admrul:관세청감사에관한훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json"
+            "target_git_path_guess": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json",
+            "target_git_path": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -4212,7 +4728,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0068",
             "reference_id": "admrul:관세청감사에관한훈령#JO0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json"
+            "target_git_path_guess": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json",
+            "target_git_path": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -4232,7 +4752,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0068",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0079",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4264,7 +4788,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0069",
             "reference_id": "admrul:관세청감사에관한훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json"
+            "target_git_path_guess": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json",
+            "target_git_path": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -4284,7 +4812,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0069",
             "reference_id": "admrul:관세청감사에관한훈령#JO0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json"
+            "target_git_path_guess": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json",
+            "target_git_path": "관세청 감사에 관한 훈령/관세청 감사에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4323,7 +4855,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0070",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0069",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -4348,7 +4884,12 @@
             "target_unit": "BYL0007_07",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0007_07",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표7의7_격지, 격무부서 및 격무업무(제70조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4380,7 +4921,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0071",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0070",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -4400,7 +4945,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0071",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0070",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -4420,7 +4969,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0071",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0070",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -4440,7 +4993,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0071",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0043",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4472,7 +5029,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0072",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0069",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -4492,7 +5053,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0072",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0019",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -4512,7 +5077,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0072",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0039",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -4532,7 +5101,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0072",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4552,7 +5123,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0072",
             "reference_id": "law:국가공무원법#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -4591,7 +5164,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0073",
             "reference_id": "law:전문경력관규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json"
+            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_git_path": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4611,7 +5186,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0073",
             "reference_id": "law:전문경력관규정#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json"
+            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_git_path": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -4654,7 +5231,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0075",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4674,7 +5253,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0075",
             "reference_id": "law:공무원임용령#JO0043_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -4706,7 +5287,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0076",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4743,7 +5328,12 @@
             "target_unit": "BYL0008",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표8_관세행정업무별 직무분류(제2조 및 제77조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -4763,7 +5353,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0077",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0045",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4818,7 +5412,12 @@
             "target_unit": "BYL0008_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0008_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표8의2_전문직무 분류(제79조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4850,7 +5449,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0080",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0039",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4882,7 +5485,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0080_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0080",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -4902,7 +5509,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0080_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0080",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -4922,7 +5533,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0080_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0080",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4954,7 +5569,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0081",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0080",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -4997,7 +5616,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0072",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5034,7 +5657,12 @@
             "target_unit": "BYL0007_03",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0007_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표7의3_인사평가가점표(제39조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -5054,7 +5682,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_02",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0059",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -5074,7 +5706,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_02",
             "reference_id": "law:공무원수당등에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원수당 등에 관한 규정/법률/공무원수당 등에 관한 규정.json"
+            "target_git_path_guess": "공무원수당 등에 관한 규정/법률/공무원수당 등에 관한 규정.json",
+            "target_git_path": "공무원수당 등에 관한 규정/법률/공무원수당 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -5099,7 +5733,10 @@
             "target_unit": "BYL0011",
             "reference_id": "law:공무원수당등에관한규정#BYL0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원수당 등에 관한 규정/법률/공무원수당 등에 관한 규정.json"
+            "target_git_path_guess": "공무원수당 등에 관한 규정/법률/공무원수당 등에 관한 규정.json",
+            "target_git_path": "공무원수당 등에 관한 규정/법률/공무원수당 등에 관한 규정.json",
+            "target_git_file_path": "공무원수당 등에 관한 규정/법률/별표/별표11_특수업무수당 지급 구분표(제14조 관련).hwp",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -5142,7 +5779,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_04",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0082_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5174,7 +5815,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_05",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0082_03",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5206,7 +5851,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_06",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0081_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -5226,7 +5875,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_06",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0081_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5258,7 +5911,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_07",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0082",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5290,7 +5947,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_08",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0082_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -5310,7 +5971,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_08",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0082_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -5330,7 +5995,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_08",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0059",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -5350,7 +6019,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0082_08",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0080",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5393,7 +6066,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0084",
             "reference_id": "law:공무원인재개발법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 인재개발법/시행령/공무원 인재개발법 시행령.json"
+            "target_git_path_guess": "공무원 인재개발법/시행령/공무원 인재개발법 시행령.json",
+            "target_git_path": "공무원 인재개발법/시행령/공무원 인재개발법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -5425,7 +6100,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0085",
             "reference_id": "law:공무원인재개발법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 인재개발법/시행령/공무원 인재개발법 시행령.json"
+            "target_git_path_guess": "공무원 인재개발법/시행령/공무원 인재개발법 시행령.json",
+            "target_git_path": "공무원 인재개발법/시행령/공무원 인재개발법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -5479,7 +6156,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0088",
             "reference_id": "admrul:관세청인재개발에관한훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세청 인재개발에 관한 훈령/관세청 인재개발에 관한 훈령.json"
+            "target_git_path_guess": "관세청 인재개발에 관한 훈령/관세청 인재개발에 관한 훈령.json",
+            "target_git_path": "관세청 인재개발에 관한 훈령/관세청 인재개발에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5511,7 +6192,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0089",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5554,7 +6239,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0091",
             "reference_id": "law:국가공무원복무규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원 복무규정/법률/국가공무원 복무규정.json"
+            "target_git_path_guess": "국가공무원 복무규정/법률/국가공무원 복무규정.json",
+            "target_git_path": "국가공무원 복무규정/법률/국가공무원 복무규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5574,7 +6261,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0091",
             "reference_id": "law:국가공무원복무규정#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원 복무규정/법률/국가공무원 복무규정.json"
+            "target_git_path_guess": "국가공무원 복무규정/법률/국가공무원 복무규정.json",
+            "target_git_path": "국가공무원 복무규정/법률/국가공무원 복무규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -5635,7 +6324,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0094",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -5667,7 +6360,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0095",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json"
+            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5687,7 +6382,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0095",
             "reference_id": "law:공무원징계령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json"
+            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5707,7 +6404,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0095",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json"
+            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5727,7 +6426,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0095",
             "reference_id": "law:공무원징계령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json"
+            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5747,7 +6448,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0095",
             "reference_id": "law:공무원징계령#JO0005_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json"
+            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5767,7 +6470,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0095",
             "reference_id": "law:공무원징계령#JO0005_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json"
+            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -5799,7 +6504,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0096",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json"
+            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5819,7 +6526,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0096",
             "reference_id": "law:공무원징계령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json"
+            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -5851,7 +6560,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0097",
             "reference_id": "law:성폭력범죄의처벌등에관한특례법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "성폭력범죄의 처벌 등에 관한 특례법/법률/성폭력범죄의 처벌 등에 관한 특례법.json"
+            "target_git_path_guess": "성폭력범죄의 처벌 등에 관한 특례법/법률/성폭력범죄의 처벌 등에 관한 특례법.json",
+            "target_git_path": "성폭력범죄의 처벌 등에 관한 특례법/법률/성폭력범죄의 처벌 등에 관한 특례법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5871,7 +6582,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0097",
             "reference_id": "law:성폭력범죄의처벌등에관한특례법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "성폭력범죄의 처벌 등에 관한 특례법/법률/성폭력범죄의 처벌 등에 관한 특례법.json"
+            "target_git_path_guess": "성폭력범죄의 처벌 등에 관한 특례법/법률/성폭력범죄의 처벌 등에 관한 특례법.json",
+            "target_git_path": "성폭력범죄의 처벌 등에 관한 특례법/법률/성폭력범죄의 처벌 등에 관한 특례법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5891,7 +6604,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0097",
             "reference_id": "law:양성평등기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "양성평등기본법/법률/양성평등기본법.json"
+            "target_git_path_guess": "양성평등기본법/법률/양성평등기본법.json",
+            "target_git_path": "양성평등기본법/법률/양성평등기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5911,7 +6626,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0097",
             "reference_id": "law:양성평등기본법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "양성평등기본법/법률/양성평등기본법.json"
+            "target_git_path_guess": "양성평등기본법/법률/양성평등기본법.json",
+            "target_git_path": "양성평등기본법/법률/양성평등기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5931,7 +6648,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0097",
             "reference_id": "law:공무원행동강령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 행동강령/법률/공무원 행동강령.json"
+            "target_git_path_guess": "공무원 행동강령/법률/공무원 행동강령.json",
+            "target_git_path": "공무원 행동강령/법률/공무원 행동강령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5951,7 +6670,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0097",
             "reference_id": "law:공무원행동강령#JO0013_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 행동강령/법률/공무원 행동강령.json"
+            "target_git_path_guess": "공무원 행동강령/법률/공무원 행동강령.json",
+            "target_git_path": "공무원 행동강령/법률/공무원 행동강령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -5994,7 +6715,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0099",
             "reference_id": "law:개인정보보호법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보보호법/법률/개인정보보호법.json"
+            "target_git_path_guess": "개인정보보호법/법률/개인정보보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -6014,7 +6737,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0099",
             "reference_id": "law:개인정보보호법#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보보호법/법률/개인정보보호법.json"
+            "target_git_path_guess": "개인정보보호법/법률/개인정보보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -6034,7 +6759,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0099",
             "reference_id": "law:개인정보보호법#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보보호법/법률/개인정보보호법.json"
+            "target_git_path_guess": "개인정보보호법/법률/개인정보보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -6054,7 +6781,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0099",
             "reference_id": "law:개인정보보호법#JO0024_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보보호법/법률/개인정보보호법.json"
+            "target_git_path_guess": "개인정보보호법/법률/개인정보보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -6091,7 +6820,12 @@
             "target_unit": "BYL0010",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0010",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표10_고충심사위원회의 구성(제100조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -6111,7 +6845,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0100",
             "reference_id": "law:의료법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "의료법/법률/의료법.json"
+            "target_git_path_guess": "의료법/법률/의료법.json",
+            "target_git_path": "의료법/법률/의료법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -6148,7 +6884,12 @@
             "target_unit": "BYL0011",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BYL0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별표/별표11_고충실무위원회의 구성(제101조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6185,7 +6926,12 @@
             "target_unit": "BJ0013",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지13_고충심사청구서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6224,7 +6970,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0103",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0102",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -6249,7 +6999,12 @@
             "target_unit": "BJ0014",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0014",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지14_사실조사보고서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6281,7 +7036,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0104",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0100",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -6306,7 +7065,12 @@
             "target_unit": "BJ0015",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0015",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지15_고충심사결정서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6338,7 +7102,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0105",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0104",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -6358,7 +7126,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0105",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0104",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -6378,7 +7150,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0105",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0104",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6421,7 +7197,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0107",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0103",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -6441,7 +7221,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0107",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0104",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -6461,7 +7245,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0107",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0104",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -6481,7 +7269,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0107",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0104",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6518,7 +7310,12 @@
             "target_unit": "BJ0016",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0016",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지16_고충상담기록부.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6566,7 +7363,12 @@
             "target_unit": "BJ0017",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0017",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지17_고충처리부.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6598,7 +7400,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0111",
             "reference_id": "admrul:관세공무원상벌에관한훈령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세공무원 상벌에 관한 훈령/관세공무원 상벌에 관한 훈령.json"
+            "target_git_path_guess": "관세공무원 상벌에 관한 훈령/관세공무원 상벌에 관한 훈령.json",
+            "target_git_path": "관세공무원 상벌에 관한 훈령/관세공무원 상벌에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -6618,7 +7424,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0111",
             "reference_id": "admrul:관세공무원상벌에관한훈령#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관세공무원 상벌에 관한 훈령/관세공무원 상벌에 관한 훈령.json"
+            "target_git_path_guess": "관세공무원 상벌에 관한 훈령/관세공무원 상벌에 관한 훈령.json",
+            "target_git_path": "관세공무원 상벌에 관한 훈령/관세공무원 상벌에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6650,7 +7460,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0112",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0111",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -6670,7 +7484,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0112",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0111",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -6690,7 +7508,11 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0112",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#JO0111",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6795,7 +7617,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0119",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -6815,7 +7639,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0119",
             "reference_id": "law:공무원임용령#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -6840,7 +7666,12 @@
             "target_unit": "BJ0012",
             "reference_id": "admrul:세관공무원인사관리에관한훈령#BJ0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json"
+            "target_git_path_guess": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_path": "세관공무원 인사관리에 관한 훈령/세관공무원 인사관리에 관한 훈령.json",
+            "target_git_file_path": "세관공무원 인사관리에 관한 훈령/별지/별지12_임용심사위원회 의결서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -6883,7 +7714,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0121",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -6903,7 +7736,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0121",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
+            "target_git_path": "공무원임용령/법률/공무원임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -6921,9 +7756,11 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0121",
-            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
+            "reference_id": "law:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
+            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -6943,7 +7780,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0121",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json"
+            "target_git_path_guess": "공무원 징계령/법률/공무원 징계령.json",
+            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -6963,7 +7802,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0121",
             "reference_id": "law:전문경력관규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json"
+            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_git_path": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -7006,7 +7847,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0123",
             "reference_id": "law:전문경력관규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json"
+            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_git_path": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -7026,7 +7869,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0123",
             "reference_id": "law:전문경력관규정#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json"
+            "target_git_path_guess": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_git_path": "전문경력관 규정/법률/전문경력관 규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -7046,7 +7891,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0123",
             "reference_id": "law:공무원인사운영에관한특례규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 인사 운영에 관한 특례규정/법률/공무원 인사 운영에 관한 특례규정.json"
+            "target_git_path_guess": "공무원 인사 운영에 관한 특례규정/법률/공무원 인사 운영에 관한 특례규정.json",
+            "target_git_path": "공무원 인사 운영에 관한 특례규정/법률/공무원 인사 운영에 관한 특례규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -7066,7 +7913,9 @@
             "source_provision_id": "admrul:세관공무원인사관리에관한훈령#JO0123",
             "reference_id": "law:공무원인사운영에관한특례규정#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원 인사 운영에 관한 특례규정/법률/공무원 인사 운영에 관한 특례규정.json"
+            "target_git_path_guess": "공무원 인사 운영에 관한 특례규정/법률/공무원 인사 운영에 관한 특례규정.json",
+            "target_git_path": "공무원 인사 운영에 관한 특례규정/법률/공무원 인사 운영에 관한 특례규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
