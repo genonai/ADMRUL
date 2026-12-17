@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0001",
             "reference_id": "law:보조금관리에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
+            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0001",
             "reference_id": "law:보조금관리에관한법률#JO0026_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
+            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -130,7 +134,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0003",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -150,7 +158,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0003",
             "reference_id": "law:여신전문금융업법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "여신전문금융업법/법률/여신전문금융업법.json"
+            "target_git_path_guess": "여신전문금융업법/법률/여신전문금융업법.json",
+            "target_git_path": "여신전문금융업법/법률/여신전문금융업법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -182,7 +192,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0004",
             "reference_id": "law:개인정보보호법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json"
+            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -219,7 +231,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별표/별표4_내역사업 단계별 분류기준(제4조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -244,7 +261,12 @@
             "target_unit": "BYL0006",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BYL0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별표/별표6_내역사업 관리속성 구성(제4조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -340,9 +362,11 @@
             "target_url": "https://www.law.go.kr/법령/보조금법/제2조",
             "resolve_method": "text_supplement",
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0010",
-            "reference_id": "law:보조금법#JO0002",
+            "reference_id": "law:보조금관리에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금법/법률/보조금법.json"
+            "target_git_path_guess": "보조금법/법률/보조금법.json",
+            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -379,7 +403,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별지/별지1_보조사업 총괄표(제11조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -411,7 +440,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0012",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0014_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -431,7 +464,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0012",
             "reference_id": "law:근로기준법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "근로기준법/법률/근로기준법.json"
+            "target_git_path_guess": "근로기준법/법률/근로기준법.json",
+            "target_git_path": "근로기준법/법률/근로기준법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -451,7 +486,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0012",
             "reference_id": "law:근로기준법#JO0043_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "근로기준법/법률/근로기준법.json"
+            "target_git_path_guess": "근로기준법/법률/근로기준법.json",
+            "target_git_path": "근로기준법/법률/근로기준법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -505,7 +542,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0014_02",
             "reference_id": "law:사회보장기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json"
+            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json",
+            "target_git_path": "사회보장기본법/법률/사회보장기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -525,7 +564,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0014_02",
             "reference_id": "law:사회보장기본법#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json"
+            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json",
+            "target_git_path": "사회보장기본법/법률/사회보장기본법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -557,7 +598,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0014_03",
             "reference_id": "law:사회보장기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json"
+            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json",
+            "target_git_path": "사회보장기본법/법률/사회보장기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -577,7 +620,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0014_03",
             "reference_id": "law:사회보장기본법#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json"
+            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json",
+            "target_git_path": "사회보장기본법/법률/사회보장기본법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -631,7 +676,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0017",
             "reference_id": "admrul:국고보조금통합관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json"
+            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_git_path": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -656,7 +705,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별지/별지2_교부조건통지서(제17조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -688,7 +742,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0018",
             "reference_id": "law:지방재정법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
+            "target_git_path": "지방재정법/법률/지방재정법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -736,7 +792,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별표/별표3_보조사업비 카드 사용제한 업종(제17조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -761,7 +822,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별표/별표3_보조사업비 카드 사용제한 업종(제17조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -804,7 +870,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0021",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -841,7 +911,12 @@
             "target_unit": "BJ0005",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BJ0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별지/별지5_보조사업 실태점검계획서(제33조 제3항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -873,7 +948,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0021_03",
             "reference_id": "law:중소기업제품구매촉진및판로지원에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "중소기업제품 구매촉진 및 판로지원에 관한 법률/법률/중소기업제품 구매촉진 및 판로지원에 관한 법률.json"
+            "target_git_path_guess": "중소기업제품 구매촉진 및 판로지원에 관한 법률/법률/중소기업제품 구매촉진 및 판로지원에 관한 법률.json",
+            "target_git_path": "중소기업제품 구매촉진 및 판로지원에 관한 법률/법률/중소기업제품 구매촉진 및 판로지원에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -893,7 +970,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0021_03",
             "reference_id": "law:중소기업제품구매촉진및판로지원에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "중소기업제품 구매촉진 및 판로지원에 관한 법률/법률/중소기업제품 구매촉진 및 판로지원에 관한 법률.json"
+            "target_git_path_guess": "중소기업제품 구매촉진 및 판로지원에 관한 법률/법률/중소기업제품 구매촉진 및 판로지원에 관한 법률.json",
+            "target_git_path": "중소기업제품 구매촉진 및 판로지원에 관한 법률/법률/중소기업제품 구매촉진 및 판로지원에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -925,7 +1004,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "law:전자조달의이용및촉진에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자조달의 이용 및 촉진에 관한 법률/법률/전자조달의 이용 및 촉진에 관한 법률.json"
+            "target_git_path_guess": "전자조달의 이용 및 촉진에 관한 법률/법률/전자조달의 이용 및 촉진에 관한 법률.json",
+            "target_git_path": "전자조달의 이용 및 촉진에 관한 법률/법률/전자조달의 이용 및 촉진에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -945,7 +1026,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "law:전자조달의이용및촉진에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자조달의 이용 및 촉진에 관한 법률/법률/전자조달의 이용 및 촉진에 관한 법률.json"
+            "target_git_path_guess": "전자조달의 이용 및 촉진에 관한 법률/법률/전자조달의 이용 및 촉진에 관한 법률.json",
+            "target_git_path": "전자조달의 이용 및 촉진에 관한 법률/법률/전자조달의 이용 및 촉진에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -965,7 +1048,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "law:건설산업기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "건설산업기본법/법률/건설산업기본법.json"
+            "target_git_path_guess": "건설산업기본법/법률/건설산업기본법.json",
+            "target_git_path": "건설산업기본법/법률/건설산업기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -985,7 +1070,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "law:건설산업기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "건설산업기본법/법률/건설산업기본법.json"
+            "target_git_path_guess": "건설산업기본법/법률/건설산업기본법.json",
+            "target_git_path": "건설산업기본법/법률/건설산업기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1005,7 +1092,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "law:건설산업기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "건설산업기본법/법률/건설산업기본법.json"
+            "target_git_path_guess": "건설산업기본법/법률/건설산업기본법.json",
+            "target_git_path": "건설산업기본법/법률/건설산업기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1025,7 +1114,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
+            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1045,7 +1136,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "law:공직자의이해충돌방지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
+            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1065,7 +1158,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "law:국가를당사자로하는계약에관한법률시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/시행령/국가를 당사자로 하는 계약에 관한 법률 시행령.json"
+            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/시행령/국가를 당사자로 하는 계약에 관한 법률 시행령.json",
+            "target_git_path": "국가를 당사자로 하는 계약에 관한 법률/시행령/국가를 당사자로 하는 계약에 관한 법률 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1085,7 +1180,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0035",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1105,7 +1204,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0036",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1137,7 +1240,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022_02",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1157,7 +1264,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022_02",
             "reference_id": "law:국가를당사자로하는계약에관한법률#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json"
+            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json",
+            "target_git_path": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1177,7 +1286,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022_02",
             "reference_id": "law:국가를당사자로하는계약에관한법률시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/시행령/국가를 당사자로 하는 계약에 관한 법률 시행령.json"
+            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/시행령/국가를 당사자로 하는 계약에 관한 법률 시행령.json",
+            "target_git_path": "국가를 당사자로 하는 계약에 관한 법률/시행령/국가를 당사자로 하는 계약에 관한 법률 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1197,7 +1308,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022_02",
             "reference_id": "law:국가를당사자로하는계약에관한법률시행령#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/시행령/국가를 당사자로 하는 계약에 관한 법률 시행령.json"
+            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/시행령/국가를 당사자로 하는 계약에 관한 법률 시행령.json",
+            "target_git_path": "국가를 당사자로 하는 계약에 관한 법률/시행령/국가를 당사자로 하는 계약에 관한 법률 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1229,7 +1342,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0023",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0022",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1283,7 +1400,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1315,7 +1436,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025_02",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1335,7 +1460,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025_02",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1355,7 +1484,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025_02",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1375,7 +1508,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025_02",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1395,7 +1532,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025_02",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1438,7 +1579,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0026_02",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0020",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1458,7 +1603,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0026_02",
             "reference_id": "law:민법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json"
+            "target_git_path_guess": "민법/법률/민법.json",
+            "target_git_path": "민법/법률/민법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1478,7 +1625,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0026_02",
             "reference_id": "law:민법#JO0379",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json"
+            "target_git_path_guess": "민법/법률/민법.json",
+            "target_git_path": "민법/법률/민법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1510,7 +1659,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0027",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0026_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1542,7 +1695,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0028",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1562,7 +1719,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0028",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1582,7 +1743,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0028",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0026",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1602,7 +1767,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0028",
             "reference_id": "admrul:국고보조금통합관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json"
+            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_git_path": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1622,7 +1791,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0028",
             "reference_id": "admrul:보조사업실적보고서및정산보고서작성지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "보조사업 실적보고서 및 정산보고서 작성지침/보조사업 실적보고서 및 정산보고서 작성지침.json"
+            "target_git_path_guess": "보조사업 실적보고서 및 정산보고서 작성지침/보조사업 실적보고서 및 정산보고서 작성지침.json",
+            "target_git_path": "보조사업 실적보고서 및 정산보고서 작성지침/보조사업 실적보고서 및 정산보고서 작성지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1654,7 +1827,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0029",
             "reference_id": "law:공공기관의운영에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json"
+            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
+            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1674,7 +1849,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0029",
             "reference_id": "law:공공기관의운영에관한법률#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json"
+            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
+            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1694,7 +1871,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0029",
             "reference_id": "law:지방공기업법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json"
+            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json",
+            "target_git_path": "지방공기업법/법률/지방공기업법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1714,7 +1893,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0029",
             "reference_id": "law:지방공기업법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json"
+            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json",
+            "target_git_path": "지방공기업법/법률/지방공기업법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1734,7 +1915,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0029",
             "reference_id": "law:지방공기업법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json"
+            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json",
+            "target_git_path": "지방공기업법/법률/지방공기업법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1754,7 +1937,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0029",
             "reference_id": "admrul:국고보조금통합관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json"
+            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_git_path": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1774,7 +1961,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0029",
             "reference_id": "admrul:보조사업정산보고서검증지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "보조사업 정산보고서 검증지침/보조사업 정산보고서 검증지침.json"
+            "target_git_path_guess": "보조사업 정산보고서 검증지침/보조사업 정산보고서 검증지침.json",
+            "target_git_path": "보조사업 정산보고서 검증지침/보조사업 정산보고서 검증지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1806,7 +1997,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0030",
             "reference_id": "admrul:국고보조금통합관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json"
+            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_git_path": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1826,7 +2021,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0030",
             "reference_id": "admrul:보조사업실적보고서및정산보고서작성지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "보조사업 실적보고서 및 정산보고서 작성지침/보조사업 실적보고서 및 정산보고서 작성지침.json"
+            "target_git_path_guess": "보조사업 실적보고서 및 정산보고서 작성지침/보조사업 실적보고서 및 정산보고서 작성지침.json",
+            "target_git_path": "보조사업 실적보고서 및 정산보고서 작성지침/보조사업 실적보고서 및 정산보고서 작성지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1846,7 +2045,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0030",
             "reference_id": "admrul:보조사업정산보고서검증지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "보조사업 정산보고서 검증지침/보조사업 정산보고서 검증지침.json"
+            "target_git_path_guess": "보조사업 정산보고서 검증지침/보조사업 정산보고서 검증지침.json",
+            "target_git_path": "보조사업 정산보고서 검증지침/보조사업 정산보고서 검증지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1878,7 +2081,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0031",
             "reference_id": "admrul:보조사업자회계감사세부기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "보조사업자 회계감사 세부기준/보조사업자 회계감사 세부기준.json"
+            "target_git_path_guess": "보조사업자 회계감사 세부기준/보조사업자 회계감사 세부기준.json",
+            "target_git_path": "보조사업자 회계감사 세부기준/보조사업자 회계감사 세부기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1921,7 +2128,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0033",
             "reference_id": "law:형사소송법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "형사소송법/법률/형사소송법.json"
+            "target_git_path_guess": "형사소송법/법률/형사소송법.json",
+            "target_git_path": "형사소송법/법률/형사소송법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1941,7 +2150,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0033",
             "reference_id": "law:형사소송법#JO0234",
             "target_repo": "LAW",
-            "target_git_path_guess": "형사소송법/법률/형사소송법.json"
+            "target_git_path_guess": "형사소송법/법률/형사소송법.json",
+            "target_git_path": "형사소송법/법률/형사소송법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1973,7 +2184,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0034",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0033",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1998,7 +2213,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별지/별지4_보조비목별 이월명세서(제25조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2030,7 +2250,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0035",
             "reference_id": "admrul:국고보조금통합관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json"
+            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_git_path": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -2050,7 +2274,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0035",
             "reference_id": "admrul:국고보조금통합관리지침#JO0045_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json"
+            "target_git_path_guess": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_git_path": "국고보조금 통합관리지침/국고보조금 통합관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2087,7 +2315,12 @@
             "target_unit": "BJ0012",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BJ0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별지/별지12_보조금부정수급자 명단공표 심의요청서(제44조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2119,7 +2352,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0036",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0045",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2151,7 +2388,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0037",
             "reference_id": "law:국고금관리법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금관리법/시행규칙/국고금관리법 시행규칙.json"
+            "target_git_path_guess": "국고금관리법/시행규칙/국고금관리법 시행규칙.json",
+            "target_git_path": "국고금 관리법/시행규칙/국고금 관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -2174,9 +2413,12 @@
             "resolve_method": "html",
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0037",
             "target_unit": "BJ0005",
-            "reference_id": "law:국고금관리법시행규칙#BJ0005",
+            "reference_id": "law:국고금관리법시행규칙#FORM0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금관리법/시행규칙/국고금관리법 시행규칙.json"
+            "target_git_path_guess": "국고금관리법/시행규칙/국고금관리법 시행규칙.json",
+            "target_git_path": "국고금 관리법/시행규칙/국고금 관리법 시행규칙.json",
+            "target_git_file_path": "국고금 관리법/시행규칙/서식/서식5_납입고지서.hwp",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2208,7 +2450,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0038",
             "reference_id": "law:국세기본법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국세기본법/시행규칙/국세기본법 시행규칙.json"
+            "target_git_path_guess": "국세기본법/시행규칙/국세기본법 시행규칙.json",
+            "target_git_path": "국세기본법/시행규칙/국세기본법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2228,7 +2472,9 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0038",
             "reference_id": "law:국세기본법시행규칙#JO0019_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국세기본법/시행규칙/국세기본법 시행규칙.json"
+            "target_git_path_guess": "국세기본법/시행규칙/국세기본법 시행규칙.json",
+            "target_git_path": "국세기본법/시행규칙/국세기본법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2271,7 +2517,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0040",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0039",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2308,7 +2558,12 @@
             "target_unit": "BJ0008",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BJ0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별지/별지8_포상금 지급신청서(제41조 제1항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2389,7 +2644,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별지/별지9_중요재산 현황(제45조 제1항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2437,7 +2697,12 @@
             "target_unit": "BJ0010",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BJ0010",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별지/별지10_보조금이 지원된 부동산 증명서(제47조 제2항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2462,7 +2727,12 @@
             "target_unit": "BJ0011",
             "reference_id": "admrul:기후에너지환경부국고보조금운영관리지침#BJ0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json"
+            "target_git_path_guess": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_path": "기후에너지환경부 국고보조금 운영관리지침/기후에너지환경부 국고보조금 운영관리지침.json",
+            "target_git_file_path": "기후에너지환경부 국고보조금 운영관리지침/별지/별지11_부기등기 말소 대상 부동산 증명서(제47조 제3항 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2494,7 +2764,11 @@
             "source_provision_id": "admrul:기후에너지환경부국고보조금운영관리지침#JO0048",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
