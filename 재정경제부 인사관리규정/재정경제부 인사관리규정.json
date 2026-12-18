@@ -1,25 +1,25 @@
 {
   "law_id": "40882",
-  "mst": "2100000274742",
+  "mst": "2100000289746",
   "law_name": "재정경제부 인사관리규정",
   "law_abbr": "",
   "law_type": "훈령",
   "doc_target": "admrul",
   "doc_kind": "행정규칙",
   "adm_uid": "admrul:40882",
-  "promulgation_no": "137",
-  "promulgation_date": "20260213",
-  "enforcement_date": "20260213",
-  "revision_date": "20260213",
+  "promulgation_no": "180",
+  "promulgation_date": "20261218",
+  "enforcement_date": "20261218",
+  "revision_date": "20261218",
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
     "현행여부": "Y",
     "담당부서기관명": "재정경제부(인사과)",
-    "담당자명": "정의론",
+    "담당자명": "김도훈",
     "행정규칙종류코드": "B0001",
     "행정규칙명": "재정경제부 인사관리규정",
-    "발령일자": "20260213",
+    "발령일자": "20261218",
     "행정규칙종류": "훈령",
     "제개정구분코드": "200403",
     "조문형식여부": "Y",
@@ -27,16 +27,16 @@
     "전화번호": "044-215-2251",
     "제개정구분명": "일부개정",
     "소관부처코드": "1053000",
-    "생성일자": "20260219",
+    "생성일자": "20261218",
     "행정규칙ID": "40882",
-    "시행일자": "20260213",
-    "담당부서기관코드": "1053015",
-    "발령번호": "137",
-    "행정규칙일련번호": "2100000274742",
+    "시행일자": "20261218",
+    "담당부서기관코드": "1053000",
+    "발령번호": "180",
+    "행정규칙일련번호": "2100000289746",
     "상위부처명": "재정경제부"
   },
   "amendment_text": "",
-  "revision_reason": "◇ 제ㆍ개정 이유\nㅇ 직제 개정에 따른 실ㆍ국 단위 변화와 명칭 변경 사항 등 반영\nㅇ 상위규정 개정에 따른 조문 현행화\n\n◇ 주요내용\n가. 조직개편에 따른 직제 개정(’26.1.2.시행) 사항을 인사관리규정에 반영\n나. 공무원 징계령, 공무원 임용령 등 상위 규정에 맞추어 현행화",
+  "revision_reason": "◇ 제ㆍ개정 이유\nㅇ 개방형직위 변경 및 신설 사항 등 반영\n\n◇ 주요내용\n가. 개방형직위 변경 및 신설 사항 등 반영\n- 국장급 개방형 직위 목록 변경(국유재산정책관→조달계약정책관)\n- 과장급 개방형 직위 목록 추가(공공윤리정책과장)",
   "body": {
     "format": "articles",
     "article_count": 28,
@@ -67,9 +67,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0001",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
-            "target_git_path": "국가공무원법/법률/국가공무원법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
           },
           {
             "relation_type": "citation",
@@ -89,9 +87,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0001",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -115,7 +111,28 @@
         "chapter_path": "제1장 총칙",
         "content": "제3조(임용권의 위임) 임용권의 위임에 관한 사항은 「재정경제부와 그 소속기관 위임전결규정」에 의한다.",
         "enforcement_date": "",
-        "relations": [],
+        "relations": [
+          {
+            "relation_type": "citation",
+            "delegation_type": null,
+            "target_category": "행정규칙",
+            "source_article_no": "제3조",
+            "source_clause": "제3조",
+            "link_text": "「재정경제부와 그 소속기관 위임전결규정」",
+            "line_text": "",
+            "target_law_name": "재정경제부와 그 소속기관 위임전결규정",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "source_admrul_seq": "40882",
+            "target_url": "https://www.law.go.kr/행정규칙/재정경제부와 그 소속기관 위임전결규정",
+            "resolve_method": "html",
+            "source_provision_id": "admrul:재정경제부인사관리규정#JO0003",
+            "reference_id": "admrul:재정경제부와그소속기관위임전결규정#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "재정경제부와 그 소속기관 위임전결규정/재정경제부와 그 소속기관 위임전결규정.json"
+          }
+        ],
         "images": [],
         "provision_id": "admrul:재정경제부인사관리규정#JO0003"
       },
@@ -178,11 +195,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0007",
             "reference_id": "admrul:재정경제부인사관리규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_git_path": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json"
           }
         ],
         "images": [],
@@ -225,11 +238,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0009",
             "reference_id": "admrul:재정경제부인사관리규정#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_git_path": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json"
           }
         ],
         "images": [],
@@ -261,11 +270,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0010",
             "reference_id": "admrul:재정경제부인사관리규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_git_path": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json"
           }
         ],
         "images": [],
@@ -317,11 +322,9 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
-            "reference_id": "law:공무원성과평가등에관한규정#DOC",
+            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원성과평가 등에 관한 규정/공무원성과평가 등에 관한 규정.json",
-            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원성과평가 등에 관한 규정/공무원성과평가 등에 관한 규정.json"
           },
           {
             "relation_type": "citation",
@@ -339,11 +342,9 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원성과평가 등에 관한 규정/제18조",
             "resolve_method": "html",
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
-            "reference_id": "law:공무원성과평가등에관한규정#JO0018",
+            "reference_id": "admrul:공무원성과평가등에관한규정#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원성과평가 등에 관한 규정/공무원성과평가 등에 관한 규정.json",
-            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원성과평가 등에 관한 규정/공무원성과평가 등에 관한 규정.json"
           },
           {
             "relation_type": "citation",
@@ -363,9 +364,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -385,9 +384,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           },
           {
             "relation_type": "citation",
@@ -407,9 +404,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원징계령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           },
           {
             "relation_type": "citation",
@@ -429,9 +424,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원징계령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           },
           {
             "relation_type": "citation",
@@ -451,9 +444,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원징계령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           },
           {
             "relation_type": "citation",
@@ -473,9 +464,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -495,9 +484,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원임용령#JO0035_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -557,9 +544,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원고충처리규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
           },
           {
             "relation_type": "citation",
@@ -579,9 +564,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원고충처리규정#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
           },
           {
             "relation_type": "citation",
@@ -601,9 +584,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원고충처리규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
           },
           {
             "relation_type": "citation",
@@ -623,9 +604,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -645,9 +624,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원임용령#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -667,9 +644,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -689,9 +664,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0013",
             "reference_id": "law:공무원임용령#JO0043_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -734,11 +707,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0015",
             "reference_id": "admrul:재정경제부인사관리규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_git_path": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json"
           }
         ],
         "images": [],
@@ -803,9 +772,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0019",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -825,9 +792,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0019",
             "reference_id": "law:공무원임용령#JO0035_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -859,11 +824,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0020",
             "reference_id": "admrul:재정경제부인사관리규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_git_path": "재정경제부 인사관리규정/재정경제부 인사관리규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "재정경제부 인사관리규정/재정경제부 인사관리규정.json"
           }
         ],
         "images": [],
@@ -917,9 +878,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0023",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
-            "target_git_path": "국가공무원법/법률/국가공무원법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
           },
           {
             "relation_type": "citation",
@@ -939,9 +898,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0023",
             "reference_id": "law:국가공무원법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
-            "target_git_path": "국가공무원법/법률/국가공무원법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
           },
           {
             "relation_type": "citation",
@@ -961,9 +918,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0023",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -983,9 +938,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0023",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -1017,9 +970,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0024",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -1039,9 +990,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0024",
             "reference_id": "law:공무원임용령#JO0043_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -1073,9 +1022,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0025",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -1095,9 +1042,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0025",
             "reference_id": "law:공무원임용령#JO0043_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -1108,7 +1053,7 @@
         "article_title": "개방형직위에 대한 특례",
         "chapter": "제6장 보직관리",
         "chapter_path": "제6장 보직관리",
-        "content": "제25조의2 (개방형직위에 대한 특례) ① 「재정경제부와 그 소속기관 직제」 제29조에서 \"재정경제부령으로 정하는 개방형직위\"란 감사관, 거시경제심의관 및 국유재산정책관을 말한다.② 「행정기관의 조직과 정원에 관한 통칙」 제24조제5항에 따라 홍보담당관, 정보화담당관, 국유재산조정과장, 외환제도과장, 금융협력과장은 임기제공무원으로 보할 수 있다.",
+        "content": "제25조의2 (개방형직위에 대한 특례) ① 「재정경제부와 그 소속기관 직제」 제29조에서 \"재정경제부령으로 정하는 개방형직위\"란 감사관, 거시경제심의관 및 조달계약정책관을 말한다.② 「행정기관의 조직과 정원에 관한 통칙」 제24조제5항에 따라 홍보담당관, 정보화담당관, 국유재산조정과장, 외환제도과장, 금융협력과장, 공공윤리정책과장은 임기제공무원으로 보할 수 있다.",
         "enforcement_date": "",
         "relations": [
           {
@@ -1169,9 +1114,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0025_02",
             "reference_id": "law:행정기관의조직과정원에관한통칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "행정기관의 조직과 정원에 관한 통칙/법률/행정기관의 조직과 정원에 관한 통칙.json",
-            "target_git_path": "행정기관의 조직과 정원에 관한 통칙/법률/행정기관의 조직과 정원에 관한 통칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "행정기관의 조직과 정원에 관한 통칙/법률/행정기관의 조직과 정원에 관한 통칙.json"
           },
           {
             "relation_type": "citation",
@@ -1191,9 +1134,7 @@
             "source_provision_id": "admrul:재정경제부인사관리규정#JO0025_02",
             "reference_id": "law:행정기관의조직과정원에관한통칙#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "행정기관의 조직과 정원에 관한 통칙/법률/행정기관의 조직과 정원에 관한 통칙.json",
-            "target_git_path": "행정기관의 조직과 정원에 관한 통칙/법률/행정기관의 조직과 정원에 관한 통칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "행정기관의 조직과 정원에 관한 통칙/법률/행정기관의 조직과 정원에 관한 통칙.json"
           }
         ],
         "images": [],
@@ -1230,10 +1171,10 @@
       "content": "부칙 <제124호,2012. 9. 28.>제1조 (시행일) 본 규정은 공포 즉시 시행한다.제2조 (기타) 본 규정에서 정하고 있는 것 이외에 인사관리를 위하여 필요한 사항은 인사관련규정에 근거하여 인사위원회의 의결을 거쳐 위원장이 정한다.제3조 (다른 훈령의 폐지) 기획재정부 인사위원회 운영규정(기획재정부 훈령 제67호 2010. 3. 17.)은 폐지한다.",
       "provision_id": "admrul:재정경제부인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000274742",
+      "source_mst": "2100000289746",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260213"
+      "version_enforcement_date": "20261218"
     },
     {
       "promulgation_date": "20121106",
@@ -1241,10 +1182,10 @@
       "content": "부칙 <제128호,2012. 11. 6.>본 규정은 공포 즉시 시행한다.",
       "provision_id": "admrul:재정경제부인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000274742",
+      "source_mst": "2100000289746",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260213"
+      "version_enforcement_date": "20261218"
     },
     {
       "promulgation_date": "20130502",
@@ -1252,10 +1193,10 @@
       "content": "부칙 <제138호,2013. 5. 2.>본 규정은 공포 즉시 시행한다.",
       "provision_id": "admrul:재정경제부인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000274742",
+      "source_mst": "2100000289746",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260213"
+      "version_enforcement_date": "20261218"
     },
     {
       "promulgation_date": "20150915",
@@ -1263,48 +1204,59 @@
       "content": "부칙 <제239호,2015. 9. 15.>본 규정은 공포 즉시 시행한다.",
       "provision_id": "admrul:재정경제부인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000274742",
+      "source_mst": "2100000289746",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260213"
+      "version_enforcement_date": "20261218"
+    },
+    {
+      "promulgation_date": "20261218",
+      "promulgation_no": "180",
+      "content": "부칙 <제180호, 2026. 12. 18.>제1조(시행일) 이 훈령은 발령한 날부터 시행한다.제2조(개방형 직위에 관한 경과조치) 제25조의2의 개정에 따라 개방형 직위에서 제외되는 직위는 제25조의2의 개정규정에도 불구하고 해당 직위에 재직하는 공무원의 근무기간이 만료되는 날까지 개방형 직위를 유지하는 것으로 본다.",
+      "provision_id": "admrul:재정경제부인사관리규정#ADDENDUM",
+      "is_future": false,
+      "source_mst": "2100000289746",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261218"
     }
   ],
   "appendices": [],
   "attachments": [
     {
-      "name": "재정경제부 인사관리규정_개정안.hwp",
-      "url": "http://law.go.kr/flDownload.do?flSeq=161703909",
-      "filename": "재정경제부 인사관리규정_개정안.hwp",
+      "name": "재정경제부 인사관리규정(재정경제부훈령)(제180호).hwpx",
+      "url": "http://law.go.kr/flDownload.do?flSeq=172635177",
+      "filename": "재정경제부 인사관리규정(재정경제부훈령)(제180호).hwpx",
       "file_dir": "첨부파일",
-      "local_path": "첨부파일/재정경제부 인사관리규정_개정안.hwp",
+      "local_path": "첨부파일/재정경제부 인사관리규정(재정경제부훈령)(제180호).hwpx",
       "file_store_url": ""
     },
     {
-      "name": "재정경제부 인사관리규정_개정안.pdf",
-      "url": "http://law.go.kr/flDownload.do?flSeq=161703913",
-      "filename": "재정경제부 인사관리규정_개정안.pdf",
+      "name": "재정경제부 인사관리규정(재정경제부훈령)(제180호).pdf",
+      "url": "http://law.go.kr/flDownload.do?flSeq=172635181",
+      "filename": "재정경제부 인사관리규정(재정경제부훈령)(제180호).pdf",
       "file_dir": "첨부파일",
-      "local_path": "첨부파일/재정경제부 인사관리규정_개정안.pdf",
+      "local_path": "첨부파일/재정경제부 인사관리규정(재정경제부훈령)(제180호).pdf",
       "file_store_url": ""
     }
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 39,
+    "relations_total": 40,
     "by_category": {
       "법령": 32,
-      "행정규칙": 7
+      "행정규칙": 8
     },
     "by_relation_type": {
-      "citation": 34,
+      "citation": 35,
       "internal_ref": 5
     },
     "articles_total": 28,
-    "articles_with_relations": 12,
+    "articles_with_relations": 13,
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
-    "addenda_count": 4,
+    "addenda_count": 5,
     "appendices_count": 0,
     "attachments_count": 2
   },
