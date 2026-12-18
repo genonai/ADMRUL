@@ -2060,13 +2060,30 @@
             "target_url": "https://www.law.go.kr/행정규칙/절충교역 지침",
             "resolve_method": "html",
             "source_provision_id": "admrul:국제경쟁력강화지원사업운영규정#JO0042",
-            "reference_id": "admrul:절충교역지침#DOC",
+            "reference_id": "admrul:절충교역지침:admrul_95667#DOC",
             "target_repo": "ADMRUL",
             "target_git_path_guess": "절충교역 지침/절충교역 지침.json",
-            "target_git_path": "절충교역 지침/절충교역 지침.json",
+            "target_git_path": "절충교역 지침/admrul_95667/절충교역 지침.json",
             "target_source_repository": "ADMRUL",
             "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_doc_kind": "행정규칙",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "절충교역 지침/admrul_37311/절충교역 지침.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:절충교역지침:admrul_37311#DOC",
+                "is_current": true,
+                "enforcement_date": "20260210"
+              },
+              {
+                "git_path": "절충교역 지침/admrul_95667/절충교역 지침.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:절충교역지침:admrul_95667#DOC",
+                "is_current": true,
+                "enforcement_date": "20261217"
+              }
+            ]
           },
           {
             "relation_type": "citation",
