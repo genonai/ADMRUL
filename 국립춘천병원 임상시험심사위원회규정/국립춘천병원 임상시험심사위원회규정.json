@@ -50,7 +50,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:국립춘천병원임상시험심사위원회규정#JO0001"
+        "provision_id": "admrul:국립춘천병원임상시험심사위원회규정#JO0001",
+        "scheduled": [
+          {
+            "enforcement_date": "20261224",
+            "change": "개정",
+            "content": "제1조(목적) 이 규정은 「생명윤리 및 안전에 관한 법률」 제10조1항에 따라 국립춘천병원에서 수행하는 인간 대상 및 인체유래물 또는 유전자 등의 연구에 대한 윤리적, 과학적 타당성을 심사하여 피험자를 보호하고 연구의 질적 향상을 기하기 위한 사항을 정함을 목적으로 한다."
+          }
+        ]
       },
       {
         "article_no": "제2조",
@@ -200,7 +207,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:국립춘천병원임상시험심사위원회규정#JO0005"
+        "provision_id": "admrul:국립춘천병원임상시험심사위원회규정#JO0005",
+        "scheduled": [
+          {
+            "enforcement_date": "20261224",
+            "change": "개정",
+            "content": "제5조(구성) ① 위원회 위원장 1명을 포함하여 5명 이상의 위원으로 구성하되, 임상시험의 윤리적, 과학적, 의학적 측면을 검토, 평가 할 수 있는 경험과 자격을 갖추어야하며, 하나의 성(性)만으로 구성할 수 없다. 위원은 다음의 자 중에서 병원장이 위촉한다.1. 임상의학에 관한 전문지식이 있는 자2. 임상약리학 또는 약리학에 관한 전문지식이 있는 자3. 역학 또는 의학통계학에 관한 전문지식이 있는 자4. 간호학 또는 의공학에 관한 전문지식이 있는 자5. 제1호 내지 제4호에 해당하지 아니하는 변호사 또는 종교인6. 제1호 내지 제4호에 해당하지 아니하는 병원 기관과 관계없는 자② 제1항의 규정에 의한 위원의 임기는 2년으로 하되, 연임할 수 있다."
+          }
+        ]
       },
       {
         "article_no": "제6조",
@@ -288,7 +302,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:국립춘천병원임상시험심사위원회규정#JO0013"
+        "provision_id": "admrul:국립춘천병원임상시험심사위원회규정#JO0013",
+        "scheduled": [
+          {
+            "enforcement_date": "20261224",
+            "change": "개정",
+            "content": "제13조(기능 및 업무) ① 위원회는 「생명윤리 및 안전에 관한 법률」제10조3항에 따라 다음 각 호의 업무를 수행한다.1. 연구계획서의 윤리적ㆍ과학적 타당성2. 연구대상자등으로부터 적법한 절차에 따라 동의(서면동의 면제 포함)를 받았는지 여부3. 연구대상자등의 안전에 관한 사항4. 연구대상자등의 개인정보 보호 대책5. 그 밖에 기관에서의 생명윤리 및 안전에 관한 사항② 제1항에 따른 심의 및 보고의 구체적 대상은 다음 각호와 같다.1. 신규심의2. 재심의3. 변경심의4. 지속심의5. 종료보고 및 결과보고 심의6. 중대한 이상반응 보고7. 연구계획서 미준수8. 예상치 못한 문제9. 승인된 연구의 중지 또는 보류10. 연구대상자의 동의11. 서면동의 면제12. 취약한 연구대상자를 포함하는 연구13. 연구대상자의 보호 등14. 연구책임자의 자격 적격 여부③ 위원회는 수행 중인 연구의 진행과정 및 결과에 대한 조사ㆍ감독을 수행한다.④ 위원회는 생명윤리 및 안전을 위하여 다음 각 호의 활동을 수행한다.1. 병원 내 연구 기반의 조성 및 지원에 관한 사항2. 기타 임상시험 등 연구 수행에 관하여 위원회가 필요하다고 인정하는 사항"
+          }
+        ]
       },
       {
         "article_no": "제14조",
@@ -683,6 +704,18 @@
       "source_version_uid": "",
       "source_revision_type": "전부개정",
       "version_enforcement_date": "20161115"
+    },
+    {
+      "promulgation_date": "20261203",
+      "promulgation_no": "392",
+      "content": "부칙 <제392호, 2026. 12. 3.>이 예규는 2026년 12월 24일부터 시행한다.",
+      "provision_id": "admrul:국립춘천병원임상시험심사위원회규정#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000289490",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261224",
+      "enforcement_date": "20261224"
     }
   ],
   "appendices": [
@@ -1757,8 +1790,10 @@
   "addendum_provision_id": "admrul:국립춘천병원임상시험심사위원회규정#ADDENDUM",
   "amendment_provision_id": "admrul:국립춘천병원임상시험심사위원회규정#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261224"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "국립춘천병원 임상시험심사위원회규정/국립춘천병원 임상시험심사위원회규정.json"
 }
