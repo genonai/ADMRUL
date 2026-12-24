@@ -1,16 +1,16 @@
 {
   "law_id": "33792",
-  "mst": "2100000260108",
+  "mst": "2100000290930",
   "law_name": "기상요소별 관측방법",
   "law_abbr": "",
   "law_type": "고시",
   "doc_target": "admrul",
   "doc_kind": "행정규칙",
   "adm_uid": "admrul:33792",
-  "promulgation_no": "2025-12",
-  "promulgation_date": "20250609",
-  "enforcement_date": "20250609",
-  "revision_date": "20250609",
+  "promulgation_no": "2026-8",
+  "promulgation_date": "20261224",
+  "enforcement_date": "20261224",
+  "revision_date": "20261224",
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
@@ -19,7 +19,7 @@
     "담당자명": "이진하",
     "행정규칙종류코드": "B0003",
     "행정규칙명": "기상요소별 관측방법",
-    "발령일자": "20250609",
+    "발령일자": "20261224",
     "행정규칙종류": "고시",
     "제개정구분코드": "200403",
     "조문형식여부": "Y",
@@ -27,16 +27,16 @@
     "전화번호": "042-481-7337",
     "제개정구분명": "일부개정",
     "소관부처코드": "1360000",
-    "생성일자": "20250611",
+    "생성일자": "20261230",
     "행정규칙ID": "33792",
-    "시행일자": "20250609",
+    "시행일자": "20261224",
     "담당부서기관코드": "1360561",
-    "발령번호": "2025-12",
-    "행정규칙일련번호": "2100000260108",
+    "발령번호": "2026-8",
+    "행정규칙일련번호": "2100000290930",
     "상위부처명": "기상청"
   },
-  "amendment_text": "",
-  "revision_reason": "◇ 제ㆍ개정 이유\n- 행정규칙 속 어려운 용어를 쉬운 용어로 정비하는 한편, 현행 훈령의 재검토기한이 도래함에 따라 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 그 기한을 연장하려는 것임.\n\n◇ 주요내용\n가. 어려운 용어 정비(안 제2조)\n나. 재검토기한 연장(안 제3조)",
+  "amendment_text": "⊙기상청고시 제2026-8호\n기상요소별 관측방법 일부를 다음과 같이 개정한다.\n2026년 12월 24일\n기상청장\n기상요소별 관측방법 일부개정고시\n기상요소별 관측방법 일부를 다음과 같이 개정한다.\n제2조제1호 중 \"시정\"을 \"시정, 적설, 운고(구름의 높이), 운량(구름의 양)\"으로 하고, 같은 조 제2호를 삭제하며, 같은 조 제3호를 다음과 같이 한다.\n3. 제1호를 제외한 기상요소는 눈(目)으로 관측\n부칙\n이 고시는 발령한 날부터 시행한다.",
+  "revision_reason": "◇ 제ㆍ개정 이유\n- 전세계적 운형 관측지점의 축소 및 운형 관측자료의 활용성 저하 추세에 따라 관측 요소에서 운형을 제외하고, 관측 요소 중 적설, 운고, 운량의 관측방법을 자동관측 또는 눈(目)으로 관측에서 자동관측으로 변경하여 기상관측업무의 효율성을 도모하려는 것임.\n\n◇ 주요내용\n가. 눈으로 관측하는 기상요소의 정비(안 제2조)",
   "body": {
     "format": "articles",
     "article_count": 3,
@@ -67,9 +67,7 @@
             "source_provision_id": "admrul:기상요소별관측방법#JO0001",
             "reference_id": "law:기상관측표준화법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상관측표준화법/법률/기상관측표준화법.json",
-            "target_git_path": "기상관측표준화법/법률/기상관측표준화법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상관측표준화법/법률/기상관측표준화법.json"
           },
           {
             "relation_type": "citation",
@@ -89,9 +87,7 @@
             "source_provision_id": "admrul:기상요소별관측방법#JO0001",
             "reference_id": "law:기상관측표준화법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상관측표준화법/법률/기상관측표준화법.json",
-            "target_git_path": "기상관측표준화법/법률/기상관측표준화법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상관측표준화법/법률/기상관측표준화법.json"
           }
         ],
         "images": [],
@@ -102,7 +98,7 @@
         "article_title": "기상요소별 관측방법",
         "chapter": "",
         "chapter_path": "",
-        "content": "제2조(기상요소별 관측방법) 기상요소별 관측방법은 다음 각 호와 같다. <개정 2017. 10. 19., 2022. 4. 26., 2025. 6. 9.>1. 기온, 풍향, 풍속, 강수량, 강수유무, 기압, 습도, 지면온도, 지중온도, 초상온도(지표에 접해 있는 풀 위의 온도), 일사, 일조, 시정은 자동관측하고, 증발량은 자동관측한 기상요소를 이용하여 계산2. 적설, 운고(구름의 높이), 운량(구름의 양)은 자동관측 또는 눈(目)으로 관측3. 제1호 및 제2호를 제외한 운형(구름의 형태) 등의 기상요소는 눈으로 관측",
+        "content": "제2조(기상요소별 관측방법) 기상요소별 관측방법은 다음 각 호와 같다. <개정 2017. 10. 19., 2022. 4. 26., 2025. 6. 9., 2026. 12. 24.>1. 기온, 풍향, 풍속, 강수량, 강수유무, 기압, 습도, 지면온도, 지중온도, 초상온도(지표에 접해 있는 풀 위의 온도), 일사, 일조, 시정, 적설, 운고(구름의 높이), 운량(구름의 양)은 자동관측하고, 증발량은 자동관측한 기상요소를 이용하여 계산2. 삭제 <2026. 12. 24.>3. 제1호를 제외한 기상요소는 눈(目)으로 관측 <개정 2026. 12. 24.>",
         "enforcement_date": "",
         "relations": [],
         "images": [],
@@ -134,11 +130,7 @@
             "source_provision_id": "admrul:기상요소별관측방법#JO0003",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
           }
         ],
         "images": [],
@@ -153,10 +145,10 @@
       "content": "부칙 <제31호,2006. 6. 30.>이 고시는 2006년 7월 1일부터 시행한다.",
       "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000260108",
+      "source_mst": "2100000290930",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20250609"
+      "version_enforcement_date": "20261224"
     },
     {
       "promulgation_date": "20090824",
@@ -164,10 +156,10 @@
       "content": "부칙 <제2009-1호,2009. 8. 24.>이 고시는 2009년 8월 24일부터 시행한다.",
       "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000260108",
+      "source_mst": "2100000290930",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20250609"
+      "version_enforcement_date": "20261224"
     },
     {
       "promulgation_date": "20120823",
@@ -175,10 +167,10 @@
       "content": "부칙 (일몰기간 연장을 위한 기상요소별 관측방법 등 일부개정)<제2012-1호,2012. 8. 23.>이 고시는 고시한 날부터 시행한다.",
       "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000260108",
+      "source_mst": "2100000290930",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20250609"
+      "version_enforcement_date": "20261224"
     },
     {
       "promulgation_date": "20141217",
@@ -186,10 +178,10 @@
       "content": "부칙 <제2014-11호,2014. 12. 17.>이 고시는 고시한 날부터 시행한다.",
       "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000260108",
+      "source_mst": "2100000290930",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20250609"
+      "version_enforcement_date": "20261224"
     },
     {
       "promulgation_date": "20150820",
@@ -197,10 +189,10 @@
       "content": "부칙 (기상요소별 관측방법 등 고시 일괄개정령)<제2015-7호,2015. 8. 20.>이 고시는 고시한 날부터 시행한다.",
       "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000260108",
+      "source_mst": "2100000290930",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20250609"
+      "version_enforcement_date": "20261224"
     },
     {
       "promulgation_date": "20171019",
@@ -208,10 +200,10 @@
       "content": "부칙 <제2017-7호,2017. 10. 19.>이 고시는 고시한 날부터 시행한다.",
       "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000260108",
+      "source_mst": "2100000290930",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20250609"
+      "version_enforcement_date": "20261224"
     },
     {
       "promulgation_date": "20181231",
@@ -219,10 +211,10 @@
       "content": "부칙(재검토기한 도래에 따른 「황사 관측업무 위탁에 관한 고시」등 고시 일괄개정) <제2018-11호,2018. 12. 31.>이 고시는 고시한 날부터 시행한다.",
       "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000260108",
+      "source_mst": "2100000290930",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20250609"
+      "version_enforcement_date": "20261224"
     },
     {
       "promulgation_date": "20220426",
@@ -230,10 +222,10 @@
       "content": "부칙 <제2022-3호, 2022. 4. 26.>이 고시는 발령한 날부터 시행한다.",
       "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000260108",
+      "source_mst": "2100000290930",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20250609"
+      "version_enforcement_date": "20261224"
     },
     {
       "promulgation_date": "20250609",
@@ -241,44 +233,31 @@
       "content": "부칙 <제2025-12호, 2025. 6. 9.>이 고시는 발령한 날부터 시행한다.",
       "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000260108",
+      "source_mst": "2100000290930",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20250609"
+      "version_enforcement_date": "20261224"
+    },
+    {
+      "promulgation_date": "20261224",
+      "promulgation_no": "2026-8",
+      "content": "부칙 <제2026-8호, 2026. 12. 24.>이 고시는 발령한 날부터 시행한다.",
+      "provision_id": "admrul:기상요소별관측방법#ADDENDUM",
+      "is_future": false,
+      "source_mst": "2100000290930",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261224"
     }
   ],
   "appendices": [],
   "attachments": [
     {
       "name": "「기상요소별 관측방법」 일부개정 전문.hwpx",
-      "url": "http://law.go.kr/flDownload.do?flSeq=152851941",
+      "url": "http://law.go.kr/flDownload.do?flSeq=173285857",
       "filename": "「기상요소별 관측방법」 일부개정 전문.hwpx",
       "file_dir": "첨부파일",
       "local_path": "첨부파일/「기상요소별 관측방법」 일부개정 전문.hwpx",
-      "file_store_url": ""
-    },
-    {
-      "name": "「기상요소별 관측방법」 일부개정 전문.pdf",
-      "url": "http://law.go.kr/flDownload.do?flSeq=152851945",
-      "filename": "「기상요소별 관측방법」 일부개정 전문.pdf",
-      "file_dir": "첨부파일",
-      "local_path": "첨부파일/「기상요소별 관측방법」 일부개정 전문.pdf",
-      "file_store_url": ""
-    },
-    {
-      "name": "조문별제개정이유서_기상요소별 관측방법(기상청고시).pdf",
-      "url": "http://law.go.kr/flDownload.do?flSeq=152851641",
-      "filename": "조문별제개정이유서_기상요소별 관측방법(기상청고시).pdf",
-      "file_dir": "첨부파일",
-      "local_path": "첨부파일/조문별제개정이유서_기상요소별 관측방법(기상청고시).pdf",
-      "file_store_url": ""
-    },
-    {
-      "name": "조문별제개정이유서_기상요소별 관측방법(기상청고시).hwpx",
-      "url": "http://law.go.kr/flDownload.do?flSeq=152851637",
-      "filename": "조문별제개정이유서_기상요소별 관측방법(기상청고시).hwpx",
-      "file_dir": "첨부파일",
-      "local_path": "첨부파일/조문별제개정이유서_기상요소별 관측방법(기상청고시).hwpx",
       "file_store_url": ""
     }
   ],
@@ -297,9 +276,9 @@
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
-    "addenda_count": 9,
+    "addenda_count": 10,
     "appendices_count": 0,
-    "attachments_count": 4
+    "attachments_count": 1
   },
   "source": {
     "source_url": "https://www.law.go.kr/행정규칙/기상요소별 관측방법"
