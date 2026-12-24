@@ -1,17 +1,17 @@
 {
   "law_id": "36796",
-  "mst": "2100000273758",
+  "mst": "2100000290954",
   "law_name": "관측업무규정",
   "law_abbr": "",
   "law_type": "훈령",
   "doc_target": "admrul",
   "doc_kind": "행정규칙",
   "adm_uid": "admrul:36796",
-  "promulgation_no": "1169",
-  "promulgation_date": "20260127",
-  "enforcement_date": "20260127",
-  "revision_date": "20260127",
-  "revision_type": "타법개정",
+  "promulgation_no": "1206",
+  "promulgation_date": "20261224",
+  "enforcement_date": "20261224",
+  "revision_date": "20261224",
+  "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
     "현행여부": "Y",
@@ -19,24 +19,24 @@
     "담당자명": "이진하",
     "행정규칙종류코드": "B0001",
     "행정규칙명": "관측업무규정",
-    "발령일자": "20260127",
+    "발령일자": "20261224",
     "행정규칙종류": "훈령",
-    "제개정구분코드": "200409",
+    "제개정구분코드": "200403",
     "조문형식여부": "Y",
     "소관부처명": "기상청",
     "전화번호": "042-481-7337",
-    "제개정구분명": "타법개정",
+    "제개정구분명": "일부개정",
     "소관부처코드": "1360000",
-    "생성일자": "20260129",
+    "생성일자": "20261230",
     "행정규칙ID": "36796",
-    "시행일자": "20260127",
+    "시행일자": "20261224",
     "담당부서기관코드": "1360561",
-    "발령번호": "1169",
-    "행정규칙일련번호": "2100000273758",
+    "발령번호": "1206",
+    "행정규칙일련번호": "2100000290954",
     "상위부처명": "기상청"
   },
-  "amendment_text": "⊙기상청훈령 제1169호(2026.1.27)\n기상청과 그 소속기관 직제 시행규칙 개정에 따른 15개 행정규칙의 일부개정에 관한 훈령\n제1조(「관측업무규정」의 개정) 관측업무규정 일부를 다음과 같이 개정한다.\n제9조제1항 중 \"정기적으로 수행해야 한다\"를 \"할 수 있다\"로 하고, 같은 조 제3항 중 \"점검, 장애관리\"를 \"장애관리\"로 한다.\n제2조부터 제15조까지 생략\n부칙\n이 훈령은 발령한 날부터 시행한다.",
-  "revision_reason": "◇ 개정이유 및 주요내용\n기상청 소속기관인 수치모델링센터의 기능과 역할을 명확하게 하기 위하여 수치예보센터로 명칭을 변경함에 따라 하위 부서인 수치모델개발과를 수치예보기획과로, 수치자료응용과를 수치예보기술과로 각각 변경하여 분장사무를 조정하는 한편, 계측표준협력과를 관측표준기술과로 명칭을 변경하면서 기상관측 표준화, 품질관리 정책, 법령 개정 및 기상관측표준화위원회에 관한 사무를 관측정책과로 이관하고, 최적 기상관측환경의 유지, 기상관측망 구축ㆍ운영, 관측지원선박에 관한 사무를 관측정책과에서 관측표준기술과로 상호 이관하는 등의 내용으로 「기상청과 그 소속기관 직제 시행규칙」이 개정(기후에너지환경부령 제22호, 2026. 1. 6. 공포ㆍ시행)됨에 따라 기상청과 그 소속기관의 부서 명칭 및 분장사무의 변경사항을 반영하려는 것임.",
+  "amendment_text": "⊙기상청훈령 제1206호\n관측업무규정 일부를 다음과 같이 개정한다.\n2026년 12월 24일\n기상청장\n관측업무규정 일부개정훈령\n관측업무규정 일부를 다음과 같이 개정한다.\n제13조제1항 본문 중 \"형태(운형)ㆍ양(운량)ㆍ높이(운고)\"를 \"양(운량)ㆍ높이(운고)\"로 하고, 같은 조 제2항 단서를 삭제한다.\n별표 1 중 적설란과 구름란을 다음과 같이 한다.\n[그림]\n\n부칙\n이 훈령은 발령한 날부터 시행한다.",
+  "revision_reason": "◇ 제ㆍ개정 이유\n- 전세계적 운형 관측지점의 축소 및 운형 관측자료의 활용성 저하 추세에 따라 관측 요소에서 운형을 제외하고, 관측 요소 중 적설, 운량과 운고의 관측방법을 계측 또는 목측에서 계측으로 변경하여 기상관측업무의 효율성을 도모하려는 것임.\n\n◇ 주요내용\n가. 지상기상 관측의 관측요소에서 ‘구름의 형태(운형)’ 삭제(안 제13조 및 별표 1)\n나. 관측요소에 관한 관측의 기준 및 방법에서 ‘적설’, ‘구름의 양(운량)’과 ‘구름의 높이(운고)’의 관측방법 중 목측 삭제(안 별표 1)",
   "body": {
     "format": "articles",
     "article_count": 27,
@@ -67,9 +67,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/법률/기상법.json",
-            "target_git_path": "기상법/법률/기상법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/법률/기상법.json"
           },
           {
             "relation_type": "citation",
@@ -89,9 +87,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/법률/기상법.json",
-            "target_git_path": "기상법/법률/기상법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/법률/기상법.json"
           },
           {
             "relation_type": "citation",
@@ -111,9 +107,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/법률/기상법.json",
-            "target_git_path": "기상법/법률/기상법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/법률/기상법.json"
           },
           {
             "relation_type": "citation",
@@ -133,9 +127,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법#JO0007_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/법률/기상법.json",
-            "target_git_path": "기상법/법률/기상법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/법률/기상법.json"
           },
           {
             "relation_type": "citation",
@@ -155,9 +147,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/법률/기상법.json",
-            "target_git_path": "기상법/법률/기상법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/법률/기상법.json"
           },
           {
             "relation_type": "citation",
@@ -177,9 +167,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/법률/기상법.json",
-            "target_git_path": "기상법/법률/기상법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/법률/기상법.json"
           },
           {
             "relation_type": "citation",
@@ -199,9 +187,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/법률/기상법.json",
-            "target_git_path": "기상법/법률/기상법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/법률/기상법.json"
           },
           {
             "relation_type": "citation",
@@ -221,9 +207,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/시행령/기상법 시행령.json",
-            "target_git_path": "기상법/시행령/기상법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/시행령/기상법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -243,9 +227,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/시행령/기상법 시행령.json",
-            "target_git_path": "기상법/시행령/기상법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/시행령/기상법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -265,9 +247,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법시행령#JO0004_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/시행령/기상법 시행령.json",
-            "target_git_path": "기상법/시행령/기상법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/시행령/기상법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -287,9 +267,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법시행령#JO0004_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/시행령/기상법 시행령.json",
-            "target_git_path": "기상법/시행령/기상법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/시행령/기상법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -309,9 +287,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법시행령#JO0004_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/시행령/기상법 시행령.json",
-            "target_git_path": "기상법/시행령/기상법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/시행령/기상법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -331,9 +307,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/시행령/기상법 시행령.json",
-            "target_git_path": "기상법/시행령/기상법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/시행령/기상법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -353,9 +327,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0001",
             "reference_id": "law:기상법시행령#JO0005_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "기상법/시행령/기상법 시행령.json",
-            "target_git_path": "기상법/시행령/기상법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기상법/시행령/기상법 시행령.json"
           }
         ],
         "images": [],
@@ -420,11 +392,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0005",
             "reference_id": "admrul:관측업무규정#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관측업무규정/관측업무규정.json",
-            "target_git_path": "관측업무규정/관측업무규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "관측업무규정/관측업무규정.json"
           }
         ],
         "images": [],
@@ -477,19 +445,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "36796",
-            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000273758&bylNo=0001&bylBrNo=00",
+            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000290954&bylNo=0001&bylBrNo=00",
             "resolve_method": "html",
             "source_provision_id": "admrul:관측업무규정#JO0008",
             "target_unit": "BYL0001",
             "reference_id": "admrul:관측업무규정#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관측업무규정/관측업무규정.json",
-            "target_git_path": "관측업무규정/관측업무규정.json",
-            "target_local_path": "별표/별표1_관측요소에 관한 관측의 기준 및 방법(제8조제1항 관련).hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙",
-            "target_git_file_path": "관측업무규정/별표/별표1_관측요소에 관한 관측의 기준 및 방법(제8조제1항 관련).hwp"
+            "target_git_path_guess": "관측업무규정/관측업무규정.json"
           }
         ],
         "images": [],
@@ -543,11 +505,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0011",
             "reference_id": "admrul:방재기상운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "방재기상운영규정/방재기상운영규정.json",
-            "target_git_path": "방재기상운영규정/방재기상운영규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "방재기상운영규정/방재기상운영규정.json"
           }
         ],
         "images": [],
@@ -569,41 +527,9 @@
         "article_title": "관측요소 등",
         "chapter": "제3장 지상기상 관측",
         "chapter_path": "제3장 지상기상 관측",
-        "content": "제13조(관측요소 등) ⓛ 지상기상 관측의 관측요소는 기온, 이슬점온도, 습도, 기압, 풍향, 풍속, 강수량, 적설, 구름의 형태(운형)ㆍ양(운량)ㆍ높이(운고), 시정, 일사, 일조, 초상온도, 지면온도, 지중온도, 증발량, 토양수분 및 기상현상으로 한다. 다만, 관측목적(농업, 기후 등을 말한다)에 따라 관측요소를 달리할 수 있다.② 지상기상 관측은 일 24회(매시 정각) 수행한다. 다만, 19ㆍ20ㆍ22ㆍ23ㆍ1ㆍ2시에는 별표 1의 관측방법 중 목측을 수행하지 않을 수 있다.③ 자동으로 관측이 가능한 관측요소는 매 1분 주기로 관측한다. 다만, 관측환경(설치지점, 통신상태 등을 말한다. 이하 같다)과 관측장비 특성 등을 고려하여 관측주기를 달리할 수 있다.④ 관측관서의 장은 제1항의 관측요소 외에 계절마다 나타나거나 계절을 대표하는 현상에 대한 관측(이하 이 항에서 \"계절관측\" 이라 한다)을 수행해야 하며, 계절관측에 필요한 사항은 「계절관측지침」으로 정한다.⑤ 기상청장은 기후조사를 목적으로 제2항에 따른 지상기상 관측을 수행하는 경우 관측결과를 매월 세계기상기구가 정한 전문양식에 따라 작성하여 다음달 5일까지 세계기상기구에 통보해야 한다.⑥ 지상기상 관측의 관측기준과 방법 등에 대한 세부사항은 「지상기상관측지침」으로 정한다.",
+        "content": "제13조(관측요소 등) ① 지상기상 관측의 관측요소는 기온, 이슬점온도, 습도, 기압, 풍향, 풍속, 강수량, 적설, 구름의 양(운량)ㆍ높이(운고), 시정, 일사, 일조, 초상온도, 지면온도, 지중온도, 증발량, 토양수분 및 기상현상으로 한다. 다만, 관측목적(농업, 기후 등을 말한다)에 따라 관측요소를 달리할 수 있다. <개정 2026. 12. 24.>② 지상기상 관측은 일 24회(매시 정각) 수행한다.③ 자동으로 관측이 가능한 관측요소는 매 1분 주기로 관측한다. 다만, 관측환경(설치지점, 통신상태 등을 말한다. 이하 같다)과 관측장비 특성 등을 고려하여 관측주기를 달리할 수 있다.④ 관측관서의 장은 제1항의 관측요소 외에 계절마다 나타나거나 계절을 대표하는 현상에 대한 관측(이하 이 항에서 \"계절관측\" 이라 한다)을 수행해야 하며, 계절관측에 필요한 사항은 「계절관측지침」으로 정한다.⑤ 기상청장은 기후조사를 목적으로 제2항에 따른 지상기상 관측을 수행하는 경우 관측결과를 매월 세계기상기구가 정한 전문양식에 따라 작성하여 다음달 5일까지 세계기상기구에 통보해야 한다.⑥ 지상기상 관측의 관측기준과 방법 등에 대한 세부사항은 「지상기상관측지침」으로 정한다.",
         "enforcement_date": "",
-        "relations": [
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "행정규칙",
-            "source_article_no": "제13조",
-            "source_clause": "제13조제2항",
-            "link_text": "별표 1",
-            "line_text": "",
-            "target_law_name": "관측업무규정",
-            "target_article_no": "별표1",
-            "target_article_title": "관측요소에 관한 관측의 기준 및 방법(제8조제1항 관련)",
-            "appendix_no": "1",
-            "appendix_branch": "",
-            "appendix_kind": "별표",
-            "appendix_found": true,
-            "target_mst": "",
-            "source_admrul_seq": "36796",
-            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000273758&bylNo=0001&bylBrNo=00",
-            "resolve_method": "html",
-            "source_provision_id": "admrul:관측업무규정#JO0013",
-            "target_unit": "BYL0001",
-            "reference_id": "admrul:관측업무규정#BYL0001",
-            "target_repo": "ADMRUL",
-            "target_git_path_guess": "관측업무규정/관측업무규정.json",
-            "target_git_path": "관측업무규정/관측업무규정.json",
-            "target_local_path": "별표/별표1_관측요소에 관한 관측의 기준 및 방법(제8조제1항 관련).hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙",
-            "target_git_file_path": "관측업무규정/별표/별표1_관측요소에 관한 관측의 기준 및 방법(제8조제1항 관련).hwp"
-          }
-        ],
+        "relations": [],
         "images": [],
         "provision_id": "admrul:관측업무규정#JO0013"
       },
@@ -666,11 +592,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0017",
             "reference_id": "admrul:관측업무규정#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관측업무규정/관측업무규정.json",
-            "target_git_path": "관측업무규정/관측업무규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "관측업무규정/관측업무규정.json"
           }
         ],
         "images": [],
@@ -702,11 +624,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0018",
             "reference_id": "admrul:관측업무규정#JO0017",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관측업무규정/관측업무규정.json",
-            "target_git_path": "관측업무규정/관측업무규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "관측업무규정/관측업무규정.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -725,19 +643,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "36796",
-            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000273758&bylNo=0002&bylBrNo=00",
+            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000290954&bylNo=0002&bylBrNo=00",
             "resolve_method": "html",
             "source_provision_id": "admrul:관측업무규정#JO0018",
             "target_unit": "BYL0002",
             "reference_id": "admrul:관측업무규정#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관측업무규정/관측업무규정.json",
-            "target_git_path": "관측업무규정/관측업무규정.json",
-            "target_local_path": "별표/별표2_기상위성 관측변수(제18조 관련).hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙",
-            "target_git_file_path": "관측업무규정/별표/별표2_기상위성 관측변수(제18조 관련).hwp"
+            "target_git_path_guess": "관측업무규정/관측업무규정.json"
           }
         ],
         "images": [],
@@ -754,8 +666,8 @@
         "images": [
           {
             "type": "image",
-            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161279909",
-            "seq": "161279909",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311339",
+            "seq": "173311339",
             "filename": "제19조_1.gif",
             "file_dir": "본문이미지",
             "local_path": "본문이미지/제19조_1.gif",
@@ -812,11 +724,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0022",
             "reference_id": "admrul:관측업무규정#JO0021",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관측업무규정/관측업무규정.json",
-            "target_git_path": "관측업무규정/관측업무규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "관측업무규정/관측업무규정.json"
           }
         ],
         "images": [],
@@ -840,26 +748,20 @@
             "line_text": "",
             "target_law_name": "관측업무규정",
             "target_article_no": "별지1",
-            "target_article_title": "기상관측위탁승낙서",
+            "target_article_title": "기상관측위탁승낙서(제23조제2항 관련)",
             "appendix_no": "1",
             "appendix_branch": "",
             "appendix_kind": "별지",
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "36796",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280383",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311521",
             "resolve_method": "html",
             "source_provision_id": "admrul:관측업무규정#JO0023",
             "target_unit": "BJ0001",
             "reference_id": "admrul:관측업무규정#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관측업무규정/관측업무규정.json",
-            "target_git_path": "관측업무규정/관측업무규정.json",
-            "target_local_path": "별지/별지1_기상관측위탁승낙서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙",
-            "target_git_file_path": "관측업무규정/별지/별지1_기상관측위탁승낙서.hwp"
+            "target_git_path_guess": "관측업무규정/관측업무규정.json"
           }
         ],
         "images": [],
@@ -913,11 +815,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0026",
             "reference_id": "admrul:관측업무규정#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "관측업무규정/관측업무규정.json",
-            "target_git_path": "관측업무규정/관측업무규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "관측업무규정/관측업무규정.json"
           }
         ],
         "images": [],
@@ -949,11 +847,7 @@
             "source_provision_id": "admrul:관측업무규정#JO0027",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
           }
         ],
         "images": [],
@@ -968,10 +862,10 @@
       "content": "부칙 <제1127호, 2024. 8. 21.>제1조(시행일) 이 훈령은 발령한 날부터 시행한다.제2조(기상관측발전 기본계획 및 시행계획의 수립에 관한 경과조치) ① 이 규정 시행 당시 종전에 수립된 2023년부터 2027년까지의 기간에 대한 기상관측발전 기본계획은 제4조의 개정규정에 따라 수립된 기본계획으로 본다.② 이 규정 시행 당시 종전에 수립된 2024년에 대한 기상관측발전 시행계획은 제5조의 개정규정에 따라 수립된 시행계획으로 본다.",
       "provision_id": "admrul:관측업무규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000273758",
+      "source_mst": "2100000290954",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20260127"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261224"
     },
     {
       "promulgation_date": "20260127",
@@ -979,10 +873,21 @@
       "content": "부칙 (기상청과 그 소속기관 직제 시행규칙 개정에 따른 15개 행정규칙의 일부개정에 관한 훈령)<제1169호, 2026. 1. 27.>이 훈령은 발령한 날부터 시행한다.",
       "provision_id": "admrul:관측업무규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000273758",
+      "source_mst": "2100000290954",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20260127"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261224"
+    },
+    {
+      "promulgation_date": "20261224",
+      "promulgation_no": "1206",
+      "content": "부칙 <제1206호, 2026. 12. 24.>이 훈령은 발령한 날부터 시행한다.",
+      "provision_id": "admrul:관측업무규정#ADDENDUM",
+      "is_future": false,
+      "source_mst": "2100000290954",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261224"
     }
   ],
   "appendices": [
@@ -992,20 +897,20 @@
       "kind": "별표",
       "title": "관측요소에 관한 관측의 기준 및 방법(제8조제1항 관련)",
       "enforcement_date": "",
-      "content": "[별표 1]\n관측요소에 관한 관측의 기준 및 방법(제8조제1항 관련)\n┌───────┬─────────────┬─────┐\n│관측요소      │관측기준                  │관측방법  │\n│              ├──────────┬──┼──┬──┤\n│              │관측단위            │최소│계측│목측│\n│              │                    │위수│    │    │\n├───────┼──────────┼──┼──┼──┤\n│기    온      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│이슬점온도    │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│초상온도      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│지면온도      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│지중온도      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│기    압      │헥토파스칼(hPa)     │0.1 │○  │-   │\n│              │                    │    │    │    │\n│습도(상대습도)│백분율(%)           │1   │○  │-   │\n│              │                    │    │    │    │\n│풍    향      │도(˚)              │1   │○  │-   │\n│              │                    │    │    │    │\n│풍    속      │초당미터(m/s)       │0.1 │○  │-   │\n│              │                    │    │    │    │\n│일    조      │시간(h)             │0.1 │○  │-   │\n│              │                    │    │    │    │\n│일    사      │제곱미터당          │0.01│○  │-   │\n│              │메가줄(MJ/㎡)       │    │    │    │\n│              │                    │    │    │    │\n│증 발 량      │밀리미터(㎜)        │0.1 │○  │-   │\n│              │                    │    │    │    │\n│강 수 량      │밀리미터(㎜)        │0.1 │○  │-   │\n│              │                    │    │    │    │\n│적    설      │센티미터(㎝)        │0.1 │○  │○  │\n│              │                    │    │    │    │\n│토양수분      │백분율(%)           │1   │○  │-   │\n│              │                    │    │    │    │\n│수 온         │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│수 위         │미터(m)             │0.1 │○  │-   │\n│              │                    │    │    │    │\n│물결(파랑)    │                    │    │    │    │\n│ -높이(파고)  │미터(m)             │0.1 │○  │-   │\n│ -방향(파향)  │도(˚)              │1   │○  │-   │\n│ -주기(파주기)│초(시간)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│구    름      │                    │    │    │    │\n│ -형태(운형)  │기본형10종          │-   │-   │○  │\n│ -양(운량)    │10분수              │1   │○  │○  │\n│ -높이(운고)  │미터(m)             │100 │○  │○  │\n│              │                    │    │    │    │\n│시    정      │미터(m)             │10  │○  │-   │\n│              │                    │    │    │    │\n│노면온도      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│노면상태      │상태(젖음, 결빙 등) │-   │○  │-   │\n│              │                    │    │    │    │\n│기상현상      │                    │    │    │    │\n│ -물          │                    │    │○  │○  │\n│ -먼지        │                    │    │○  │○  │\n│ -빛          │                    │    │-   │○  │\n│ -전기        │                    │    │○  │○  │\n└───────┴──────────┴──┴──┴──┘",
+      "content": "[별표 1] <개정 2026. 12. 24.>\n관측요소에 관한 관측의 기준 및 방법(제8조제1항 관련)\n┌───────┬─────────────┬─────┐\n│관측요소      │관측기준                  │관측방법  │\n│              ├──────────┬──┼──┬──┤\n│              │관측단위            │최소│계측│목측│\n│              │                    │위수│    │    │\n├───────┼──────────┼──┼──┼──┤\n│기    온      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│이슬점온도    │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│초상온도      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│지면온도      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│지중온도      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│기    압      │헥토파스칼(hPa)     │0.1 │○  │-   │\n│              │                    │    │    │    │\n│습도(상대습도)│백분율(%)           │1   │○  │-   │\n│              │                    │    │    │    │\n│풍    향      │도(˚)              │1   │○  │-   │\n│              │                    │    │    │    │\n│풍    속      │초당미터(m/s)       │0.1 │○  │-   │\n│              │                    │    │    │    │\n│일    조      │시간(h)             │0.1 │○  │-   │\n│              │                    │    │    │    │\n│일    사      │제곱미터당          │0.01│○  │-   │\n│              │메가줄(MJ/㎡)       │    │    │    │\n│              │                    │    │    │    │\n│증 발 량      │밀리미터(㎜)        │0.1 │○  │-   │\n│              │                    │    │    │    │\n│강 수 량      │밀리미터(㎜)        │0.1 │○  │-   │\n│              │                    │    │    │    │\n│적    설      │센티미터(㎝)        │0.1 │○  │-   │\n│              │                    │    │    │    │\n│토양수분      │백분율(%)           │1   │○  │-   │\n│              │                    │    │    │    │\n│수 온         │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│수 위         │미터(m)             │0.1 │○  │-   │\n│              │                    │    │    │    │\n│물결(파랑)    │                    │    │    │    │\n│ -높이(파고)  │미터(m)             │0.1 │○  │-   │\n│ -방향(파향)  │도(˚)              │1   │○  │-   │\n│ -주기(파주기)│초(시간)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│구    름      │                    │    │    │    │\n│ -양(운량)    │10분수              │1   │○  │-   │\n│ -높이(운고)  │미터(m)             │100 │○  │-   │\n│              │                    │    │    │    │\n│시    정      │미터(m)             │10  │○  │-   │\n│              │                    │    │    │    │\n│노면온도      │섭씨(℃)            │0.1 │○  │-   │\n│              │                    │    │    │    │\n│노면상태      │상태(젖음, 결빙 등) │-   │○  │-   │\n│              │                    │    │    │    │\n│기상현상      │                    │    │    │    │\n│ -물          │                    │    │○  │○  │\n│ -먼지        │                    │    │○  │○  │\n│ -빛          │                    │    │-   │○  │\n│ -전기        │                    │    │○  │○  │\n└───────┴──────────┴──┴──┴──┘",
       "is_file_only": false,
-      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000273758&bylNo=0001&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280291",
+      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000290954&bylNo=0001&bylBrNo=00",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311509",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280287",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311505",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280291",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311509",
           "name": "",
           "file_store_url": ""
         }
@@ -1025,18 +930,18 @@
       "enforcement_date": "",
       "content": "[별표 2]\n기상위성 관측변수(제18조 관련)\n┌─────────────────────────────────────────────┐\n│기상위성 관측변수                                                                         │\n├─────────────────────────────────────────────┤\n│1) 3차원 기온·습도장,    2) 해수면·지표면   3) 바람장,            4) 구름특성,          │\n│                          온도,                                                           │\n│                                                                                          │\n│5) 복사,                  6) 강수,            7) 오존농도,          8) 온실가스,          │\n│                                                                                          │\n│9) 에어로졸 농도와 특징,  10) 화산재,         11) 식생과 토양수분,  12) 홍수 및 산불 발생,│\n│                                                                                          │\n│13) 눈과 얼음 특징,       14) 해빙,           15) 태양활동,                               │\n│                                                                                          │\n│16) 우주기상(전자 및 자기장, 입자에너지 플럭스 전자밀도)                                  │\n└─────────────────────────────────────────────┘",
       "is_file_only": false,
-      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000273758&bylNo=0002&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280297",
+      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000290954&bylNo=0002&bylBrNo=00",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311515",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280293",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311511",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280297",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311515",
           "name": "",
           "file_store_url": ""
         }
@@ -1052,70 +957,70 @@
       "no": "0001",
       "branch": "00",
       "kind": "별지",
-      "title": "기상관측위탁승낙서",
+      "title": "기상관측위탁승낙서(제23조제2항 관련)",
       "enforcement_date": "",
       "content": "\n[별지 제1호서식]\n┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓\n┃                                                                          ┃\n┃기상관측위탁승낙서                                                        ┃\n┃(제23조제2항 관련)                                                        ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃  기관명：                                                                ┃\n┃                                                                          ┃\n┃  주  소：                                                                ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃    우리 기관은 「기상법」 제44조에 따라 위탁 기상관측소로 지정되는 것을  ┃\n┃  승낙하며, 위탁 기상관측에 관한 규정을 모두 준수하겠습니다.              ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃                                                년        월        일    ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃                ┏━━┓                                                  ┃\n┃  기관장  성명  ┃직인┃                                                  ┃\n┃                ┗━━┛                                                  ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃                                                                          ┃\n┃     기상청장 귀하                                                        ┃\n┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛\n\n",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280383",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311521",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280379",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311517",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161280383",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173311521",
           "name": "",
           "file_store_url": ""
         }
       ],
       "images": [],
       "provision_id": "admrul:관측업무규정#BJ0001",
-      "filename": "별지1_기상관측위탁승낙서.hwp",
+      "filename": "별지1_기상관측위탁승낙서(제23조제2항 관련).hwp",
       "file_dir": "별지",
-      "local_path": "별지/별지1_기상관측위탁승낙서.hwp",
+      "local_path": "별지/별지1_기상관측위탁승낙서(제23조제2항 관련).hwp",
       "file_store_url": ""
     }
   ],
   "attachments": [
     {
-      "name": "관측업무규정 일부개정 전문.hwpx",
-      "url": "http://law.go.kr/flDownload.do?flSeq=161282439",
-      "filename": "관측업무규정 일부개정 전문.hwpx",
+      "name": "「관측업무규정」 일부개정 전문.hwpx",
+      "url": "http://law.go.kr/flDownload.do?flSeq=173311237",
+      "filename": "「관측업무규정」 일부개정 전문.hwpx",
       "file_dir": "첨부파일",
-      "local_path": "첨부파일/관측업무규정 일부개정 전문.hwpx",
+      "local_path": "첨부파일/「관측업무규정」 일부개정 전문.hwpx",
       "file_store_url": ""
     },
     {
-      "name": "관측업무규정 일부개정 전문.pdf",
-      "url": "http://law.go.kr/flDownload.do?flSeq=161282443",
-      "filename": "관측업무규정 일부개정 전문.pdf",
+      "name": "「관측업무규정」 일부개정 전문.pdf",
+      "url": "http://law.go.kr/flDownload.do?flSeq=173311241",
+      "filename": "「관측업무규정」 일부개정 전문.pdf",
       "file_dir": "첨부파일",
-      "local_path": "첨부파일/관측업무규정 일부개정 전문.pdf",
+      "local_path": "첨부파일/「관측업무규정」 일부개정 전문.pdf",
       "file_store_url": ""
     }
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 25,
+    "relations_total": 24,
     "by_category": {
       "법령": 14,
-      "행정규칙": 11
+      "행정규칙": 10
     },
     "by_relation_type": {
       "citation": 16,
       "internal_ref": 5,
-      "appendix_ref": 4
+      "appendix_ref": 3
     },
     "articles_total": 27,
-    "articles_with_relations": 11,
+    "articles_with_relations": 10,
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
-    "addenda_count": 2,
+    "addenda_count": 3,
     "appendices_count": 3,
     "attachments_count": 2
   },
