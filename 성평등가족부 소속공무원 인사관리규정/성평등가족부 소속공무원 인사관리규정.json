@@ -1,25 +1,25 @@
 {
   "law_id": "24361",
-  "mst": "2100000278038",
+  "mst": "2100000291018",
   "law_name": "성평등가족부 소속공무원 인사관리규정",
   "law_abbr": "",
   "law_type": "훈령",
   "doc_target": "admrul",
   "doc_kind": "행정규칙",
   "adm_uid": "admrul:24361",
-  "promulgation_no": "15",
-  "promulgation_date": "20260417",
-  "enforcement_date": "20260417",
-  "revision_date": "20260417",
+  "promulgation_no": "26",
+  "promulgation_date": "20261229",
+  "enforcement_date": "20261229",
+  "revision_date": "20261229",
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
     "현행여부": "Y",
     "담당부서기관명": "성평등가족부(운영지원과)",
-    "담당자명": "최병일",
+    "담당자명": "조정우",
     "행정규칙종류코드": "B0001",
     "행정규칙명": "성평등가족부 소속공무원 인사관리규정",
-    "발령일자": "20260417",
+    "발령일자": "20261229",
     "행정규칙종류": "훈령",
     "제개정구분코드": "200403",
     "조문형식여부": "Y",
@@ -27,16 +27,16 @@
     "전화번호": "02-2100-6041",
     "제개정구분명": "일부개정",
     "소관부처코드": "1384000",
-    "생성일자": "20260420",
+    "생성일자": "20261230",
     "행정규칙ID": "24361",
-    "시행일자": "20260417",
+    "시행일자": "20261229",
     "담당부서기관코드": "1384008",
-    "발령번호": "15",
-    "행정규칙일련번호": "2100000278038",
+    "발령번호": "26",
+    "행정규칙일련번호": "2100000291018",
     "상위부처명": "성평등가족부"
   },
   "amendment_text": "",
-  "revision_reason": "◇ 제ㆍ개정 이유\n과장급 직위인 감사담당관을 개방형 직위로 지정하기 위함\n\n◇ 주요내용\n감사담당관을 개방형 직위로 지정함(안 제3조의2 제2항 신설)",
+  "revision_reason": "◇ 제ㆍ개정 이유\n과장급 직위인 홍보담당관을 개방형 직위로 지정하기 위함\n\n◇ 주요내용\n가. 홍보담당관을 개방형 직위로 지정함(안 제3조의2 제2항 개정)",
   "body": {
     "format": "articles",
     "article_count": 36,
@@ -67,9 +67,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0001",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
-            "target_git_path": "국가공무원법/법률/국가공무원법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
           },
           {
             "relation_type": "citation",
@@ -89,9 +87,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0001",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -124,7 +120,7 @@
         "article_title": "개방형 직위의 지정",
         "chapter": "제2장 보직관리",
         "chapter_path": "제2장 보직관리",
-        "content": "제3조의2(개방형 직위의 지정) ① 「개방형 직위 및 공모 직위의 운영 등에 관한 규정」 제3조제1항 및 「성평등가족부 직제」제13조에 따라 성평등정책실장을 개방형 직위로 지정한다.② 「개방형 직위 및 공모 직위의 운영 등에 관한 규정」 제3조제2항에 따라 감사담당관을 개방형 직위로 지정한다.",
+        "content": "제3조의2(개방형 직위의 지정) ① 「개방형 직위 및 공모 직위의 운영 등에 관한 규정」 제3조제1항 및 「성평등가족부 직제」제13조에 따라 성평등정책실장을 개방형 직위로 지정한다.② 「개방형 직위 및 공모 직위의 운영 등에 관한 규정」 제3조제2항에 따라 감사담당관, 홍보담당관을 개방형 직위로 지정한다.",
         "enforcement_date": "",
         "relations": [
           {
@@ -145,9 +141,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0003_02",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
-            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
           },
           {
             "relation_type": "citation",
@@ -167,9 +161,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0003_02",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
-            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
           },
           {
             "relation_type": "citation",
@@ -189,9 +181,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0003_02",
             "reference_id": "law:성평등가족부직제#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "성평등가족부 직제/법률/성평등가족부 직제.json",
-            "target_git_path": "성평등가족부 직제/법률/성평등가족부 직제.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "성평등가족부 직제/법률/성평등가족부 직제.json"
           },
           {
             "relation_type": "citation",
@@ -211,9 +201,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0003_02",
             "reference_id": "law:성평등가족부직제#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "성평등가족부 직제/법률/성평등가족부 직제.json",
-            "target_git_path": "성평등가족부 직제/법률/성평등가족부 직제.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "성평등가족부 직제/법률/성평등가족부 직제.json"
           },
           {
             "relation_type": "citation",
@@ -233,9 +221,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0003_02",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
-            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
           },
           {
             "relation_type": "citation",
@@ -255,9 +241,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0003_02",
             "reference_id": "law:개방형직위및공모직위의운영등에관한규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
-            "target_git_path": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "개방형 직위 및 공모 직위의 운영 등에 관한 규정/법률/개방형 직위 및 공모 직위의 운영 등에 관한 규정.json"
           }
         ],
         "images": [],
@@ -300,9 +284,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0005",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -322,9 +304,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0005",
             "reference_id": "law:공무원임용령#JO0035_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -365,11 +345,9 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0007",
-            "reference_id": "law:공무원성과평가등에관한규정#DOC",
+            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
-            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
           },
           {
             "relation_type": "citation",
@@ -387,11 +365,9 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정/제27조",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0007",
-            "reference_id": "law:공무원성과평가등에관한규정#JO0027",
+            "reference_id": "admrul:공무원성과평가등에관한규정#JO0027",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
-            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
           }
         ],
         "images": [],
@@ -423,9 +399,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0008",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -445,9 +419,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0008",
             "reference_id": "law:공무원임용령#JO0043_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -465,11 +437,9 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0008",
-            "reference_id": "law:공무원성과평가등에관한규정#DOC",
+            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
-            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
           },
           {
             "relation_type": "citation",
@@ -487,11 +457,9 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정/제27조",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0008",
-            "reference_id": "law:공무원성과평가등에관한규정#JO0027",
+            "reference_id": "admrul:공무원성과평가등에관한규정#JO0027",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
-            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -510,14 +478,13 @@
             "appendix_found": false,
             "target_mst": "",
             "source_admrul_seq": "24361",
-            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000278038&bylNo=&bylBrNo=",
+            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000291018&bylNo=&bylBrNo=",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0008",
             "target_unit": "BYL0011",
             "reference_id": "admrul:성평등가족부소속공무원인사관리규정#BYL0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_missing_unit": true
+            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json"
           }
         ],
         "images": [],
@@ -571,9 +538,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0011",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -593,9 +558,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0011",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -615,9 +578,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0011",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -637,9 +598,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0011",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -659,9 +618,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0011",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -681,9 +638,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0011",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -715,9 +670,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0012",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -737,9 +690,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0012",
             "reference_id": "law:공무원임용령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -804,9 +755,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0014_02",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -826,9 +775,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0014_02",
             "reference_id": "law:공무원임용령#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -848,11 +795,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0014_02",
             "reference_id": "admrul:성평등가족부소속공무원인사관리규정#JO0016",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_git_path": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json"
           }
         ],
         "images": [],
@@ -884,11 +827,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0014_03",
             "reference_id": "admrul:성평등가족부소속공무원인사관리규정#JO0014_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_git_path": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json"
           }
         ],
         "images": [],
@@ -920,11 +859,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0014_04",
             "reference_id": "admrul:성평등가족부소속공무원인사관리규정#JO0014_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_git_path": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json"
           }
         ],
         "images": [],
@@ -956,9 +891,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0015",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -978,9 +911,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0015",
             "reference_id": "law:공무원임용령#JO0035_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -1010,11 +941,9 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0016",
-            "reference_id": "law:공무원성과평가등에관한규정#DOC",
+            "reference_id": "admrul:공무원성과평가등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
-            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
           },
           {
             "relation_type": "citation",
@@ -1032,11 +961,9 @@
             "target_url": "https://www.law.go.kr/행정규칙/공무원 성과평가 등에 관한 규정/제28조",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0016",
-            "reference_id": "law:공무원성과평가등에관한규정#JO0028",
+            "reference_id": "admrul:공무원성과평가등에관한규정#JO0028",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json",
-            "target_git_path": "공무원 성과평가 등에 관한 규정/법률/공무원 성과평가 등에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원 성과평가 등에 관한 규정/공무원 성과평가 등에 관한 규정.json"
           }
         ],
         "images": [],
@@ -1079,9 +1006,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0017",
             "reference_id": "law:공무원고충처리규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
           },
           {
             "relation_type": "citation",
@@ -1101,9 +1026,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0017",
             "reference_id": "law:공무원고충처리규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
           },
           {
             "relation_type": "citation",
@@ -1123,9 +1046,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0017",
             "reference_id": "law:공무원고충처리규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
           },
           {
             "relation_type": "citation",
@@ -1145,9 +1066,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0017",
             "reference_id": "law:공무원고충처리규정#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_git_path": "공무원고충처리규정/법률/공무원고충처리규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원고충처리규정/법률/공무원고충처리규정.json"
           }
         ],
         "images": [],
@@ -1212,9 +1131,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0020",
             "reference_id": "law:공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           },
           {
             "relation_type": "citation",
@@ -1234,9 +1151,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0020",
             "reference_id": "law:공무원임용령#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json",
-            "target_git_path": "공무원임용령/법률/공무원임용령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원임용령/법률/공무원임용령.json"
           }
         ],
         "images": [],
@@ -1279,9 +1194,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0022",
             "reference_id": "law:양성평등기본법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "양성평등기본법/법률/양성평등기본법.json",
-            "target_git_path": "양성평등기본법/법률/양성평등기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "양성평등기본법/법률/양성평등기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1301,9 +1214,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0022",
             "reference_id": "law:양성평등기본법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "양성평등기본법/시행령/양성평등기본법 시행령.json",
-            "target_git_path": "양성평등기본법/시행령/양성평등기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "양성평등기본법/시행령/양성평등기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1323,9 +1234,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0022",
             "reference_id": "law:양성평등기본법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "양성평등기본법/시행령/양성평등기본법 시행령.json",
-            "target_git_path": "양성평등기본법/시행령/양성평등기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "양성평등기본법/시행령/양성평등기본법 시행령.json"
           }
         ],
         "images": [],
@@ -1357,9 +1266,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0023",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           },
           {
             "relation_type": "citation",
@@ -1379,9 +1286,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0023",
             "reference_id": "law:공무원징계령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           },
           {
             "relation_type": "citation",
@@ -1401,9 +1306,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0023",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           },
           {
             "relation_type": "citation",
@@ -1423,9 +1326,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0023",
             "reference_id": "law:공무원징계령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           }
         ],
         "images": [],
@@ -1457,9 +1358,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0024",
             "reference_id": "law:공무원징계령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           },
           {
             "relation_type": "citation",
@@ -1479,9 +1378,7 @@
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0024",
             "reference_id": "law:공무원징계령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json",
-            "target_git_path": "공무원 징계령/법률/공무원 징계령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공무원징계령/법률/공무원징계령.json"
           }
         ],
         "images": [],
@@ -1534,19 +1431,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "24361",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163578681",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173302111",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0027",
             "target_unit": "BJ0001",
             "reference_id": "admrul:성평등가족부소속공무원인사관리규정#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_git_path": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_local_path": "별지/별지1_휴직 사전예고서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙",
-            "target_git_file_path": "성평등가족부 소속공무원 인사관리규정/별지/별지1_휴직 사전예고서.hwp"
+            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json"
           }
         ],
         "images": [],
@@ -1577,19 +1468,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "24361",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163578681",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173302111",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0028",
             "target_unit": "BJ0001",
             "reference_id": "admrul:성평등가족부소속공무원인사관리규정#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_git_path": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_local_path": "별지/별지1_휴직 사전예고서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙",
-            "target_git_file_path": "성평등가족부 소속공무원 인사관리규정/별지/별지1_휴직 사전예고서.hwp"
+            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json"
           }
         ],
         "images": [],
@@ -1620,19 +1505,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "24361",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163578681",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173302111",
             "resolve_method": "html",
             "source_provision_id": "admrul:성평등가족부소속공무원인사관리규정#JO0029",
             "target_unit": "BJ0001",
             "reference_id": "admrul:성평등가족부소속공무원인사관리규정#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_git_path": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json",
-            "target_local_path": "별지/별지1_휴직 사전예고서.hwp",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙",
-            "target_git_file_path": "성평등가족부 소속공무원 인사관리규정/별지/별지1_휴직 사전예고서.hwp"
+            "target_git_path_guess": "성평등가족부 소속공무원 인사관리규정/성평등가족부 소속공무원 인사관리규정.json"
           }
         ],
         "images": [],
@@ -1647,10 +1526,10 @@
       "content": "부칙(여성가족부소관 회계직공무원 관직지정에 관한 규정 등 일부개정령) <제4호,2008. 4. 11.>이 규정은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20100823",
@@ -1658,10 +1537,10 @@
       "content": "부칙 <제14호,2010. 8. 23.>이 규정은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20111230",
@@ -1669,10 +1548,10 @@
       "content": "부칙 <제37호,2011. 12. 30.>이 규정은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20120817",
@@ -1680,10 +1559,10 @@
       "content": "부칙 <제44호,2012. 8. 17.>이 규정은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20161006",
@@ -1691,10 +1570,10 @@
       "content": "부칙 <제100호,2016. 10. 6.>제1조(시행일) 이 규정은 발령한 날부터 시행한다.제2조(경과조치) 이 규정의 시행에 따라「여성가족부 보통승진심사위원회 규정」(훈령 제11호)을 폐지하고, 종전의 「여성가족부 보통승진심사위원회 규정」에 따른 결정 등은 이 규정에 따라 한 것으로 본다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20200522",
@@ -1702,10 +1581,10 @@
       "content": "부칙 <제146호,2020. 5. 22.>제1조(시행일) 이 규정은 발령한 날부터 시행한다.제2조(파견근무기간 및 절차에 관한 인사특례)제13조의2의 규정은 2020년 1월 1일부터 소급하여 적용한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20210318",
@@ -1713,10 +1592,10 @@
       "content": "부칙 <제155호, 2021. 3. 18.>제1조(시행일) 이 규정은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20230830",
@@ -1724,10 +1603,10 @@
       "content": "부칙 <제183호, 2023. 8. 30.>제1조(시행일) 이 규정은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20231121",
@@ -1735,10 +1614,10 @@
       "content": "부칙 <제186호, 2023. 11. 21.>제1조(시행일) 이 규정은 2023년 11월 25일부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20240322",
@@ -1746,10 +1625,10 @@
       "content": "부칙 <제190호, 2024. 3. 22.>제1조(시행일) 이 규정은 2024년 3월 22일부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20240902",
@@ -1757,10 +1636,10 @@
       "content": "부칙 <제199호, 2024. 9. 2.>제1조(시행일) 이 규정은 2024년 9월 2일부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20250310",
@@ -1768,10 +1647,10 @@
       "content": "부칙 <제207호, 2025. 3. 10.>제1조(시행일) 이 규정은 2025년 3월 10일부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20250530",
@@ -1779,10 +1658,10 @@
       "content": "부칙 <제213호, 2025. 5. 30.>이 훈령은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20250723",
@@ -1790,10 +1669,10 @@
       "content": "부칙 <제216호, 2025. 7. 23.>이 훈령은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20251001",
@@ -1801,10 +1680,10 @@
       "content": "부칙 <제1호, 2025. 10. 1.>제1조(시행일) 이 영은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20251113",
@@ -1812,10 +1691,10 @@
       "content": "부칙 <제2호, 2025. 11. 13.>제1조(시행일) 이 영은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20260401",
@@ -1823,10 +1702,10 @@
       "content": "부칙 <제13호, 2026. 4. 1.>제1조(시행일) 이 영은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
     },
     {
       "promulgation_date": "20260417",
@@ -1834,10 +1713,21 @@
       "content": "부칙 <제15호, 2026. 4. 17.>제1조(시행일) 이 영은 발령한 날부터 시행한다.",
       "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
       "is_future": false,
-      "source_mst": "2100000278038",
+      "source_mst": "2100000291018",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260417"
+      "version_enforcement_date": "20261229"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "26",
+      "content": "부칙 <제26호, 2026. 12. 29.>제1조(시행일) 이 영은 발령한 날부터 시행한다.",
+      "provision_id": "admrul:성평등가족부소속공무원인사관리규정#ADDENDUM",
+      "is_future": false,
+      "source_mst": "2100000291018",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261229"
     }
   ],
   "appendices": [
@@ -1850,17 +1740,17 @@
       "content": "【별지 제1호 서식]\n\nㅇㅇ휴직 사전예고서\n\n(ㅇㅇ휴직 사용예정자)\n┌──────────┬─────────┐\n│소속                │                  │\n├──────────┼┬────┬───┤\n│성명                ││생년월일│      │\n├──────────┼┴────┴───┤\n│출산휴가 또는       │～                │\n│병가 사용(예정)기간 │                  │\n├──────────┼─────────┤\n│ ㅇㅇ휴직 예정기간  │∼           ,         ∼ │\n├──────────┴─────────┤\n│위와 같이 휴직 사전예고서를 제출합니다. │\n│                                        │\n│신청일        .   .   .                 │\n│신청인  ○  ○  ○  (서명)              │\n│                                        │\n│성평등가족부장관 귀하                   │\n└────────────────────┘",
       "is_file_only": false,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163578681",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173302111",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163578677",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173302107",
           "name": "",
           "file_store_url": ""
         },
         {
           "type": "pdf",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163578681",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173302111",
           "name": "",
           "file_store_url": ""
         }
@@ -1876,7 +1766,7 @@
   "attachments": [
     {
       "name": "성평등가족부 소속공무원 인사관리규정(전문).hwpx",
-      "url": "http://law.go.kr/flDownload.do?flSeq=163578503",
+      "url": "http://law.go.kr/flDownload.do?flSeq=173301401",
       "filename": "성평등가족부 소속공무원 인사관리규정(전문).hwpx",
       "file_dir": "첨부파일",
       "local_path": "첨부파일/성평등가족부 소속공무원 인사관리규정(전문).hwpx",
@@ -1884,7 +1774,7 @@
     },
     {
       "name": "성평등가족부 소속공무원 인사관리규정(전문).pdf",
-      "url": "http://law.go.kr/flDownload.do?flSeq=163578507",
+      "url": "http://law.go.kr/flDownload.do?flSeq=173301405",
       "filename": "성평등가족부 소속공무원 인사관리규정(전문).pdf",
       "file_dir": "첨부파일",
       "local_path": "첨부파일/성평등가족부 소속공무원 인사관리규정(전문).pdf",
@@ -1908,7 +1798,7 @@
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
-    "addenda_count": 18,
+    "addenda_count": 19,
     "appendices_count": 1,
     "attachments_count": 2
   },
