@@ -243,7 +243,9 @@
             "source_provision_id": "admrul:생물다양성연구정보관리및정보시스템운영규정#JO0017",
             "reference_id": "law:공공기관의정보공개에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json"
+            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_git_path": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -263,7 +265,9 @@
             "source_provision_id": "admrul:생물다양성연구정보관리및정보시스템운영규정#JO0017",
             "reference_id": "law:공공기관의정보공개에관한법률#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json"
+            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_git_path": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -306,7 +310,11 @@
             "source_provision_id": "admrul:생물다양성연구정보관리및정보시스템운영규정#JO0019",
             "reference_id": "admrul:공공데이터관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공공데이터 관리지침/공공데이터 관리지침.json"
+            "target_git_path_guess": "공공데이터 관리지침/공공데이터 관리지침.json",
+            "target_git_path": "공공데이터 관리지침/공공데이터 관리지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -326,7 +334,11 @@
             "source_provision_id": "admrul:생물다양성연구정보관리및정보시스템운영규정#JO0019",
             "reference_id": "admrul:기후에너지환경부데이터품질관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기후에너지환경부 데이터 품질관리 규정/기후에너지환경부 데이터 품질관리 규정.json"
+            "target_git_path_guess": "기후에너지환경부 데이터 품질관리 규정/기후에너지환경부 데이터 품질관리 규정.json",
+            "target_git_path": "기후에너지환경부 데이터 품질관리 규정/기후에너지환경부 데이터 품질관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
