@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0001",
             "reference_id": "law:원자력진흥법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "원자력진흥법/법률/원자력진흥법.json"
+            "target_git_path_guess": "원자력진흥법/법률/원자력진흥법.json",
+            "target_git_path": "원자력 진흥법/법률/원자력 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0001",
             "reference_id": "law:원자력진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "원자력진흥법/법률/원자력진흥법.json"
+            "target_git_path_guess": "원자력진흥법/법률/원자력진흥법.json",
+            "target_git_path": "원자력 진흥법/법률/원자력 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -107,7 +111,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0001",
             "reference_id": "law:에너지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "에너지법/법률/에너지법.json"
+            "target_git_path_guess": "에너지법/법률/에너지법.json",
+            "target_git_path": "에너지법/법률/에너지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -127,7 +133,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0001",
             "reference_id": "law:에너지법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "에너지법/법률/에너지법.json"
+            "target_git_path_guess": "에너지법/법률/에너지법.json",
+            "target_git_path": "에너지법/법률/에너지법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -157,9 +165,13 @@
             "target_url": "https://www.law.go.kr/행정규칙/과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정",
             "resolve_method": "html",
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
-            "reference_id": "admrul:과학기술정보통신부소관과학기술분야연구개발사업처리규정#DOC",
+            "reference_id": "admrul:과학기술정보통신부과학기술분야연구개발사업처리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정/과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정.json"
+            "target_git_path_guess": "과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정/과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정.json",
+            "target_git_path": "과학기술정보통신부 과학기술분야 연구개발사업처리규정/과학기술정보통신부 과학기술분야 연구개발사업처리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -177,9 +189,13 @@
             "target_url": "https://www.law.go.kr/행정규칙/과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정/제10조",
             "resolve_method": "html",
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
-            "reference_id": "admrul:과학기술정보통신부소관과학기술분야연구개발사업처리규정#JO0010",
+            "reference_id": "admrul:과학기술정보통신부과학기술분야연구개발사업처리규정#JO0010",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정/과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정.json"
+            "target_git_path_guess": "과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정/과학기술정보통신부 소관 과학기술분야 연구개발사업 처리규정.json",
+            "target_git_path": "과학기술정보통신부 과학기술분야 연구개발사업처리규정/과학기술정보통신부 과학기술분야 연구개발사업처리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -199,7 +215,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "reference_id": "admrul:산업기술혁신사업공통운영요령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "산업기술혁신사업 공통운영요령/산업기술혁신사업 공통운영요령.json"
+            "target_git_path_guess": "산업기술혁신사업 공통운영요령/산업기술혁신사업 공통운영요령.json",
+            "target_git_path": "산업기술혁신사업 공통 운영요령/산업기술혁신사업 공통 운영요령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -219,7 +239,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "reference_id": "admrul:산업기술혁신사업공통운영요령#JO0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "산업기술혁신사업 공통운영요령/산업기술혁신사업 공통운영요령.json"
+            "target_git_path_guess": "산업기술혁신사업 공통운영요령/산업기술혁신사업 공통운영요령.json",
+            "target_git_path": "산업기술혁신사업 공통 운영요령/산업기술혁신사업 공통 운영요령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -239,7 +263,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "reference_id": "law:한국연구재단법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국연구재단법/법률/한국연구재단법.json"
+            "target_git_path_guess": "한국연구재단법/법률/한국연구재단법.json",
+            "target_git_path": "한국연구재단법/법률/한국연구재단법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -259,7 +285,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "reference_id": "law:에너지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "에너지법/법률/에너지법.json"
+            "target_git_path_guess": "에너지법/법률/에너지법.json",
+            "target_git_path": "에너지법/법률/에너지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -279,7 +307,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "reference_id": "law:국가연구개발혁신법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -299,7 +329,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "reference_id": "law:국가연구개발혁신법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json"
+            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
+            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -319,7 +351,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "reference_id": "law:국가연구개발혁신법시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json"
+            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
+            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -339,7 +373,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -359,7 +397,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "reference_id": "law:국가연구개발혁신법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -402,7 +442,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0004",
             "reference_id": "law:원자력안전법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "원자력안전법/법률/원자력안전법.json"
+            "target_git_path_guess": "원자력안전법/법률/원자력안전법.json",
+            "target_git_path": "원자력안전법/법률/원자력안전법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -422,7 +464,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0004",
             "reference_id": "law:원자력안전법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "원자력안전법/법률/원자력안전법.json"
+            "target_git_path_guess": "원자력안전법/법률/원자력안전법.json",
+            "target_git_path": "원자력안전법/법률/원자력안전법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -442,7 +486,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0004",
             "reference_id": "law:원자력안전법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "원자력안전법/법률/원자력안전법.json"
+            "target_git_path_guess": "원자력안전법/법률/원자력안전법.json",
+            "target_git_path": "원자력안전법/법률/원자력안전법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -462,7 +508,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0004",
             "reference_id": "law:원자력안전법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "원자력안전법/법률/원자력안전법.json"
+            "target_git_path_guess": "원자력안전법/법률/원자력안전법.json",
+            "target_git_path": "원자력안전법/법률/원자력안전법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -482,7 +530,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0004",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -525,7 +577,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0006",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0021",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -557,7 +613,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0007",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -589,7 +649,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0008",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -609,7 +673,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0008",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0028",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -629,7 +697,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0008",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0029",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -649,7 +721,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0008",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -681,7 +757,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0009",
             "reference_id": "law:민법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json"
+            "target_git_path_guess": "민법/법률/민법.json",
+            "target_git_path": "민법/법률/민법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -701,7 +779,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0009",
             "reference_id": "law:민법#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json"
+            "target_git_path_guess": "민법/법률/민법.json",
+            "target_git_path": "민법/법률/민법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -721,7 +801,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0009",
             "reference_id": "law:공익법인의설립운영에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익법인의 설립ㆍ운영에 관한 법률/법률/공익법인의 설립ㆍ운영에 관한 법률.json"
+            "target_git_path_guess": "공익법인의 설립ㆍ운영에 관한 법률/법률/공익법인의 설립ㆍ운영에 관한 법률.json",
+            "target_git_path": "공익법인의 설립ㆍ운영에 관한 법률/법률/공익법인의 설립ㆍ운영에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -775,7 +857,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0012",
             "reference_id": "law:국가공무원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -795,7 +879,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0012",
             "reference_id": "law:국가공무원법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json"
+            "target_git_path_guess": "국가공무원법/법률/국가공무원법.json",
+            "target_git_path": "국가공무원법/법률/국가공무원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -815,7 +901,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0012",
             "reference_id": "law:공익법인의설립운영에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익법인의 설립ㆍ운영에 관한 법률/법률/공익법인의 설립ㆍ운영에 관한 법률.json"
+            "target_git_path_guess": "공익법인의 설립ㆍ운영에 관한 법률/법률/공익법인의 설립ㆍ운영에 관한 법률.json",
+            "target_git_path": "공익법인의 설립ㆍ운영에 관한 법률/법률/공익법인의 설립ㆍ운영에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -835,7 +923,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0012",
             "reference_id": "law:민사집행법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "민사집행법/법률/민사집행법.json"
+            "target_git_path_guess": "민사집행법/법률/민사집행법.json",
+            "target_git_path": "민사집행법/법률/민사집행법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -860,7 +950,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_file_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/별표/별표1_사업단장의 평가 절차.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -880,7 +975,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0012",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -912,7 +1011,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0013",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -937,7 +1040,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_file_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/별표/별표2_사업단장 선정평가지표.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -969,7 +1077,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0014",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0015",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -989,7 +1101,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0014",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1021,7 +1137,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0015",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1064,7 +1184,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0017",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0021",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1129,7 +1253,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0021",
             "reference_id": "law:전자서명법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자서명법/법률/전자서명법.json"
+            "target_git_path_guess": "전자서명법/법률/전자서명법.json",
+            "target_git_path": "전자서명법/법률/전자서명법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1149,7 +1275,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0021",
             "reference_id": "law:전자서명법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자서명법/법률/전자서명법.json"
+            "target_git_path_guess": "전자서명법/법률/전자서명법.json",
+            "target_git_path": "전자서명법/법률/전자서명법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1181,7 +1309,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0022",
             "reference_id": "law:과학기술기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json"
+            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json",
+            "target_git_path": "과학기술기본법/법률/과학기술기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1201,7 +1331,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0022",
             "reference_id": "law:과학기술기본법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json"
+            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json",
+            "target_git_path": "과학기술기본법/법률/과학기술기본법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1255,7 +1387,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0025",
             "reference_id": "law:국가연구개발혁신법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1275,7 +1409,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0025",
             "reference_id": "law:국가연구개발혁신법#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1307,7 +1443,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0026",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0020",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1327,7 +1467,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0026",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0024",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1347,7 +1491,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0026",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0020",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1367,7 +1515,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0026",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0025",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1454,7 +1606,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0032",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0029",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1486,7 +1642,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0033",
             "reference_id": "law:국가연구개발혁신법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1506,7 +1664,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0033",
             "reference_id": "law:국가연구개발혁신법#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1526,7 +1686,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0033",
             "reference_id": "law:국가연구개발혁신법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1546,7 +1708,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0033",
             "reference_id": "law:국가연구개발혁신법#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1566,7 +1730,9 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0033",
             "reference_id": "law:국가연구개발혁신법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1620,7 +1786,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0036",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0020",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1640,7 +1810,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0036",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0024",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1672,7 +1846,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0037",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0020",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1692,7 +1870,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0037",
             "reference_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0024",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json"
+            "target_git_path_guess": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_git_path": "혁신형 소형모듈원자로 기술개발사업 공동운영관리규정/혁신형 소형모듈원자로 기술개발사업 공동운영관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1768,7 +1950,11 @@
             "source_provision_id": "admrul:혁신형소형모듈원자로기술개발사업공동운영관리규정#JO0042",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],

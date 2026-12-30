@@ -78,7 +78,9 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0002",
             "reference_id": "law:국가를당사자로하는계약에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json"
+            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json",
+            "target_git_path": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -143,7 +145,9 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0006",
             "reference_id": "law:군사기밀보호법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "군사기밀보호법/법률/군사기밀보호법.json"
+            "target_git_path_guess": "군사기밀보호법/법률/군사기밀보호법.json",
+            "target_git_path": "군사기밀 보호법/법률/군사기밀 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -163,7 +167,9 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0006",
             "reference_id": "law:군사기밀보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "군사기밀보호법/법률/군사기밀보호법.json"
+            "target_git_path_guess": "군사기밀보호법/법률/군사기밀보호법.json",
+            "target_git_path": "군사기밀 보호법/법률/군사기밀 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -183,7 +189,9 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0006",
             "reference_id": "law:국가정보원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가정보원법/법률/국가정보원법.json"
+            "target_git_path_guess": "국가정보원법/법률/국가정보원법.json",
+            "target_git_path": "국가정보원법/법률/국가정보원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -203,7 +211,9 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0006",
             "reference_id": "law:국가정보원법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가정보원법/법률/국가정보원법.json"
+            "target_git_path_guess": "국가정보원법/법률/국가정보원법.json",
+            "target_git_path": "국가정보원법/법률/국가정보원법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -257,7 +267,11 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0009",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -282,7 +296,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지1_정책연구과제 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -307,7 +326,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지1_정책연구과제 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -339,7 +363,11 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0010",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -364,7 +392,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지2_정책연구과제 차별성 검토보고서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -401,7 +434,12 @@
             "target_unit": "BJ0003",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지3_용역위촉 계획서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -426,7 +464,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지4_용역신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -458,7 +501,9 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0012",
             "reference_id": "law:국가를당사자로하는계약에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json"
+            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json",
+            "target_git_path": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -478,7 +523,9 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0012",
             "reference_id": "law:국가를당사자로하는계약에관한법률#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json"
+            "target_git_path_guess": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json",
+            "target_git_path": "국가를 당사자로 하는 계약에 관한 법률/법률/국가를 당사자로 하는 계약에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -503,7 +550,12 @@
             "target_unit": "BJ0005",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지5_연구자 선정 심의 결과서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -535,7 +587,11 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0013",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -555,7 +611,11 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0013",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -580,7 +640,12 @@
             "target_unit": "BJ0003",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지3_용역위촉 계획서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -632,7 +697,11 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0014",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -657,7 +726,12 @@
             "target_unit": "BJ0006",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지6_용역수행지침서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -682,7 +756,12 @@
             "target_unit": "BJ0004",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지4_용역신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -730,7 +809,12 @@
             "target_unit": "BJ0009",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0009",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지9_연구진행상황 점검 결과서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -778,7 +862,12 @@
             "target_unit": "BJ0010",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0010",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지10_평가결과서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -810,7 +899,11 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0019",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -847,7 +940,12 @@
             "target_unit": "BJ0011",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#BJ0011",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_file_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/별지/별지11_활용결과 보고서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -890,7 +988,11 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0022",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -910,7 +1012,11 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0022",
             "reference_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0018",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json"
+            "target_git_path_guess": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_git_path": "민주평화통일자문회의사무처 정책연구용역 관리규정/민주평화통일자문회의사무처 정책연구용역 관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -942,7 +1048,9 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0023",
             "reference_id": "law:공공기관의정보공개에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json"
+            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_git_path": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -962,7 +1070,9 @@
             "source_provision_id": "admrul:민주평화통일자문회의사무처정책연구용역관리규정#JO0023",
             "reference_id": "law:공공기관의정보공개에관한법률#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json"
+            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_git_path": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],

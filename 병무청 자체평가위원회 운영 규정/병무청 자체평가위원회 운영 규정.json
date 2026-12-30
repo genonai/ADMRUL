@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:병무청자체평가위원회운영규정#JO0001",
             "reference_id": "law:정부업무평가기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부업무평가 기본법/법률/정부업무평가 기본법.json"
+            "target_git_path_guess": "정부업무평가 기본법/법률/정부업무평가 기본법.json",
+            "target_git_path": "정부업무평가 기본법/법률/정부업무평가 기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:병무청자체평가위원회운영규정#JO0001",
             "reference_id": "law:정부업무평가기본법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부업무평가 기본법/법률/정부업무평가 기본법.json"
+            "target_git_path_guess": "정부업무평가 기본법/법률/정부업무평가 기본법.json",
+            "target_git_path": "정부업무평가 기본법/법률/정부업무평가 기본법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -130,7 +134,11 @@
             "source_provision_id": "admrul:병무청자체평가위원회운영규정#JO0003",
             "reference_id": "admrul:병무청자체평가위원회운영규정#JO0003_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "병무청 자체평가위원회 운영 규정/병무청 자체평가위원회 운영 규정.json"
+            "target_git_path_guess": "병무청 자체평가위원회 운영 규정/병무청 자체평가위원회 운영 규정.json",
+            "target_git_path": "병무청 자체평가위원회 운영 규정/병무청 자체평가위원회 운영 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -155,7 +163,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:병무청자체평가위원회운영규정#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "병무청 자체평가위원회 운영 규정/병무청 자체평가위원회 운영 규정.json"
+            "target_git_path_guess": "병무청 자체평가위원회 운영 규정/병무청 자체평가위원회 운영 규정.json",
+            "target_git_path": "병무청 자체평가위원회 운영 규정/병무청 자체평가위원회 운영 규정.json",
+            "target_git_file_path": "병무청 자체평가위원회 운영 규정/별지/별지1_직무윤리 사전진단서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -275,7 +288,11 @@
             "source_provision_id": "admrul:병무청자체평가위원회운영규정#JO0010",
             "reference_id": "admrul:병무청사무분장규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "병무청 사무분장 규정/병무청 사무분장 규정.json"
+            "target_git_path_guess": "병무청 사무분장 규정/병무청 사무분장 규정.json",
+            "target_git_path": "병무청 사무분장 규정/병무청 사무분장 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -295,7 +312,11 @@
             "source_provision_id": "admrul:병무청자체평가위원회운영규정#JO0010",
             "reference_id": "admrul:병무청사무분장규정#JO0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "병무청 사무분장 규정/병무청 사무분장 규정.json"
+            "target_git_path_guess": "병무청 사무분장 규정/병무청 사무분장 규정.json",
+            "target_git_path": "병무청 사무분장 규정/병무청 사무분장 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -376,7 +397,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:병무청자체평가위원회운영규정#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "병무청 자체평가위원회 운영 규정/병무청 자체평가위원회 운영 규정.json"
+            "target_git_path_guess": "병무청 자체평가위원회 운영 규정/병무청 자체평가위원회 운영 규정.json",
+            "target_git_path": "병무청 자체평가위원회 운영 규정/병무청 자체평가위원회 운영 규정.json",
+            "target_git_file_path": "병무청 자체평가위원회 운영 규정/별지/별지2_보안 서약서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -396,7 +422,9 @@
             "source_provision_id": "admrul:병무청자체평가위원회운영규정#JO0015",
             "reference_id": "law:보안업무규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "보안업무규정/법률/보안업무규정.json"
+            "target_git_path_guess": "보안업무규정/법률/보안업무규정.json",
+            "target_git_path": "보안업무규정/법률/보안업무규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
