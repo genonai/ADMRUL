@@ -1147,6 +1147,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20190927"
+    },
+    {
+      "promulgation_date": "20261221",
+      "promulgation_no": "18",
+      "content": "부칙 <제18호, 2026. 12. 21.>제1조(시행일) 이 규칙은 2027년 1월 1일부터 시행한다.제2조(경과조치)「방송미디어통신위원회의 설치 및 운영에 관한 법률」부칙 제5조제3항에 따라 위원회에 고용이 승계된 직원이 종전 방송통신심의위원회 사무처 직원(종전 방송위원회 사무처 직원 및 정보통신윤리위원회 사무국 직원을 포함한다)으로서 근무한 기간에 대하여는 이 규정에 따라 근속한 것으로 본다.",
+      "provision_id": "admrul:방송통신심의위원회사무처보수규칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2200000109597",
+      "source_version_uid": "",
+      "source_revision_type": "폐지제정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -1347,8 +1359,14 @@
   "addendum_provision_id": "admrul:방송통신심의위원회사무처보수규칙#ADDENDUM",
   "amendment_provision_id": "admrul:방송통신심의위원회사무처보수규칙#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20270101",
+    "revision_type": "폐지제정"
+  },
+  "version_count": 2,
   "git_path": "방송통신심의위원회 사무처 보수규칙/방송통신심의위원회 사무처 보수규칙.json"
 }
