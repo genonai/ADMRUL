@@ -131,7 +131,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:약제급여목록및급여상한금액표#JO0001"
+        "provision_id": "admrul:약제급여목록및급여상한금액표#JO0001",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제1조(목적) 이 표는 국민건강보험법 시행령 제22조제1항 및 국민건강보험 요양급여의 기준에 관한 규칙 제8조제2항의 규정에 의한 약제 급여 목록 및 급여 상한금액을 정함을 목적으로 한다."
+          }
+        ]
       },
       {
         "article_no": "제2조",
@@ -2115,6 +2122,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20261201"
+    },
+    {
+      "promulgation_date": "20261228",
+      "promulgation_no": "2026-285",
+      "content": "부칙 <제2026-285호, 2026. 12. 28.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다. 다만, 다음 각 호의 사항은 각 호의 구분에 따른 날부터 시행한다.1. 별지1에 따라 신설되는 약제 : 별지1에 따라 신설되는 약제 중 상한금액 변경은 붙임1에 기재된 날2. 별지2에 따라 신설되는 약제 : 2027년 1월 15일3. 별지4에 따라 변경되는 약제 : 2027년 4월 1일4. 별지5에 따라 변경되는 약제 : 2027년 12월 1일5. 별지6에 따라 변경되는 약제 : 2028년 1월 1일6. 별지7에 따라 변경되는 약제 : 2030년 1월 1일제2조(삭제되는 약제의 보험급여 기한에 관한 경과조치) 별표 1의 개정규정에도 불구하고 ‘별지8’에 따라 삭제되는 약제는 2027년 6월 30일까지 요양급여 대상으로 본다.",
+      "provision_id": "admrul:약제급여목록및급여상한금액표#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290770",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -2297,8 +2316,10 @@
   "addendum_provision_id": "admrul:약제급여목록및급여상한금액표#ADDENDUM",
   "amendment_provision_id": "admrul:약제급여목록및급여상한금액표#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "약제 급여 목록 및 급여 상한금액표/약제 급여 목록 및 급여 상한금액표.json"
 }
