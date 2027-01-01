@@ -462,8 +462,10 @@
   "addendum_provision_id": "admrul:단위면적당표준비용및적용기준#ADDENDUM",
   "amendment_provision_id": "admrul:단위면적당표준비용및적용기준#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "단위면적당 표준비용 및 적용기준/단위면적당 표준비용 및 적용기준.json"
 }
