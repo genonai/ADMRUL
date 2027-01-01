@@ -123,7 +123,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:플라스틱재생원료사용의무에관한고시#JO0002"
+        "provision_id": "admrul:플라스틱재생원료사용의무에관한고시#JO0002",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제2조(플라스틱 재생원료의 범위) 플라스틱 재생원료의 범위는 「자원의 절약과 재활용촉진에 관한 법률 시행규칙」(이하 \"규칙\"이라 한다) 제1조의2제3호를 적용한다."
+          }
+        ]
       },
       {
         "article_no": "제3조",
@@ -134,7 +141,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:플라스틱재생원료사용의무에관한고시#JO0003"
+        "provision_id": "admrul:플라스틱재생원료사용의무에관한고시#JO0003",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제3조(운영기관) ① 기후에너지환경부장관은 「자원의 절약과 재활용촉진에 관한 법률 시행령」(이하 \"영\"이라 한다) 제48조제3항제4의6호에 따라 플라스틱 재생원료 사용의무에 관한 업무를 한국환경공단(이하 \"공단\"이라 한다)에 위탁한다.② 운영기관은 다음 각 호의 업무를 수행하여야 한다.1. 플라스틱 재생원료 사용의무 대상 선정 및 통보2. 플라스틱 재생원료 사용의무 이행계획서 접수 및 구비서류 확인3. 플라스틱 재생원료 사용의무 이행실적 보고서 접수ㆍ확인4. 플라스틱 재생원료 사용의무 이행실적 보고서 제출에 따른 실적검증 및 검토5. 플라스틱 재생원료 사용의무 이행실적 검토결과에 따른 실적확정 및 회신6. 플라스틱 재생원료 사용의무 이행실적 결과 관련 사후관리7. 플라스틱 재생원료 사용의무 이의신청에 대한 조치8. 그 밖에 기후에너지환경부장관이 필요하다고 인정하는 사항"
+          }
+        ]
       },
       {
         "article_no": "제4조",
@@ -292,7 +306,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:플라스틱재생원료사용의무에관한고시#JO0005"
+        "provision_id": "admrul:플라스틱재생원료사용의무에관한고시#JO0005",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제5조(플라스틱 재생원료 사용의무 대상 및 통보) ① 법 제33조의3제1항 및 영 제38조에 해당하는 사용의무자는 별표 1에 따라 선정한다.② 공단은 법 제16조에 따른 재활용의무생산자에 대해 의무이행 연도 기준으로 전 연도 7월31일까지 확정된 의무이행 전전연도 출고량 자료에 따라 플라스틱 재생원료 사용의무 대상자를 선정하고, 제7조제1항의 규정에 의한 사업자단체의 장에게 의무이행 전 연도 9월30일까지 선정 내역을 통보하여야 한다."
+          }
+        ]
       },
       {
         "article_no": "제6조",
@@ -354,7 +375,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:플라스틱재생원료사용의무에관한고시#JO0006"
+        "provision_id": "admrul:플라스틱재생원료사용의무에관한고시#JO0006",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제6조(플라스틱 재생원료 사용의무) 사용의무자는 제품ㆍ용기의 제작 시 별표 2의 플라스틱 재생원료 사용의무율 이상 플라스틱 재생원료를 사용하여야 한다. 플라스틱 재생원료 사용의무 이행 확인을 위한 플라스틱 재생원료 사용률은 별표 2의 산식에 따라 산정한다."
+          }
+        ]
       },
       {
         "article_no": "제7조",
@@ -754,6 +782,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20251001"
+    },
+    {
+      "promulgation_date": "20261228",
+      "promulgation_no": "2026-337",
+      "content": "부칙 <제2026-337호, 2026. 12. 28.>이 고시는 2027년 1월 1일부터 시행한다.",
+      "provision_id": "admrul:플라스틱재생원료사용의무에관한고시#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290922",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -990,8 +1030,10 @@
   "addendum_provision_id": "admrul:플라스틱재생원료사용의무에관한고시#ADDENDUM",
   "amendment_provision_id": "admrul:플라스틱재생원료사용의무에관한고시#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "플라스틱 재생원료 사용의무에 관한 고시/플라스틱 재생원료 사용의무에 관한 고시.json"
 }
