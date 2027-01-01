@@ -131,7 +131,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:2026년지방세시가표준액산정을위한기준가격재산정및추가산정고시#JO0001"
+        "provision_id": "admrul:2026년지방세시가표준액산정을위한기준가격재산정및추가산정고시#JO0001",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제1조(목적) 이 고시는 「지방세법」 제4조제2항, 같은 법 시행령 제4조제1항 및 「지방세 시가표준액 조사ㆍ산정 기준」 제2조제4호에 따라 행정안전부장관에게 위임된 기준가격을 정함을 목적으로 한다."
+          }
+        ]
       },
       {
         "article_no": "제2조",
@@ -142,7 +149,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:2026년지방세시가표준액산정을위한기준가격재산정및추가산정고시#JO0002"
+        "provision_id": "admrul:2026년지방세시가표준액산정을위한기준가격재산정및추가산정고시#JO0002",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제2조(기준가격) 「지방세법」 제4조제2항, 같은 법 시행령 제4조제1항 및 「지방세 시가표준액 조사ㆍ산정 기준」 제2조제4호에 따른 기준가격은 별표와 같다."
+          }
+        ]
       },
       {
         "article_no": "제3조",
@@ -174,7 +188,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:2026년지방세시가표준액산정을위한기준가격재산정및추가산정고시#JO0003"
+        "provision_id": "admrul:2026년지방세시가표준액산정을위한기준가격재산정및추가산정고시#JO0003",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제3조(재검토기한) 행정안전부장관은 이 고시에 대하여「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 2027년 1월 1일 기준으로 매 3년이 되는 시점(매 3년째의 12월 31일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 해야 한다."
+          }
+        ]
       }
     ]
   },
@@ -189,6 +210,18 @@
       "source_version_uid": "",
       "source_revision_type": "제정",
       "version_enforcement_date": "20260527"
+    },
+    {
+      "promulgation_date": "20261228",
+      "promulgation_no": "2026-87",
+      "content": "부칙 <제2026-87호, 2026. 12. 28.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.제2조(적용례) 이 고시는 2027년 1월 1일 이후 납세의무가 성립하는 분부터 적용한다.",
+      "provision_id": "admrul:2026년지방세시가표준액산정을위한기준가격재산정및추가산정고시#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000291118",
+      "source_version_uid": "",
+      "source_revision_type": "제정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -276,8 +309,10 @@
   "addendum_provision_id": "admrul:2026년지방세시가표준액산정을위한기준가격재산정및추가산정고시#ADDENDUM",
   "amendment_provision_id": "admrul:2026년지방세시가표준액산정을위한기준가격재산정및추가산정고시#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "2026년 지방세 시가표준액 산정을 위한 기준가격 재산정 및 추가산정 고시/2026년 지방세 시가표준액 산정을 위한 기준가격 재산정 및 추가산정 고시.json"
 }
