@@ -422,6 +422,18 @@
       "source_version_uid": "",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20240517"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "77",
+      "content": "부칙 <제77호, 2026. 12. 22.>제1조(시행일) 이 훈령은 2027년 1월 1일부터 시행한다.",
+      "provision_id": "admrul:천연기념물(식물)관리지침#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290368",
+      "source_version_uid": "",
+      "source_revision_type": "폐지제정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -735,8 +747,14 @@
   "addendum_provision_id": "admrul:천연기념물(식물)관리지침#ADDENDUM",
   "amendment_provision_id": "admrul:천연기념물(식물)관리지침#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20270101",
+    "revision_type": "폐지제정"
+  },
+  "version_count": 2,
   "git_path": "천연기념물(식물) 관리지침/천연기념물(식물) 관리지침.json"
 }
