@@ -122,7 +122,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0002"
+        "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0002",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제2조(월별 보험료액의 상한) 월별 보험료액의 상한액은 다음 각호와 같다.<개정 2018. 12. 31., 2019. 12. 31., 2020. 12. 31., 2021. 12. 30., 2022. 12. 30, 2023. 12. 26., 2024. 12. 30., 2025. 12. 24., 2026. 12. 28.>1. 직장가입자의 보수월액보험료 : 9,431,580원2. 직장가입자의 소득월액 보험료 및 지역가입자의 월별 보험료액 : 4,715,790원"
+          }
+        ]
       },
       {
         "article_no": "제3조",
@@ -165,7 +172,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0004"
+        "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#JO0004",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제4조(재검토기한) 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 이 고시 발령 후의 법령이나 현실여건의 변화 등을 검토하여 이 고시의 폐지, 개정 등의 조치를 하여야 하는 기한은 2027년 12월 31일까지로 한다.<개정 2018. 12. 31., 2019. 12. 31., 2020. 12. 31., 2021. 12. 30., 2022. 12. 30., 2023. 12. 26, 2024. 12. 30., 2025. 12. 24. 2026. 12. 28.>"
+          }
+        ]
       }
     ]
   },
@@ -279,6 +293,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260101"
+    },
+    {
+      "promulgation_date": "20261228",
+      "promulgation_no": "2026-280",
+      "content": "부칙 <제2026-280호, 2026. 12. 28.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.제2조(월별 건강보험료액의 상한과 하한에 관한 적용례) 제2조 개정 규정 및 제3조 개정 규정은 2027년 1월분 보험료를 산정하는 경우부터 적용한다.",
+      "provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290764",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -326,8 +352,10 @@
   "addendum_provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#ADDENDUM",
   "amendment_provision_id": "admrul:월별건강보험료액의상한과하한에관한고시#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "월별 건강보험료액의 상한과 하한에 관한 고시/월별 건강보험료액의 상한과 하한에 관한 고시.json"
 }
