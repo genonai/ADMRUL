@@ -2226,6 +2226,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260818"
+    },
+    {
+      "promulgation_date": "20261221",
+      "promulgation_no": "2026-144",
+      "content": "부칙 <제2026-144호, 2026. 12. 21.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.제2조(기존 내항여객운송사업자에 대한 경과조치) 이 고시 시행 당시 내항여객운송사업을 영위하고 있는 자에 대해서는 이 고시 시행일부터 6개월 이내 별지 제10호의 개정 서식에 따른 차량운임 신고를 하여야 한다.",
+      "provision_id": "admrul:해운법시행규칙에따라정하는내항해운에관한고시#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290052",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -2679,8 +2691,10 @@
   "addendum_provision_id": "admrul:해운법시행규칙에따라정하는내항해운에관한고시#ADDENDUM",
   "amendment_provision_id": "admrul:해운법시행규칙에따라정하는내항해운에관한고시#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "해운법 시행규칙에 따라 정하는 내항해운에 관한 고시/해운법 시행규칙에 따라 정하는 내항해운에 관한 고시.json"
 }
