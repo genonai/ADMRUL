@@ -420,6 +420,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260101"
+    },
+    {
+      "promulgation_date": "20261224",
+      "promulgation_no": "2026-27",
+      "content": "부칙 <제2026-27호, 2026. 12. 24.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.",
+      "provision_id": "admrul:상품의명칭과류구분에관한고시#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290696",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -508,8 +520,10 @@
   "addendum_provision_id": "admrul:상품의명칭과류구분에관한고시#ADDENDUM",
   "amendment_provision_id": "admrul:상품의명칭과류구분에관한고시#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "상품의 명칭과 류 구분에 관한 고시/상품의 명칭과 류 구분에 관한 고시.json"
 }
