@@ -2050,6 +2050,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260112"
+    },
+    {
+      "promulgation_date": "20261228",
+      "promulgation_no": "2026-322",
+      "content": "부칙 <제2026-322호, 2026. 12. 28.>제1조(시행일) 이 규정은 2027년 1월 1일부터 시행한다.제2조(경과조치) 이 고시에 의해 산업ㆍ건물용 가스보일러, 가스진공온수보일러의 기존 인증모델은 고시개정일로부터 6개월 이내에 고효율 시험기관의 성적서를 공단이사장에게 제출하여 변경된 인증기술기준에 적합할 경우에만 고효율에너지기자재로 본다. 다만. 기존 인증모델의 잔여 유효기간이 6개월 이상인 경우 개정된 인증기준에 대한 고효율 시험기관의 시험성적서 제출기한을 인증유효기간 이내로 할 수 있다. 단, 이 고시 시행일 이전에 시험을 접수하여 고시 시행일 이후에 발급받은 시험성적서를 기반으로 인증 신청을 하는 경우에는 종전의 규정을 적용하여 인증서를 발급할 수 있다.",
+      "provision_id": "admrul:고효율에너지기자재보급촉진에관한규정#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290130",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -2565,8 +2577,10 @@
   "addendum_provision_id": "admrul:고효율에너지기자재보급촉진에관한규정#ADDENDUM",
   "amendment_provision_id": "admrul:고효율에너지기자재보급촉진에관한규정#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "고효율에너지기자재 보급 촉진에 관한 규정/고효율에너지기자재 보급 촉진에 관한 규정.json"
 }
