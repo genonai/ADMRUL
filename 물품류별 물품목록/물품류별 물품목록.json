@@ -75,8 +75,10 @@
   "addendum_provision_id": "admrul:물품류별물품목록#ADDENDUM",
   "amendment_provision_id": "admrul:물품류별물품목록#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "물품류별 물품목록/물품류별 물품목록.json"
 }
