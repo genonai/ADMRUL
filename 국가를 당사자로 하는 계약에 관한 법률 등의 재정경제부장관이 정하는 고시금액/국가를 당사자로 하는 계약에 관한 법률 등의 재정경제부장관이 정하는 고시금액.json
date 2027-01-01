@@ -194,7 +194,20 @@
       }
     ]
   },
-  "addenda": [],
+  "addenda": [
+    {
+      "promulgation_date": "20261216",
+      "promulgation_no": "2026-119",
+      "content": "부칙 <제2026-119호, 2026. 12. 16.>① 이 고시는 2027년 1월 1일부터 시행한다.② 이 고시 시행과 동시에 재정경제부고시 제2026-439호 「국가를 당사자로 하는 계약에 관한 법률 등의 재정경제부 장관이 정하는 고시금액」은 폐지한다.",
+      "provision_id": "admrul:국가를당사자로하는계약에관한법률등의재정경제부장관이정하는고시금액#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000289694",
+      "source_version_uid": "",
+      "source_revision_type": "폐지제정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
+    }
+  ],
   "appendices": [],
   "attachments": [
     {
@@ -239,8 +252,14 @@
   "addendum_provision_id": "admrul:국가를당사자로하는계약에관한법률등의재정경제부장관이정하는고시금액#ADDENDUM",
   "amendment_provision_id": "admrul:국가를당사자로하는계약에관한법률등의재정경제부장관이정하는고시금액#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20270101",
+    "revision_type": "폐지제정"
+  },
+  "version_count": 2,
   "git_path": "국가를 당사자로 하는 계약에 관한 법률 등의 재정경제부장관이 정하는 고시금액/국가를 당사자로 하는 계약에 관한 법률 등의 재정경제부장관이 정하는 고시금액.json"
 }
