@@ -483,6 +483,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20240820"
+    },
+    {
+      "promulgation_date": "20261210",
+      "promulgation_no": "503",
+      "content": "부칙 <제503호, 2026. 12. 10.>제1조 (시행일) 이 지침은 2027년 1월 1일부터 시행한다.제2조 (종전 예규의 폐지) 종전 입찰에 있어서의 부당한 공동행위 심사지침(공정거래위원회 예규 제462호)은 이를 폐지한다.제3조 (입찰참가자격제한 조치 요청에 관한 경과조치) ① 이 지침의 개정 규정에도 불구하고 2021년 12월 31일까지 부과된 벌점은 입찰참가자격제한 요청 등을 위한 누적벌점 산정시 산입하지 아니한다.② 2022. 1. 1.부터 2026. 12. 31.의 기간 동안 부과 받은 벌점이 있는 사업자(또는 사업자단체)에 대해서는 종전 규정인 입찰에 있어서의 부당한 공동행위 심사지침(공정거래위원회 예규 제462호)의 ‘4.(2) 입찰참가자격제한 조치 요청’ 규정을 적용한다. 다만, 종전 규정의 적용은 이 지침 시행일 이후 2031년 12월 31일까지의 기간 내 최초로 입찰참가자격 제한 요청이 이루어지는 경우에 한한다.",
+      "provision_id": "admrul:입찰에있어서의부당한공동행위심사지침#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000289770",
+      "source_version_uid": "",
+      "source_revision_type": "폐지제정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -564,8 +576,14 @@
   "addendum_provision_id": "admrul:입찰에있어서의부당한공동행위심사지침#ADDENDUM",
   "amendment_provision_id": "admrul:입찰에있어서의부당한공동행위심사지침#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20270101",
+    "revision_type": "폐지제정"
+  },
+  "version_count": 2,
   "git_path": "입찰에 있어서의 부당한 공동행위 심사지침/입찰에 있어서의 부당한 공동행위 심사지침.json"
 }
