@@ -143,7 +143,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:방송미디어통신위원회와그소속기관의육아휴직결원보충을위한별도정원에관한세칙#JO0002"
+        "provision_id": "admrul:방송미디어통신위원회와그소속기관의육아휴직결원보충을위한별도정원에관한세칙#JO0002",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제2조(육아휴직 결원보충 활성화를 위한 별도정원) 「행정기관의 조직과 정원에 관한 통칙」 제24조의3에 따라 육아휴직 결원보충 활성화를 위해 2027년 1월 1일부터 2027년 12월 31일까지 방송미디어통신위원회에 두는 공무원의 별도정원은 [별표]와 같다."
+          }
+        ]
       }
     ]
   },
@@ -158,6 +165,18 @@
       "source_version_uid": "",
       "source_revision_type": "제정",
       "version_enforcement_date": "20260101"
+    },
+    {
+      "promulgation_date": "20261130",
+      "promulgation_no": "44",
+      "content": "부칙 <제44호, 2026. 11. 30.>제1조(시행일) 이 세칙은 2027년 1월 1일부터 시행한다.제2조(유효기간) 이 세칙은 2027년 12월 31일까지 효력을 가진다.",
+      "provision_id": "admrul:방송미디어통신위원회와그소속기관의육아휴직결원보충을위한별도정원에관한세칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000288870",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -236,8 +255,10 @@
   "addendum_provision_id": "admrul:방송미디어통신위원회와그소속기관의육아휴직결원보충을위한별도정원에관한세칙#ADDENDUM",
   "amendment_provision_id": "admrul:방송미디어통신위원회와그소속기관의육아휴직결원보충을위한별도정원에관한세칙#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "방송미디어통신위원회와 그 소속기관의 육아휴직 결원보충을 위한 별도정원에 관한 세칙/방송미디어통신위원회와 그 소속기관의 육아휴직 결원보충을 위한 별도정원에 관한 세칙.json"
 }
