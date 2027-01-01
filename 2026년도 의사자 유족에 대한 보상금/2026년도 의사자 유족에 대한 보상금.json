@@ -49,7 +49,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:2026년도의사자유족에대한보상금#DOC"
+        "provision_id": "admrul:2026년도의사자유족에대한보상금#DOC",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "2027년도 의사자 유족에 대한 보상금은 의사상자심사위원회의 심의 및 의결을 거쳐 결정한 258,506,000원으로 한다."
+          }
+        ]
       }
     ]
   },
@@ -75,6 +82,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260101"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "2026-268",
+      "content": "부칙 <제2026-268호, 2026. 12. 22.>이 고시는 2027년 1월 1일부터 시행한다.",
+      "provision_id": "admrul:2026년도의사자유족에대한보상금#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290224",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -117,8 +136,10 @@
   "addendum_provision_id": "admrul:2026년도의사자유족에대한보상금#ADDENDUM",
   "amendment_provision_id": "admrul:2026년도의사자유족에대한보상금#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "2026년도 의사자 유족에 대한 보상금/2026년도 의사자 유족에 대한 보상금.json"
 }
