@@ -2110,7 +2110,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:암검진실시기준#JO0012"
+        "provision_id": "admrul:암검진실시기준#JO0012",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제12조(검진비용의 청구 및 지급) ① 검진기관은 공단 전산시스템을 통해 다음 각 호 서식 내역을 등록한 후 검진비용을 청구한다.1. 별지 제8호서식 및 별지 제9호서식에 따른 검진비용 청구서. 다만, 별지 제9호서식은 제10조의 암검진 비용 지원 수검자분에 한한다.2. 별지 제10호서식부터 별지 제14호의3서식까지에 따른 암검진 결과 기록지3. 별지 제1호서식에 따른 문진표② 제1호의 검진비용 청구는 검진 완료일로부터 30일 이내에 하도록 하되, 당해 회계연도 내에서 동 청구 기간을 검진기관이 자체적으로 조정할 수 있다. 다만, 당해연도 미지급 검진비는 차기연도 예산범위 내에서 지급한다.③ 공단은 검진기관의 검진비용을 청구가 접수된 날로부터 15일 이내에 해당 검진기관의 건강보험요양급여비용 지급계좌에 입금하여야 한다.④ 공단은 제3항의 규정에 의하여 검진비용을 지급함에 있어 정산사유가 있을 경우에는 별표 3에 따른 \"암검진비용 정산 기준\"에 따라 정산ㆍ지급하여야 한다.⑤ 공단은 수검자가 암검진기관을 달리하여 다음 단계의 암검진을 받은 경우, 암검진의 진찰ㆍ상담료 및 행정비용을 해당 검진기관에 각각 지급할 수 있다.⑥ 공단은 수검자가 동일 검진기관에서 동일한 일자에 2개 이상 암종의 암검진을 받은 경우에는 진찰ㆍ상담료 및 행정비용을 1회만 산정하여 해당 검진기관에 지급한다. 다만, 수검자가 각각 다른 전문의로부터 각각 암검진 문진 및 상담을 받은 경우에는 진찰ㆍ상담료 및 행정비용을 암종별로 각각 산정하여 지급할 수 있다.⑦ 공단은 암검진기관이 토요일, 「관공서의 공휴일에 관한 규정(대통령령)」에 따른 공휴일에 암검진을 실시한 경우에는 건강검진 상담료 및 행정비용의 30%를 가산하여 지급할 수 있다.⑧ 공단은 장애의 정도가 심한 장애인이 장애인검진기관에서 암검진을 받을 경우 별표 1에서 정한 장애인안전ㆍ편의관리비를 지급할 수 있다. 다만, 동일 검진기관에서 동일한 일자에 2개 이상 암종의 암검진을 받은 경우에는 장애인검진비를 1회만 산정하여 해당 검진기관에 지급한다."
+          }
+        ]
       },
       {
         "article_no": "제13조",
@@ -2908,6 +2915,30 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260101"
+    },
+    {
+      "promulgation_date": "20261014",
+      "promulgation_no": "2026-214",
+      "content": "부칙 <제2026-214호, 2026. 10. 14.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.",
+      "provision_id": "admrul:암검진실시기준#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290380",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
+    },
+    {
+      "promulgation_date": "20261223",
+      "promulgation_no": "2026-271",
+      "content": "부칙 <제2026-271호, 2026. 12. 23.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.",
+      "provision_id": "admrul:암검진실시기준#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290380",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -3702,8 +3733,10 @@
   "addendum_provision_id": "admrul:암검진실시기준#ADDENDUM",
   "amendment_provision_id": "admrul:암검진실시기준#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "암검진 실시기준/암검진 실시기준.json"
 }
