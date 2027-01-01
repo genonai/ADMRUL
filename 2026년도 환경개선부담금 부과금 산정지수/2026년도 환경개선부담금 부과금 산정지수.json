@@ -49,7 +49,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "admrul:2026년도환경개선부담금부과금산정지수#DOC"
+        "provision_id": "admrul:2026년도환경개선부담금부과금산정지수#DOC",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "2027년도 환경개선부담금 부과금 산정지수는 2.505으로 한다."
+          }
+        ]
       }
     ]
   },
@@ -64,6 +71,18 @@
       "source_version_uid": "",
       "source_revision_type": "제정",
       "version_enforcement_date": "20260101"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "2026-324",
+      "content": "부칙 <제2026-324호, 2026. 12. 22.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.제2조(유효기간) 이 고시는 2027년 12월 31일까지 효력을 가진다.",
+      "provision_id": "admrul:2026년도환경개선부담금부과금산정지수#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000289808",
+      "source_version_uid": "",
+      "source_revision_type": "제정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -106,8 +125,10 @@
   "addendum_provision_id": "admrul:2026년도환경개선부담금부과금산정지수#ADDENDUM",
   "amendment_provision_id": "admrul:2026년도환경개선부담금부과금산정지수#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "2026년도 환경개선부담금 부과금 산정지수/2026년도 환경개선부담금 부과금 산정지수.json"
 }
