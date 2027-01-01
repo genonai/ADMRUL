@@ -187,6 +187,18 @@
       "source_version_uid": "",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20240101"
+    },
+    {
+      "promulgation_date": "20261218",
+      "promulgation_no": "2026-53",
+      "content": "부칙 <제2026-53호, 2026. 12. 18.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.제2조(재검토기한) 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 이 훈령은 2027년 1월 1일 기준으로 매 3년이 되는 시점(매 3년째의 12월 31일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 하여야 한다.",
+      "provision_id": "admrul:품질보증조달물품심사업무수탁기관지정#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290200",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -242,8 +254,10 @@
   "addendum_provision_id": "admrul:품질보증조달물품심사업무수탁기관지정#ADDENDUM",
   "amendment_provision_id": "admrul:품질보증조달물품심사업무수탁기관지정#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "품질보증조달물품 심사업무 수탁기관 지정/품질보증조달물품 심사업무 수탁기관 지정.json"
 }
