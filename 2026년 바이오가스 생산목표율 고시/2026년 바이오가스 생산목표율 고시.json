@@ -39,7 +39,7 @@
   "revision_reason": "◇ 제ㆍ개정 이유\nㅇ 「유기성 폐자원을 활용한 바이오가스의 생산 및 이용 촉진법」제5조제2항, 제3항 및 같은 법 시행령 제4조제2항에 따라 2026년 바이오가스 생산목표율을 정함\n◇ 주요내용\n가. 2026년 공공의무생산자 생산목표율(제1조)\nㅇ 2026년 공공의무생산자의 생산목표율은 50%로 정함\n나. 2026년 민간의무생산자 생산목표율(제2조)\nㅇ 2026년 민간의무생산자의 생산목표율은 10%로 정함",
   "body": {
     "format": "articles",
-    "article_count": 2,
+    "article_count": 3,
     "articles": [
       {
         "article_no": "제1조",
@@ -111,7 +111,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:2026년바이오가스생산목표율고시#JO0001"
+        "provision_id": "admrul:2026년바이오가스생산목표율고시#JO0001",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제1조(공공의무생산자 생산목표율) 「유기성 폐자원을 활용한 바이오가스의 생산 및 이용 촉진법」 제5조제2항 및 같은 법 시행령 제4조제2항에 따른 2027년 바이오가스 공공의무생산자의 생산목표율은 50%로 한다."
+          }
+        ]
       },
       {
         "article_no": "제2조",
@@ -183,7 +190,33 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:2026년바이오가스생산목표율고시#JO0002"
+        "provision_id": "admrul:2026년바이오가스생산목표율고시#JO0002",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제2조(민간의무생산자 생산목표율) 「유기성 폐자원을 활용한 바이오가스의 생산 및 이용 촉진법」 제5조제3항 및 같은 법 시행령 제4조제2항에 따른 2027년 바이오가스 민간의무생산자의 생산목표율은 10%로 한다."
+          }
+        ]
+      },
+      {
+        "article_no": "제3조",
+        "article_title": "유효기간",
+        "chapter": "",
+        "chapter_path": "",
+        "content": "제3조(유효기간) 이 고시는 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 2027년 12월 31일까지 효력을 가진다.",
+        "enforcement_date": "",
+        "relations": [],
+        "images": [],
+        "provision_id": "admrul:2026년바이오가스생산목표율고시#JO0003",
+        "future_only": true,
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "신설",
+            "content": "제3조(유효기간) 이 고시는 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 2027년 12월 31일까지 효력을 가진다."
+          }
+        ]
       }
     ]
   },
@@ -198,6 +231,18 @@
       "source_version_uid": "",
       "source_revision_type": "제정",
       "version_enforcement_date": "20260126"
+    },
+    {
+      "promulgation_date": "20261224",
+      "promulgation_no": "2026-321",
+      "content": "부칙 <제2026-321호, 2026. 12. 24.>제1조(시행일) 이 고시는 2027년 1월 1일부터 시행한다.",
+      "provision_id": "admrul:2026년바이오가스생산목표율고시#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2100000290802",
+      "source_version_uid": "",
+      "source_revision_type": "제정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -236,8 +281,10 @@
   "addendum_provision_id": "admrul:2026년바이오가스생산목표율고시#ADDENDUM",
   "amendment_provision_id": "admrul:2026년바이오가스생산목표율고시#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "2026년 바이오가스 생산목표율 고시/2026년 바이오가스 생산목표율 고시.json"
 }
