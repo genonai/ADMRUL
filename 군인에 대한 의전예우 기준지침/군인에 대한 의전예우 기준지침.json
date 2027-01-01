@@ -52,7 +52,20 @@
       }
     ]
   },
-  "addenda": [],
+  "addenda": [
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "00962",
+      "content": "부칙(실효성이 없는 국무총리훈령의 정비를 위한 6개 국무총리훈령 폐지령) <제962호, 2026. 12. 22.>이 훈령은 2027년 1월 1일부터 시행한다.",
+      "provision_id": "admrul:군인에대한의전예우기준지침#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2200000109529",
+      "source_version_uid": "",
+      "source_revision_type": "타법폐지",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
+    }
+  ],
   "appendices": [
     {
       "no": "0000",
@@ -102,8 +115,14 @@
   "addendum_provision_id": "admrul:군인에대한의전예우기준지침#ADDENDUM",
   "amendment_provision_id": "admrul:군인에대한의전예우기준지침#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20270101",
+    "revision_type": "타법폐지"
+  },
+  "version_count": 2,
   "git_path": "군인에 대한 의전예우 기준지침/군인에 대한 의전예우 기준지침.json"
 }
