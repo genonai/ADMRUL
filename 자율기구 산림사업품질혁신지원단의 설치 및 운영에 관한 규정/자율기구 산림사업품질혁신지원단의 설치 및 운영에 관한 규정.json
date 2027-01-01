@@ -284,6 +284,18 @@
       "source_version_uid": "",
       "source_revision_type": "제정",
       "version_enforcement_date": "20260812"
+    },
+    {
+      "promulgation_date": "20261228",
+      "promulgation_no": "1748",
+      "content": "부칙(자율기구 소나무재선충병방제전략지원단의 설치 및 운영에 관한 규정) <제1748호, 2026. 12. 28.>제1조(시행일) 이 훈령은 2027년 1월 1일부터 시행한다제2조(다른 훈령의 폐지) 자율기구 산림사업품질혁신지원단의 설치 및 운영에 관한 규정(산림청 훈령 제1729호, 2026. 8. 12.)은 폐지한다.",
+      "provision_id": "admrul:자율기구산림사업품질혁신지원단의설치및운영에관한규정#ADDENDUM",
+      "is_future": true,
+      "source_mst": "2200000109601",
+      "source_version_uid": "",
+      "source_revision_type": "타법폐지",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -363,8 +375,14 @@
   "addendum_provision_id": "admrul:자율기구산림사업품질혁신지원단의설치및운영에관한규정#ADDENDUM",
   "amendment_provision_id": "admrul:자율기구산림사업품질혁신지원단의설치및운영에관한규정#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20270101",
+    "revision_type": "타법폐지"
+  },
+  "version_count": 2,
   "git_path": "자율기구 산림사업품질혁신지원단의 설치 및 운영에 관한 규정/자율기구 산림사업품질혁신지원단의 설치 및 운영에 관한 규정.json"
 }
