@@ -67,7 +67,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0001",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -87,7 +89,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0001",
             "reference_id": "law:국민건강보험법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -119,7 +123,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002",
             "reference_id": "law:의료법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "의료법/법률/의료법.json"
+            "target_git_path_guess": "의료법/법률/의료법.json",
+            "target_git_path": "의료법/법률/의료법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -139,7 +145,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002",
             "reference_id": "law:의료법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "의료법/시행규칙/의료법 시행규칙.json"
+            "target_git_path_guess": "의료법/시행규칙/의료법 시행규칙.json",
+            "target_git_path": "의료법/시행규칙/의료법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -159,7 +167,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002",
             "reference_id": "law:의료법시행규칙#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "의료법/시행규칙/의료법 시행규칙.json"
+            "target_git_path_guess": "의료법/시행규칙/의료법 시행규칙.json",
+            "target_git_path": "의료법/시행규칙/의료법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -179,7 +189,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -199,7 +211,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002",
             "reference_id": "law:국민건강보험법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -224,7 +238,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표2_가정형 호스피스 산정특례 대상(제2조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -249,7 +268,12 @@
             "target_unit": "BYL0001",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표1_가정간호 산정특례 대상 (제2조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -269,7 +293,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -289,7 +317,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -309,7 +341,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -341,7 +377,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002_02",
             "reference_id": "law:국민건강보험법#JO0041_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/법률/국민건강보험법.json"
+            "target_git_path_guess": "국민건강보험법/법률/국민건강보험법.json",
+            "target_git_path": "국민건강보험법/법률/국민건강보험법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -361,7 +399,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002_02",
             "reference_id": "law:국민건강보험요양급여의기준에관한규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json"
+            "target_git_path_guess": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json",
+            "target_git_path": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -381,7 +421,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002_02",
             "reference_id": "law:국민건강보험요양급여의기준에관한규칙#JO0008_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json"
+            "target_git_path_guess": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json",
+            "target_git_path": "국민건강보험 요양급여의 기준에 관한 규칙/법률/국민건강보험 요양급여의 기준에 관한 규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -401,7 +443,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002_02",
             "reference_id": "law:호스피스완화의료및임종과정에있는환자의연명의료결정에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률/법률/호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률.json"
+            "target_git_path_guess": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률/법률/호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률.json",
+            "target_git_path": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률/법률/호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -421,7 +465,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002_02",
             "reference_id": "law:호스피스완화의료및임종과정에있는환자의연명의료결정에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률/법률/호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률.json"
+            "target_git_path_guess": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률/법률/호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률.json",
+            "target_git_path": "호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률/법률/호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -441,7 +487,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002_02",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -461,7 +509,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002_02",
             "reference_id": "law:국민건강보험법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -486,7 +536,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표2_가정형 호스피스 산정특례 대상(제2조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -511,7 +566,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표2_가정형 호스피스 산정특례 대상(제2조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -531,7 +591,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -551,7 +615,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0002_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -583,7 +651,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0003",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -603,7 +673,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0003",
             "reference_id": "law:국민건강보험법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -628,7 +700,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표2_가정형 호스피스 산정특례 대상(제2조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -648,7 +725,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0003",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -668,7 +749,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0003",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -688,7 +773,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0003",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -720,7 +809,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0004",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -740,7 +831,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0004",
             "reference_id": "law:국민건강보험법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -765,7 +858,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표2_가정형 호스피스 산정특례 대상(제2조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -790,7 +888,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표3_중증질환자 산정특례 대상 (제4조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -822,7 +925,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0005",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -842,7 +947,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0005",
             "reference_id": "law:국민건강보험법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -867,7 +974,10 @@
             "target_unit": "BYL0002",
             "reference_id": "law:국민건강보험법시행령#BYL0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_file_path": "국민건강보험법/시행령/별표/별표2_본인일부부담금의 부담률 및 부담액(제19조제1항 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -887,7 +997,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0005",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -912,7 +1024,10 @@
             "target_unit": "BYL0002",
             "reference_id": "law:국민건강보험법시행령#BYL0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_file_path": "국민건강보험법/시행령/별표/별표2_본인일부부담금의 부담률 및 부담액(제19조제1항 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -937,7 +1052,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표4_희귀질환자 산정특례 대상 (제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -962,7 +1082,12 @@
             "target_unit": "BYL0004_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0004_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표4의2_중증난치질환자 산정특례 대상(제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -994,7 +1119,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0005_02",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1014,7 +1141,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0005_02",
             "reference_id": "law:국민건강보험법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1039,7 +1168,10 @@
             "target_unit": "BYL0002",
             "reference_id": "law:국민건강보험법시행령#BYL0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_file_path": "국민건강보험법/시행령/별표/별표2_본인일부부담금의 부담률 및 부담액(제19조제1항 관련).hwp",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1064,7 +1196,12 @@
             "target_unit": "BYL0005",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표5_시행령 별표2 제3호 가목 3)에 따른 결핵질환의 적용 범위.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1101,7 +1238,12 @@
             "target_unit": "BYL0004_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0004_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표4의2_중증난치질환자 산정특례 대상(제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1133,7 +1275,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0006",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1153,7 +1297,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0006",
             "reference_id": "law:국민건강보험법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1178,7 +1324,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표2_가정형 호스피스 산정특례 대상(제2조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1203,7 +1354,12 @@
             "target_unit": "BYL0006",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0006",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표6_약국 요양급여비용총액의 본인부담률 산정특례 대상 (제6조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1235,7 +1391,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1255,7 +1415,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1275,7 +1439,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1300,7 +1468,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지1_건강보험 (암) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1325,7 +1498,12 @@
             "target_unit": "BJ0001_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0001_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지1의2_건강보험 (중증화상) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1350,7 +1528,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지2_건강보험 (희귀, 중증난치, 중증치매) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1375,7 +1558,12 @@
             "target_unit": "BJ0003",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지3_건강보험 (결핵) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1400,7 +1588,12 @@
             "target_unit": "BJ0003_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0003_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지3의2_건강보험 (잠복결핵감염) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1420,7 +1613,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1440,7 +1637,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1460,7 +1661,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1485,7 +1690,12 @@
             "target_unit": "BJ0003",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지3_건강보험 (결핵) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1505,7 +1715,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "reference_id": "law:결핵예방법시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "결핵예방법/시행규칙/결핵예방법 시행규칙.json"
+            "target_git_path_guess": "결핵예방법/시행규칙/결핵예방법 시행규칙.json",
+            "target_git_path": "결핵예방법/시행규칙/결핵예방법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1525,7 +1737,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "reference_id": "law:결핵예방법시행규칙#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "결핵예방법/시행규칙/결핵예방법 시행규칙.json"
+            "target_git_path_guess": "결핵예방법/시행규칙/결핵예방법 시행규칙.json",
+            "target_git_path": "결핵예방법/시행규칙/결핵예방법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1557,7 +1771,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1577,7 +1795,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0007_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1609,7 +1831,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0008",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1629,7 +1855,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0008",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1654,7 +1884,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지1_건강보험 (암) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1679,7 +1914,12 @@
             "target_unit": "BJ0001_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0001_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지1의2_건강보험 (중증화상) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1704,7 +1944,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표3_중증질환자 산정특례 대상 (제4조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1729,7 +1974,12 @@
             "target_unit": "BC0003",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BC0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별첨/별첨3_본인부담금 산정특례 중증화상의 상병명 및 수술명.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1754,7 +2004,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지2_건강보험 (희귀, 중증난치, 중증치매) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1779,7 +2034,12 @@
             "target_unit": "BJ0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BJ0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별지/별지2_건강보험 (희귀, 중증난치, 중증치매) 산정특례 등록 신청서.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1799,7 +2059,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0008",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1831,7 +2095,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0009",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1851,7 +2117,9 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0009",
             "reference_id": "law:국민건강보험법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1876,7 +2144,12 @@
             "target_unit": "BYL0002",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표2_가정형 호스피스 산정특례 대상(제2조의2 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1901,7 +2174,12 @@
             "target_unit": "BYL0003",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0003",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표3_중증질환자 산정특례 대상 (제4조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1926,7 +2204,12 @@
             "target_unit": "BYL0004",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표4_희귀질환자 산정특례 대상 (제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1951,7 +2234,12 @@
             "target_unit": "BYL0004_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0004_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표4의2_중증난치질환자 산정특례 대상(제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -1976,7 +2264,12 @@
             "target_unit": "BYL0004_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0004_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표4의2_중증난치질환자 산정특례 대상(제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "internal_ref",
@@ -1996,7 +2289,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0009",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0005_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2033,7 +2330,12 @@
             "target_unit": "BYL0004_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0004_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표4의2_중증난치질환자 산정특례 대상(제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -2058,7 +2360,12 @@
             "target_unit": "BYL0004_02",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#BYL0004_02",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_file_path": "본인일부부담금 산정특례에 관한 기준/별표/별표4의2_중증난치질환자 산정특례 대상(제5조 관련).hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2090,7 +2397,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0011",
             "reference_id": "admrul:본인일부부담금산정특례에관한기준#JO0012",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json"
+            "target_git_path_guess": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_git_path": "본인일부부담금 산정특례에 관한 기준/본인일부부담금 산정특례에 관한 기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -2133,7 +2444,11 @@
             "source_provision_id": "admrul:본인일부부담금산정특례에관한기준#JO0013",
             "reference_id": "admrul:훈령예규등의발령및관리에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json"
+            "target_git_path_guess": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_git_path": "훈령ㆍ예규 등의 발령 및 관리에 관한 규정/훈령ㆍ예규 등의 발령 및 관리에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
