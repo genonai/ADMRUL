@@ -694,7 +694,14 @@
           }
         ],
         "images": [],
-        "provision_id": "admrul:제주국제공항저소음운항절차#JO0010"
+        "provision_id": "admrul:제주국제공항저소음운항절차#JO0010",
+        "scheduled": [
+          {
+            "enforcement_date": "20270103",
+            "change": "개정",
+            "content": "제10조(재검토기한) 제주지방항공청장은「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 이 고시에 대하여 2026년 12월 29일을 기준으로 매 3년이 되는 시점(매 3년째의 12월 29일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 하여야 한다."
+          }
+        ]
       }
     ]
   },
@@ -896,8 +903,10 @@
   "addendum_provision_id": "admrul:제주국제공항저소음운항절차#ADDENDUM",
   "amendment_provision_id": "admrul:제주국제공항저소음운항절차#AMENDMENT",
   "is_future": false,
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270103"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "제주국제공항 저소음운항절차/제주국제공항 저소음운항절차.json"
 }
